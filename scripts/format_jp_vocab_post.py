@@ -27,6 +27,15 @@ LEVELS = {
 
 # 既定のローテーション(english-learner の稼働構成を踏襲: n3 → n2 → n1)
 ROTATION = ["n3", "n2", "n1"]
+VARIANTS = ("control", "hook", "quiz")
+
+
+def choose_variant(acc, level):
+    """Compare formats within each level without altering its word cursor."""
+    counts = acc.setdefault("vocab_format_counts", {})
+    n = int(counts.get(level, 0))
+    counts[level] = n + 1
+    return VARIANTS[n % len(VARIANTS)]
 
 
 def load_words(level):
@@ -45,14 +54,33 @@ def pick_chunk(words, cursor, size=WORDS_PER_POST):
     return [words[(cursor + i) % n] for i in range(size)]
 
 
-def build_post(level, rows):
+def build_post(level, rows, variant="control"):
     cfg = LEVELS[level]
     first, last = rows[0]["id"], rows[-1]["id"]
     head = f"【{cfg['title']} No.{first}-{last}】"
     lines = [head, ""]
     lines += [f"・{r['jp']} ({r['romaji']}) = {r['en']}" for r in rows]
     lines += ["", "#JLPT"]
-    return "\n".join(lines)
+    control = "\n".join(lines)
+    if variant == "control":
+        return control
+    if variant == "hook":
+        lines[0] = f"How many of these {len(rows)} JLPT {level.upper()} words do you know?"
+        lines.insert(1, f"No.{first}-{last}")
+        lines.insert(-1, "Six words at a time, every day.")
+    elif variant == "quiz":
+        q = rows[0]
+        # Use only the term, reading and gloss already published in the free
+        # vocabulary set; no Kindle examples, explanations or bonus material.
+        lines = [f"Japanese vocab check | JLPT {level.upper()} (No.{first}-{last})", "",
+                 f"What does {q['jp']} ({q['romaji']}) mean?", "",
+                 "Five more words to review:"]
+        lines += [f"・{r['jp']} ({r['romaji']}) = {r['en']}" for r in rows[1:]]
+        lines += ["", "Answer in the next review reply.", "#JLPT"]
+    else:
+        raise ValueError(f"Unknown vocab format: {variant}")
+    text = "\n".join(lines)
+    return text if len(text) <= THREADS_LIMIT else control
 
 
 def main():

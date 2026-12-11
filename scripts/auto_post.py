@@ -18,6 +18,7 @@
   ACCOUNTS="jp"           : (任意)対象アカウントを限定
   REFRESH_BEFORE_DAYS=10  : (任意)期限が何日以内でリフレッシュするか
 """
+import copy
 import datetime as dt
 import os
 import sys
@@ -48,16 +49,27 @@ def jp_vocab_pick(acc):
     rows = fjp.pick_chunk(words, cur)
     cursors[level] = (cur + fjp.WORDS_PER_POST) % len(words)
     acc["rot_index"] = (rot + 1) % len(rotation)
-    text = fjp.build_post(level, rows)
+    variant = fjp.choose_variant(acc, level)
+    control = fjp.build_post(level, rows)
+    text = fjp.build_post(level, rows, variant)
+    if text == control:
+        variant = "control"
+    if len(text) > fjp.THREADS_LIMIT:
+        raise ValueError("Vocabulary post exceeds Threads length limit")
     meta = {"slug": fjp.LEVELS[level]["slug"], "first_id": rows[0]["id"],
-            "total": len(words), "words": [f"{r['jp']} ({r['romaji']})" for r in rows]}
+            "total": len(words), "words": [f"{r['jp']} ({r['romaji']})" for r in rows],
+            "format_variant": variant}
+    if variant == "quiz":
+        meta["quiz_answer"] = {"jp": rows[0]["jp"], "romaji": rows[0]["romaji"],
+                               "en": rows[0]["en"]}
     card_rows = [{"id": r["id"], "term": r["jp"], "reading": f"{r['kana']} · {r['romaji']}",
                   "meaning": r["en"], "example": r.get("example_ja", ""),
                   "example_sub": r.get("example_en", ""), "tag": f"JLPT {level.upper()}"}
                  for r in rows]
     return {"posts": [text], "kind": "jp_vocab", "meta": meta, "level": level,
+            "ig_text": control,
             "rows": rows, "card_rows": card_rows,
-            "label": f"jp_vocab:{level} cursor={cur}/{len(words)}"}
+            "label": f"jp_vocab:{level} cursor={cur}/{len(words)} format={variant}"}
 
 
 def build_current(acc):
@@ -114,7 +126,9 @@ def do_referral(name, acc):
 
 
 def post_account(name, acc):
-    cur = build_current(acc)
+    # Do not consume vocabulary or a format slot on a failed post.
+    working = copy.deepcopy(acc)
+    cur = build_current(working)
     label = f"[{name}] {cur['label']}"
     if DRY_RUN:
         print(f"{label} (DRY_RUN 投稿せず)")
@@ -123,6 +137,7 @@ def post_account(name, acc):
             print("  " + p.replace("\n", "\n  "))
     else:
         ids = tc.post_thread(acc["user_id"], acc["token"], cur["posts"])
+        acc.update(working)
         print(f"{label} 投稿完了 media_ids={ids}")
         acc["last_post"] = {
             "kind": cur["kind"], "meta": cur["meta"],

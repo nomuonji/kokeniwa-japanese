@@ -36,7 +36,7 @@ def build_caption(acc, cur):
     """Threads の本文から Instagram 用キャプションを作る(英語話者向け)。"""
     total = cur["meta"]["total"]
     handle = acc.get("username")
-    body = re.sub(r"\n+#\S+\s*$", "", cur["posts"][0].rstrip())  # Threads 用の単独タグを外す
+    body = re.sub(r"\n+#\S+\s*$", "", cur.get("ig_text", cur["posts"][0]).rstrip())  # Threads 用の単独タグを外す
     lines = [body, "",
              "👉 Swipe for readings and example sentences.",
              f"Free flashcards for all {total} words — link in bio."]
