@@ -33,6 +33,12 @@ def build_referral(kind, meta):
     """meta(jp_vocab): {"slug","first_id","total","words":[...]}"""
     if kind == "jp_vocab":
         url = f"{PAGES_BASE}/vocab/{meta['slug']}/#w{meta['first_id']}"
+        answer = meta.get("quiz_answer")
+        if meta.get("format_variant") == "quiz" and answer:
+            text = (f"Answer: {answer['jp']} ({answer['romaji']}) = {answer['en']}\n\n"
+                    f"Review this word in the free {meta['total']}-word set:\n{url}")
+            if len(text) <= 500:
+                return text
         hook = random.choice(HOOKS).format(n=len(meta["words"]), total=meta["total"])
         cta = random.choice(CTAS).format(total=meta["total"], url=url)
         body = "\n".join(meta["words"])
