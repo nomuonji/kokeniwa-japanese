@@ -291,6 +291,16 @@ def main():
     cfg["build_version"] = build_version()
     pages = build(cfg)
     broken = check_links(pages)
+    # Verify the static book destination and every reading answer link.
+    books = pages.get("/books/", "")
+    if books.count('id="book-reading"') != 1:
+        broken.append("/books/ -> missing or duplicate #book-reading")
+    for path, html in pages.items():
+        if re.fullmatch(r"/reading/\d+/", path) and 'href="/books/#book-reading"' not in html:
+            broken.append(f"{path} -> missing matching reading book navigation")
+        for slug in re.findall(r'href="/books/#book-([^"]+)"', html):
+            if books.count(f'id="book-{slug}"') != 1:
+                broken.append(f"{path} -> /books/#book-{slug}")
     print(f"generated {len(pages) + 1} pages -> {config.DIST_DIR}")  # +1 = 404.html
     if broken:
         print("BROKEN LINKS:")
