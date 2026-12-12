@@ -177,7 +177,7 @@ def render_books(cfg):
 public-domain classics for extensive reading. Choose the kind of practice you need.</p>
 
 <h2>Japanese Training Series</h2>
-<article class="bl-card">
+<article class="bl-card" id="book-reading">
   <div class="book-cover">
     <img src="{READING_BOOK['cover']}" alt="{esc(READING_BOOK['title'])} cover" loading="lazy">
   </div>
