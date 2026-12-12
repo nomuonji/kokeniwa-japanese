@@ -10,6 +10,7 @@
 """
 import os
 import random
+from urllib.parse import urlencode, urlsplit, urlunsplit
 
 PAGES_BASE = os.environ.get("PAGES_BASE", "https://ja.kokeniwa.net").rstrip("/")
 
@@ -29,7 +30,7 @@ CTAS = [
 ]
 
 
-def build_referral(kind, meta):
+def _build_referral(kind, meta):
     """meta(jp_vocab): {"slug","first_id","total","words":[...]}"""
     if kind == "jp_vocab":
         url = f"{PAGES_BASE}/vocab/{meta['slug']}/#w{meta['first_id']}"
@@ -44,3 +45,34 @@ def build_referral(kind, meta):
         body = "\n".join(meta["words"])
         return f"{hook}\n\n{body}\n\n{cta}"
     raise ValueError(f"未知の誘導種別: {kind}")
+
+
+def build_referral(kind, meta):
+    """Keep the existing reply and deep link, adding cohort attribution if it fits.
+
+    Missing format metadata predates the experiment (legacy), not control.
+    These parameters identify content cohorts, not people or conversions.
+    """
+    text = _build_referral(kind, meta)
+
+    if kind != "jp_vocab":
+        raise ValueError(f"未知の誘導種別: {kind}")
+    category = meta["slug"]
+    item = f"w{meta['first_id']}"
+    original = f"{PAGES_BASE}/vocab/{category}/#{item}"
+
+    variant = meta.get("format_variant")
+    if variant not in ("control", "hook", "quiz"):
+        variant = "legacy"
+    parts = urlsplit(original)
+    query = urlencode({
+        "utm_source": "threads",
+        "utm_medium": "social",
+        "utm_campaign": f"kokeniwa_ja_{kind}_{category}",
+        "utm_content": f"{variant}-{item}",
+    })
+    tracked = urlunsplit((parts.scheme, parts.netloc, parts.path, query, parts.fragment))
+    # Keep the answer and destination even if the added query would exceed the
+    # existing 500-character limit. Such replies are not attributable by UTM.
+    result = text.replace(original, tracked, 1)
+    return result if len(result) <= 500 else text
