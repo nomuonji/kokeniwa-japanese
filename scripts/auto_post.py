@@ -30,7 +30,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import gist_state
 import threads_client as tc
 import format_jp_vocab_post as fjp
-from format_referral import build_referral
+from format_referral import build_referral, referral_receipt, append_referral_receipt
 
 NOW = dt.datetime.now(dt.timezone.utc)
 DRY_RUN = os.environ.get("DRY_RUN") == "1"
@@ -118,9 +118,11 @@ def do_referral(name, acc):
         rid = tc.post_text(acc["user_id"], acc["token"], text, reply_to_id=lp["root_id"])
         lp["replied"] = True
         lp["reply_id"] = rid
+        append_referral_receipt(acc, referral_receipt(text, lp, "published", NOW.isoformat(), rid))
         print(f"[{name}] 誘導リプライ完了 reply_id={rid}")
     except tc.ThreadsError as e:
         lp["replied"] = True
+        append_referral_receipt(acc, referral_receipt(text, lp, "failed", NOW.isoformat()))
         print(f"[{name}] 誘導リプライskip: {e}")
     return True
 
