@@ -133,6 +133,16 @@ def render_trainer(cfg, set_key, words):
         anki_link = (f'<p class="fc-bar-note">Prefer spaced repetition? '
                      f'<a href="/downloads/{vset["slug"]}_anki.csv" download>'
                      f'Download this set as an Anki deck (CSV)</a>.</p>')
+    # N2 pilot: a next study step, not a claim that the reading book is an N2 word list.
+    next_study = ""
+    if set_key == "n2" and not mature:
+        next_study = (
+            '<section class="note-box" aria-label="Next study step">'
+            '<strong>Know the words? Try reading a whole sentence.</strong>'
+            '<p>Practise combining vocabulary with grammar and context in our free Japanese reading questions. '
+            'If you want detailed explanations, the separate reading workbook is available on our books page.</p>'
+            '<p><a href="/reading/">Try free reading questions →</a> · '
+            '<a href="/books/#book-reading">See the reading workbook</a></p></section>')
     content = f"""
 <h1>{esc(vset["title"])}</h1>
 <p class="lead">{total} cards, shown 48 at a time. Search by Japanese, English, kana, or romaji.
@@ -146,6 +156,7 @@ Tap a card to reveal its meaning and reading.</p>
   <p class="lead">Loading…</p>
   <noscript>These flashcards require JavaScript.</noscript>
 </div>
+{next_study}
 """
     return layout.page(
         cfg, title=vset["title"],
