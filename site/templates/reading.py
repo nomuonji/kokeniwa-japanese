@@ -67,7 +67,7 @@ def render_category(cfg, problems, category):
 
 def _answer_panel_body(p):
     return f'''<h2>Natural English</h2><p lang="en">{esc(p["translation_en"])}</p>
-<div class="note-box"><p>📘 The detailed grammar and nuance explanation is included in the Kindle edition <em>Japanese Reading Training: 200 Questions</em>.</p></div>'''
+<div class="note-box"><p>📘 The detailed grammar and nuance explanation is included in the Kindle edition <a href="/books/#book-reading">Japanese Reading Training: 200 Questions</a>.</p></div>'''
 
 
 def render_problem(cfg, problems, index):
