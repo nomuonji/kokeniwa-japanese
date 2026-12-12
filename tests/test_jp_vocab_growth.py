@@ -356,5 +356,22 @@ class ConfirmedPublicationCheckpointTests(unittest.TestCase):
         self.assertNotIn("save", [e[0] for e in events])
 
 
+class NextStudyLinkTests(unittest.TestCase):
+    def test_n2_has_relevant_next_step_without_expanding_other_sets(self):
+        sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "site"))
+        from lib import config
+        from templates import vocab
+        cfg = config.load_config()
+        html = vocab.render_trainer(cfg, "n2", [])
+        next_step = html.split('aria-label="Next study step"', 1)[1].split("</section>", 1)[0]
+        self.assertIn('href="/reading/"', next_step)
+        self.assertIn('href="/books/#book-reading"', next_step)
+        self.assertIn("separate reading workbook", next_step)
+        self.assertGreater(html.index('aria-label="Next study step"'), html.index('id="vocab-app"'))
+        for key in config.VOCAB_SETS:
+            if key != "n2":
+                self.assertNotIn('aria-label="Next study step"', vocab.render_trainer(cfg, key, []))
+
+
 if __name__ == "__main__":
     unittest.main()
