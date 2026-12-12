@@ -362,6 +362,7 @@ class NextStudyLinkTests(unittest.TestCase):
         from lib import config
         from templates import vocab
         cfg = config.load_config()
+        cfg["build_version"] = "offline-test"
         html = vocab.render_trainer(cfg, "n2", [])
         next_step = html.split('aria-label="Next study step"', 1)[1].split("</section>", 1)[0]
         self.assertIn('href="/reading/"', next_step)
