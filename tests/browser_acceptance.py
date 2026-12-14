@@ -1201,6 +1201,15 @@ def main():
                     assert answer.is_visible()
                     detail.locator("summary").click()
                     assert detail.get_attribute("open") is None and not answer.is_visible()
+                transfer=page.locator(".transfer-practice details")
+                assert transfer.count()==4
+                for detail in transfer.all():
+                    answer=detail.locator("p")
+                    assert detail.get_attribute("open") is None and not answer.is_visible()
+                    detail.locator("summary").click()
+                    assert answer.is_visible()
+                    detail.locator("summary").click()
+                    assert detail.get_attribute("open") is None and not answer.is_visible()
                 for link in page.locator(".ke-toc a").all():
                     assert page.evaluate("(h)=>!!document.getElementById(h.slice(1))",link.get_attribute("href"))
                 assert page.evaluate("document.documentElement.scrollWidth <= document.documentElement.clientWidth + 2")
