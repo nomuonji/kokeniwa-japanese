@@ -1184,7 +1184,7 @@ def main():
                 inspect(page,base+"/blog/japanese-word-for-despair/","seo-japanese-word-for-despair-"+name)
                 assert "/blog/japanese-word-for-despair/" in articles
                 vocabulary=page.locator("table").filter(has=page.get_by_role("columnheader",name="Reading",exact=True))
-                assert vocabulary.count()==1 and vocabulary.locator("tbody tr").count()==6
+                assert vocabulary.count()==1 and vocabulary.locator("tbody tr").count()==9
                 assert page.locator(".kw-diagram-row").count()==3
                 diagram=page.locator(".kw-concept")
                 assert diagram.evaluate("(el)=>el.scrollWidth <= el.clientWidth + 2")
