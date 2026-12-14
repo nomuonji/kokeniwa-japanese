@@ -10,6 +10,9 @@ vocab: 擬音語|ぎおんご|giongo · sound word; 擬態語|ぎたいご|gitai
 
 Japanese onomatopoeia is more than “bang” and “splash.” {{擬音語|ぎおんご|giongo · sound word}} imitates an actual sound, while {{擬態語|ぎたいご|gitaigo · mimetic word}} describes a texture, movement, or state. In conversation these words are compact mood setters.
 
+
+For effects printed inside manga panels, read the [Japanese manga sound effects list and original panel exercises](/blog/manga-sound-effects-list/).
+
 ## Texture and appearance
 
 *Fuwa-fuwa* means soft and fluffy: a pancake, a towel, or a cloud. *Mochi-mochi* describes a pleasantly springy, chewy texture, especially bread and noodles. *Kira-kira* is sparkling or glittering, from jewelry to a child’s eyes. *Tsuru-tsuru* can mean smooth and slippery, like noodles or a freshly polished surface.
@@ -21,6 +24,8 @@ After a downpour, you are *bisho-bisho* — soaking wet. If your shirt is damp r
 ## Movement and sound
 
 *Doki-doki* is a heart beating with nerves or excitement. *Waku-waku* is eager anticipation. *Suta-suta* describes walking briskly, while *noro-noro* is moving slowly and frustratingly. *Gata-gata* can be the rattling sound of a train, or a shaky condition. Repetition often creates the sense of continuing motion or intensity.
+
+For a deeper comparison of emotional mimetics, try [doki doki vs waku waku: heart racing, anticipation and suspense](/blog/doki-doki-waku-waku-meaning/), with eight original situations.
 
 ## How to learn them
 

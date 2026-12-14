@@ -10,6 +10,39 @@ vocab: やばい|やばい|yabai · dangerous / amazing; マジ|まじ|maji · s
 
 Textbooks teach the polite layer first, which is sensible. Real conversations quickly add casual words that tell you who is speaking to whom. {{やばい|やばい|yabai · dangerous / amazing}} can describe a dangerous situation, an incredible dessert, or a deadline that is collapsing. The dictionary meaning is only the starting point.
 
+
+To understand how address terms change the tone of dialogue, read [Omae, anta, kimi and anata in context](/blog/omae-anta-kimi-anata-meaning/).
+
+
+For online fandom vocabulary, try our [gachikoi, yumejoshi and doutan kyohi profile-reading guide](/blog/gachikoi-yumejoshi-doutan-kyohi-meaning/). It uses invented fan profiles to teach the limits of each label.
+
+
+For everyday reactions, [sugoi and sasuga in context](/blog/sugoi-sasuga-meaning/) explains praise, intensity and recognition with original dialogues.
+
+
+For a closer look at how the same slang reaction can express praise or trouble, see [yabai meaning in context](/blog/yabai-meaning/).
+
+
+For ambiguous why and how questions, see [nande and nandemo nai in context](/blog/nande-meaning/).
+
+
+For requests to wait and indirect responses, see [chotto matte meaning and chotto in context](/blog/chotto-matte-meaning/).
+
+
+For acceptance, frustration and intense feelings, read [shouganai and shikata ga nai in context](/blog/shouganai-meaning/).
+
+
+For the distinction between missing knowledge and missing understanding, see [wakaranai vs shiranai](/blog/wakaranai-shiranai-meaning/).
+
+
+For the difference between a difficult task, a bothersome task and an indirect refusal, see [mendokusai vs muzukashii](/blog/mendokusai-muzukashii-meaning/).
+
+
+For confirmation, surprise and disbelief, read [hontou ni and uso in context](/blog/hontou-ni-uso-meaning/).
+
+
+For short replies that depend on the preceding question, see [betsu ni meaning and context exercises](/blog/betsu-ni-meaning/).
+
 ## The flexible four
 
 *Maji* means “seriously” or “for real.” *Maji de?* is “Really?” and *maji yabai* intensifies the reaction. {{めっちゃ|めっちゃ|meccha · very}} means “very” in casual speech: *meccha oishii* is “really delicious.” {{ウケる|うける|ukeru · hilarious}} literally relates to receiving a reaction, but in conversation it means something is funny or ridiculous.
@@ -21,6 +54,8 @@ Textbooks teach the polite layer first, which is sensible. Real conversations qu
 ## Who should use them?
 
 Use slang with friends of a similar age, in casual online spaces, and when quoting what you heard. Avoid it with customers, teachers, older strangers, and job interviews. Listening comprehension matters more than production: you can understand *yabai* without making it part of your own speech.
+
+For replies that can change meaning with the preceding question, try our [daijoubu meaning and context test](/blog/daijoubu-meaning/). It compares acceptance, refusal and reassurance without assuming that a speaker's intentions are always obvious.
 
 ## A safer learning habit
 
@@ -48,3 +83,5 @@ Ask three questions: Am I speaking to a close friend? Is the setting private and
 ---
 
 *I write **Honne Japan** — honest notes on Japanese living, the real thing behind the polite face. One small, un-aesthetic idea each week: [Honne Japan on Substack →](https://honnejapan.substack.com).*
+
+For a focused comparison of surprise, sincerity and emphasis, see [maji de meaning and usage](/blog/maji-de-meaning/).

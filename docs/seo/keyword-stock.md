@@ -433,6 +433,90 @@ Use group IDs as the planning units. Each group maps to an existing or proposed 
 | urusai vs damare | 20 | 0 |
 | baka vs aho | 20 | 0 |
 
+### J-11 | 場所・着点・動作を区別する助詞
+
+- Priority: P2 (existing stock regrouped)
+- Destination: /blog/ni-vs-de-japanese/
+- Edge: 同一場所で存在・動作・着点・行事を対比。独自演習から既存読解教材へ接続。既存particles行の再分類であり、新規需要測定なし。
+
+| Keyword | Monthly searches | Ads competition |
+|---|---:|---:|
+| ni vs de japanese | 110 | 2 |
+
+### J-12 | 自他動詞・結果状態の比較
+
+- Priority: P2 (existing stock regrouped; no new demand measurement)
+- Destination: /blog/japanese-transitive-intransitive-verbs/
+- Edge: 文法の誤読診断・独自演習・関連読解教材への接続。一般的な問題一覧ではなく、構造と意味を比較する。
+
+| Keyword | Monthly searches | Ads competition |
+|---|---:|---:|
+| japanese transitive and intransitive verbs | 110 | 1 |
+
+### J-13 | 助詞の役割を診断する文脈演習
+
+- Priority: P2 (existing stock regrouped; no new demand measurement)
+- Destination: /blog/japanese-particle-quiz/
+- Edge: 文脈と構造を区別する誤答診断・独自演習・既存読解教材への接続。
+
+| Keyword | Monthly searches | Ads competition |
+|---|---:|---:|
+| japanese particles practice | 140 | 10 |
+| japanese particle quiz | 70 | 1 |
+
+### J-14 | お疲れ様：関係・タイミング・返答
+- Destination: /blog/otsukaresama-meaning/
+- Edge: 職場チャット、退勤、会議、外部顧客、友人の場面で返答を分ける。絶対的な上下関係ルールとはせず、文化庁調査・辞書と照合。
+- Sources: https://kotobank.jp/word/%E5%BE%A1%E7%96%B2%E3%82%8C%E6%A7%98-453042 ; https://www.bunka.go.jp/tokei_hakusho_shuppan/tokeichosa/kokugo_yoronchosa/h17/ ; https://portal.jp-mirai.org/en/work/s/work-in-japan/greeting-in-workplace
+
+| Keyword | Monthly searches | Ads competition |
+|---|---:|---:|
+| otsukaresama meaning | 1300 | 0 |
+| otsukaresama reply | 10 | 0 |
+
+### J-15 | うるさい：音・干渉・こだわり・命令
+- Destination: /blog/urusai-meaning/
+- Edge: 音量の描写、口出しへの反応、専門知識・こだわり、黙れとの強さの違いを対話と助詞で読み分ける。
+- Original stock metrics; no new search-volume measurement.
+
+| Keyword | Monthly searches | Ads competition |
+|---|---:|---:|
+| urusai meaning | 720 | 0 |
+| urusai vs damare | 20 | 0 |
+
+### J-16 | 気持ち悪い：身体感覚・嫌悪・不気味さ
+- Destination: /blog/kimochi-warui-meaning/
+- Edge: 身体状態と対象への評価を区別し、気味が悪い・キモい・気分が悪いの比較を行う。
+- Original stock metrics; no new search-volume measurement.
+
+| Keyword | Monthly searches | Ads competition |
+|---|---:|---:|
+| kimochi warui meaning | 320 | 0 |
+
+### J-17 | 幽霊・怨霊・亡霊の場面別比較
+- Destination: /blog/japanese-word-for-ghost/
+- Dedicated search intent; move keyword ownership from japanese-word-for-demon. Existing stock metrics, not a new measurement.
+
+| Keyword | Monthly searches | Ads competition |
+|---|---:|---:|
+| japanese word for ghost | 480 | 0 |
+
+### J-18 | 時間・数量の限界と成否を区別
+- Destination: /blog/giri-giri-meaning/
+- Existing stock metrics; dedicated search intent.
+
+| Keyword | Monthly searches | Ads competition |
+|---|---:|---:|
+| giri giri meaning | 140 | 0 |
+
+### J-19 | 驚き・真剣さ・強調の会話機能を区別
+- Destination: /blog/maji-de-meaning/
+- Existing stock metrics; no new volume measurement.
+
+| Keyword | Monthly searches | Ads competition |
+|---|---:|---:|
+| maji de meaning | 110 | 0 |
+
 ### Planning cautions
 
 - Fan terms fujoshi/doujin and sugoi/demon/daijoubu/whereas have large demand but broad intent, strong incumbents, and unproven conversion; do not automatically prioritize them over specific tasks.
