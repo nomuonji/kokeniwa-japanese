@@ -237,8 +237,12 @@ def build(cfg):
             shutil.copy2(f, downloads / f.name)
 
     # --- sitemap (noindex excluded) / robots / _headers ---
+    lastmod = {blog_tpl.article_url(a): a.get("updated", a["date"]) for a in articles}
+    lastmod.update({reading_articles_tpl.article_url(a): a["date"] for a in long_readings})
     urls = "\n".join(
-        f"  <url><loc>{cfg['base_url']}{path}</loc></url>"
+        f"  <url><loc>{cfg['base_url']}{path}</loc>"
+        + (f"<lastmod>{lastmod[path]}</lastmod>" if path in lastmod else "")
+        + "</url>"
         for path in sorted(indexable))
     write_page("sitemap.xml",
                '<?xml version="1.0" encoding="UTF-8"?>\n'
@@ -262,6 +266,7 @@ def build(cfg):
   Cache-Control: no-cache, no-store, must-revalidate
 
 /downloads/*
+  X-Robots-Tag: noindex
   Cache-Control: public, max-age=86400
   Content-Disposition: attachment
 """)
