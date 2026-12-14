@@ -83,3 +83,5 @@ Ask three questions: Am I speaking to a close friend? Is the setting private and
 ---
 
 *I write **Honne Japan** — honest notes on Japanese living, the real thing behind the polite face. One small, un-aesthetic idea each week: [Honne Japan on Substack →](https://honnejapan.substack.com).*
+
+For a focused comparison of surprise, sincerity and emphasis, see [maji de meaning and usage](/blog/maji-de-meaning/).
