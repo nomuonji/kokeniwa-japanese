@@ -433,6 +433,16 @@ Use group IDs as the planning units. Each group maps to an existing or proposed 
 | urusai vs damare | 20 | 0 |
 | baka vs aho | 20 | 0 |
 
+### J-11 | 場所・着点・動作を区別する助詞
+
+- Priority: P2 (existing stock regrouped)
+- Destination: /blog/ni-vs-de-japanese/
+- Edge: 同一場所で存在・動作・着点・行事を対比。独自演習から既存読解教材へ接続。既存particles行の再分類であり、新規需要測定なし。
+
+| Keyword | Monthly searches | Ads competition |
+|---|---:|---:|
+| ni vs de japanese | 110 | 2 |
+
 ### Planning cautions
 
 - Fan terms fujoshi/doujin and sugoi/demon/daijoubu/whereas have large demand but broad intent, strong incumbents, and unproven conversion; do not automatically prioritize them over specific tasks.
