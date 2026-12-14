@@ -501,6 +501,14 @@ Use group IDs as the planning units. Each group maps to an existing or proposed 
 |---|---:|---:|
 | japanese word for ghost | 480 | 0 |
 
+### J-18 | 時間・数量の限界と成否を区別
+- Destination: /blog/giri-giri-meaning/
+- Existing stock metrics; dedicated search intent.
+
+| Keyword | Monthly searches | Ads competition |
+|---|---:|---:|
+| giri giri meaning | 140 | 0 |
+
 ### Planning cautions
 
 - Fan terms fujoshi/doujin and sugoi/demon/daijoubu/whereas have large demand but broad intent, strong incumbents, and unproven conversion; do not automatically prioritize them over specific tasks.
