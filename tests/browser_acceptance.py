@@ -1186,7 +1186,7 @@ def main():
                 assert page.locator(".kw-diagram-row").count()==3
                 diagram=page.locator(".kw-concept")
                 assert diagram.evaluate("(el)=>el.scrollWidth <= el.clientWidth + 2")
-                for label in ["Original eclipse geometry diagram","Original solar eclipse appearance comparison"]:
+                for label in ["Original eclipse geometry diagram","Original solar eclipse appearance comparison","Original lunar eclipse shadow cross section"]:
                     panel=page.locator('svg[aria-label^="'+label+'"]')
                     assert panel.count()==1 and panel.is_visible()
                     assert panel.evaluate("(el)=>el.getBoundingClientRect().width <= document.documentElement.clientWidth")
