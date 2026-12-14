@@ -520,7 +520,7 @@ def render_home(cfg, *, counts, articles):
     content = f"""
 <section class="hero home-hero">
   <p class="eyebrow">Kokeniwa Japanese · Free, no sign-up</p>
-  <h1>Make Japanese part<br>of your everyday.</h1>
+  <h1>Make Japanese part<br> of your everyday.</h1>
   <p>Build your vocabulary, read in context, and check what you understand. Free practice, at your own pace.</p>
   <div class="hero-actions"><a class="follow-btn" href="/vocab/n5/">Start with N5 vocabulary →</a><a href="/reading/articles/">Read a Japanese story →</a></div>
   <p class="hero-bubble" aria-hidden="true">One word at a time!</p>
