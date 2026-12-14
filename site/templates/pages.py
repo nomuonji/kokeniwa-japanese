@@ -527,7 +527,7 @@ def render_home(cfg, *, counts, articles):
   <a href="/quiz/"><span>03 / Practice</span><strong>Check your understanding</strong><small>Multiple-choice Japanese quizzes →</small></a>
 </div>
 
-<section class="kg-home-entry"><div><h2>My study garden</h2><p>Record your practice, revisit what you learned, and keep going. No account needed.</p></div><a class="kg-primary" href="/my-study/">Open my garden →</a></section>
+<section class="kg-home-entry"><div><h2>Find your next lesson</h2><p>Explore vocabulary, grammar, readings and culture guides in one place.</p></div><a class="kg-primary" href="/library/">Explore the library →</a></section>
 <div class="section-head"><h2>JLPT vocabulary by level</h2><a class="more" href="/vocab/">All sets →</a></div>
 <div class="card-grid level-grid">{"".join(level_cards)}</div>
 
