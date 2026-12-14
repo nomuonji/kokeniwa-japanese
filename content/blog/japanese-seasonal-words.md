@@ -22,6 +22,8 @@ Summer vocabulary is sensory: *atsui* (“hot”), *mushiatsui* (“hot and humi
 
 {{紅葉|こうよう|kouyou · autumn leaves}} is the formal word for fall colors; *momiji* often points specifically to maple leaves. Food also has a season: {{旬|しゅん|shun · seasonality}} means the time when an ingredient is at its best. In winter, *kotatsu* and hot *nabe* turn staying home into a seasonal activity. Around the winter solstice, {{冬至|とうじ|touji · winter solstice}}, people may bathe with yuzu citrus.
 
+The same landscape can also be described through light and shade. See our [guide to shadow, shade and darkness in Japanese](/blog/japanese-word-for-shadow/) for comparisons of 影, 陰 and 闇.
+
 ## A useful way to practice
 
 Keep a one-line seasonal diary: *Kyou wa atsui* (“Today is hot”), *sakura ga saita* (“the cherry blossoms opened”), or *matsutake no shun da* (“it is matsutake season”). These sentences are small, but they train you to notice what Japanese speakers notice.
