@@ -92,6 +92,7 @@ def render_vocab_home(cfg, counts, vocab_data):
 <p class="lead">Learn Japanese words from JLPT N5 to N1, plus themed sets and
 survival phrases — {total} cards in total. Tap a card to flip between the
 Japanese word and its English meaning and reading. Free, no sign-up.</p>
+<p><a class="kw-entry" href="/word-search/">Search across all public vocabulary sets →</a></p>
 <h2>By JLPT level</h2>
 <p class="level-guide">New to Japanese? Start with <a href="/vocab/n5/">N5</a>. The levels progress from N5 (beginner) through N4, N3, and N2 to N1 (advanced).</p>
 {_set_cards(counts, level_keys)}
