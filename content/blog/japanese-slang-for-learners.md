@@ -10,6 +10,9 @@ vocab: やばい|やばい|yabai · dangerous / amazing; マジ|まじ|maji · s
 
 Textbooks teach the polite layer first, which is sensible. Real conversations quickly add casual words that tell you who is speaking to whom. {{やばい|やばい|yabai · dangerous / amazing}} can describe a dangerous situation, an incredible dessert, or a deadline that is collapsing. The dictionary meaning is only the starting point.
 
+
+To understand how address terms change the tone of dialogue, read [Omae, anta, kimi and anata in context](/blog/omae-anta-kimi-anata-meaning/).
+
 ## The flexible four
 
 *Maji* means “seriously” or “for real.” *Maji de?* is “Really?” and *maji yabai* intensifies the reaction. {{めっちゃ|めっちゃ|meccha · very}} means “very” in casual speech: *meccha oishii* is “really delicious.” {{ウケる|うける|ukeru · hilarious}} literally relates to receiving a reaction, but in conversation it means something is funny or ridiculous.
