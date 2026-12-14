@@ -59,3 +59,5 @@ raw_html: true
 <p>For supernatural vocabulary, see <a href="/blog/japanese-word-for-demon/">Japanese words for demons and ghosts</a>, including oni, akuma and yōkai.</p>
 
 <p>For literary vocabulary about quietness, read <a href="/blog/japanese-word-for-silence/">Japanese words for silence</a> to compare chinmoku, seijaku and muon.</p>
+
+<p>For the transition from daylight to night, read <a href="/blog/japanese-word-for-dusk/">Japanese words for dusk and twilight</a>, including tasogare and yūgure.</p>
