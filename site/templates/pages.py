@@ -4,6 +4,7 @@ from lib import config
 from lib.render import esc
 from templates import blog as blog_tpl
 from templates import layout
+from templates import reading as reading_tpl
 from templates import vocab as vocab_tpl
 
 # Amazonアソシエイト。kokeniwa-english と同じアカウント/タグを流用する
@@ -496,7 +497,7 @@ the same final language and evidence review as the full manuscript.</div>
         active_nav="/books/")
 
 
-def render_home(cfg, *, counts, articles):
+def render_home(cfg, *, counts, articles, reading_problems=()):
     total = sum(counts[k] for k in config.PUBLIC_SETS)
 
     level_cards = []
@@ -517,15 +518,34 @@ def render_home(cfg, *, counts, articles):
 <div class="section-head"><h2>From Honne Japan</h2><a class="more" href="/blog/">See all →</a></div>
 <div class="post-grid">{items}</div>"""
 
+    # A short sentence from the already-public reading practice, with its public answer.
+    candidates = [p for p in reading_problems if 10 <= len(p["sentence_ja"]) <= 38 and p.get("translation_en")]
+    sample = candidates[0] if candidates else (reading_problems[0] if reading_problems else None)
+    lesson = ""
+    if sample:
+        lesson = f"""
+<div class="kg-lesson">
+  <div class="kg-lesson-label"><span>TRY A SENTENCE</span><span>No.{sample["id"]}</span></div>
+  <p class="kg-lesson-sentence" lang="ja">{esc(sample["sentence_ja"])}</p>
+  <p class="kg-lesson-prompt">What does this sentence mean? Read it before checking the English.</p>
+  <details><summary>Reveal the English</summary><p>{esc(sample["translation_en"])}</p></details>
+  <a href="{reading_tpl.problem_url(sample)}">Open the full practice question →</a>
+</div>"""
     content = f"""
-<section class="hero home-hero">
-  <p class="eyebrow">Kokeniwa Japanese · Free, no sign-up</p>
-  <h1>Make Japanese part<br> of your everyday.</h1>
-  <p>Build your vocabulary, read in context, and check what you understand. Free practice, at your own pace.</p>
-  <div class="hero-actions"><a class="follow-btn" href="/vocab/n5/">Start with N5 vocabulary →</a><a href="/reading/articles/">Read a Japanese story →</a></div>
-  <p class="hero-bubble" aria-hidden="true">One word at a time!</p>
-  <img class="hero-mascot" src="/static/kokemaru.svg" alt="" width="132" height="142">
+<section class="hero home-hero kg-front">
+  <div class="kg-intro">
+    <p class="eyebrow"><img src="/static/kokemaru.svg" alt="" width="30" height="32">KOKENIWA JAPANESE · FREE, NO SIGN-UP</p>
+    <h1>Read Japanese.<br>Find your world.</h1>
+    <p>From your first JLPT words to the language of anime, daily life and Japanese culture. Learn the words, then meet them in context.</p>
+    <div class="hero-actions"><a class="kg-primary" href="/vocab/">Explore vocabulary →</a><a href="/library/">Find your lesson →</a></div>
+  </div>
+  {lesson}
 </section>
+<nav class="kg-facts" aria-label="Public study materials">
+  <a href="/vocab/"><strong>{total:,}</strong><small>Vocabulary cards</small></a>
+  <a href="/reading/"><strong>{len(reading_problems):,}</strong><small>Reading questions</small></a>
+  <a href="/quiz/"><strong>N5–N1</strong><small>Grammar practice</small></a>
+</nav>
 <div class="learning-paths" aria-label="Choose your practice">
   <a href="/vocab/"><span>01 / Vocabulary</span><strong>Find your level</strong><small>JLPT N5–N1 and everyday themes →</small></a>
   <a href="/reading/articles/"><span>02 / Reading</span><strong>Read in context</strong><small>Stories with sentence translations →</small></a>
