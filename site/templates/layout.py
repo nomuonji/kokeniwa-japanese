@@ -25,7 +25,7 @@ def asset(path):
     h = hashlib.sha1(f.read_bytes()).hexdigest()[:8]
     return f"{path}?v={h}"
 
-NAV_ITEMS = [('/my-study/', 'My garden'), ('/library/', 'Library'), ('/vocab/', 'Vocabulary'), ('/quiz/', 'Grammar quiz'), ('/reading/', 'Sentences'), ('/reading/articles/', 'Long reading'), ('/blog/', 'Culture & language'), ('/books/', 'Books'), ('/fans/', 'Fan guides')]
+NAV_ITEMS = [('/library/', 'Library'), ('/vocab/', 'Vocabulary'), ('/quiz/', 'Grammar quiz'), ('/reading/', 'Sentences'), ('/reading/articles/', 'Long reading'), ('/blog/', 'Culture & language'), ('/books/', 'Books'), ('/fans/', 'Fan guides')]
 
 
 
@@ -308,8 +308,6 @@ def page(cfg, *, title, description, path, content, breadcrumbs=None,
 {extra_scripts}
 <script src="{esc(asset("/static/announce.js"))}" defer></script>
 <script src="{esc(asset("/static/pwa.js"))}" defer></script>
-<script src="{esc(asset("/static/study-garden-model.js"))}" defer></script>
-<script src="{esc(asset("/static/study-garden.js"))}" defer></script>
 </body>
 </html>
 """
