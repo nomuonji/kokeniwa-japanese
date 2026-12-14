@@ -1184,7 +1184,7 @@ def main():
                 inspect(page,base+"/blog/japanese-word-for-dark-moon/","seo-japanese-word-for-dark-moon-"+name)
                 assert "/blog/japanese-word-for-dark-moon/" in articles
                 vocabulary=page.locator("table").filter(has=page.get_by_role("columnheader",name="Reading",exact=True))
-                assert vocabulary.count()==1 and vocabulary.locator("tbody tr").count()==7
+                assert vocabulary.count()==1 and vocabulary.locator("tbody tr").count()==8
                 assert page.locator(".kw-diagram-row").count()==3
                 diagram=page.locator(".kw-concept")
                 assert diagram.evaluate("(el)=>el.scrollWidth <= el.clientWidth + 2")
