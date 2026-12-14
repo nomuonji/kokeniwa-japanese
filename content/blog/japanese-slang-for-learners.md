@@ -16,6 +16,9 @@ To understand how address terms change the tone of dialogue, read [Omae, anta, k
 
 For online fandom vocabulary, try our [gachikoi, yumejoshi and doutan kyohi profile-reading guide](/blog/gachikoi-yumejoshi-doutan-kyohi-meaning/). It uses invented fan profiles to teach the limits of each label.
 
+
+For everyday reactions, [sugoi and sasuga in context](/blog/sugoi-sasuga-meaning/) explains praise, intensity and recognition with original dialogues.
+
 ## The flexible four
 
 *Maji* means “seriously” or “for real.” *Maji de?* is “Really?” and *maji yabai* intensifies the reaction. {{めっちゃ|めっちゃ|meccha · very}} means “very” in casual speech: *meccha oishii* is “really delicious.” {{ウケる|うける|ukeru · hilarious}} literally relates to receiving a reaction, but in conversation it means something is funny or ridiculous.
