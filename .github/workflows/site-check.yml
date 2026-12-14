@@ -6,6 +6,10 @@ on:
       - main
   pull_request:
 
+concurrency:
+  group: site-check-${{ github.ref }}
+  cancel-in-progress: true
+
 permissions:
   contents: read
 
@@ -35,3 +39,18 @@ jobs:
         run: python tests/audit_public_site.py
       - name: Check badge grid geometry
         run: node tests/fan-grid.test.cjs
+      - name: Install browser acceptance dependencies
+        if: github.event_name == 'pull_request'
+        run: |
+          python -m pip install playwright==1.51.0
+          python -m playwright install --with-deps chromium
+      - name: Browser acceptance
+        if: github.event_name == 'pull_request'
+        run: python tests/browser_acceptance.py
+      - uses: actions/upload-artifact@v4
+        if: always() && github.event_name == 'pull_request'
+        with:
+          name: browser-review
+          path: browser-review/
+          if-no-files-found: ignore
+          retention-days: 7
