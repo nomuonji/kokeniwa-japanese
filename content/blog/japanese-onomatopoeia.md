@@ -22,6 +22,8 @@ After a downpour, you are *bisho-bisho* — soaking wet. If your shirt is damp r
 
 *Doki-doki* is a heart beating with nerves or excitement. *Waku-waku* is eager anticipation. *Suta-suta* describes walking briskly, while *noro-noro* is moving slowly and frustratingly. *Gata-gata* can be the rattling sound of a train, or a shaky condition. Repetition often creates the sense of continuing motion or intensity.
 
+For a deeper comparison of emotional mimetics, try [doki doki vs waku waku: heart racing, anticipation and suspense](/blog/doki-doki-waku-waku-meaning/), with eight original situations.
+
 ## How to learn them
 
 Do not memorize a giant list. Pick one word from something you can see today and attach it to a sentence: *Kono pan wa fuwa-fuwa da* (“This bread is fluffy”). The sound pattern is part of the memory. Japanese speakers use these words because they are efficient, not because they are trying to sound cute.
