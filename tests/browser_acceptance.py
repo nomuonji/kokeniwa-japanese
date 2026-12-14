@@ -1191,6 +1191,17 @@ def main():
                 assert panel.evaluate("(el)=>el.getBoundingClientRect().width <= document.documentElement.clientWidth")
                 panel.scroll_into_view_if_needed()
                 page.screenshot(path=str(OUT / ("seo-japanese-word-for-ghost-panel-"+name+".png")))
+                vocabulary=page.locator("table").filter(has=page.get_by_role("columnheader",name="Reading",exact=True))
+                assert vocabulary.count()==1 and vocabulary.locator("tbody tr").count()==10
+                cases=page.locator(".ghost-cases details")
+                assert cases.count()==4
+                for detail in cases.all():
+                    answer=detail.locator("p").first
+                    assert detail.get_attribute("open") is None and not answer.is_visible()
+                    detail.locator("summary").click()
+                    assert answer.is_visible()
+                    detail.locator("summary").click()
+                    assert detail.get_attribute("open") is None and not answer.is_visible()
                 for selector,count in [(".editorial-practice details",8),(".transfer-practice details",4)]:
                     exercises=page.locator(selector)
                     assert exercises.count()==count
