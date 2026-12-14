@@ -23,7 +23,7 @@
 <meta name="twitter:image" content="https://ja.kokeniwa.net/static/og/vocab.png?v=6a6f4c5f">
 <meta name="theme-color" content="#4d6a38">
 <meta name="application-name" content="Kokeniwa Japanese">
-<meta name="app-version" content="e11cc4cbb246fe73">
+<meta name="app-version" content="bac16d1b03c0c631">
 <link rel="icon" href="/static/favicon.svg?v=9d4d21ee" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/static/apple-touch-icon.png?v=fdbac90d">
 <link rel="manifest" href="/static/manifest.webmanifest">
@@ -35,12 +35,14 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@500;800&amp;display=swap">
 <link rel="stylesheet" href="/static/pop.css?v=957633ea">
+<link rel="stylesheet" href="/static/garden-pro.css?v=318d141b">
+
 
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-RKDRPD1LX3"></script>
 <script>
 window.dataLayer=window.dataLayer||[];
 function gtag(){dataLayer.push(arguments);}
-if(location.hostname==="ja.kokeniwa.net"){gtag("js",new Date());gtag("config","G-RKDRPD1LX3");}
+if(location.hostname==="ja.kokeniwa.net"){window.KokeniwaAnalyticsEnabled=true;gtag("js",new Date());gtag("config","G-RKDRPD1LX3");}
 </script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://ja.kokeniwa.net/"}, {"@type": "ListItem", "position": 2, "name": "Vocabulary", "item": "https://ja.kokeniwa.net/vocab/"}]}</script>
 </head>
@@ -93,7 +95,7 @@ if(location.hostname==="ja.kokeniwa.net"){gtag("js",new Date());gtag("config","G
       <span>Kokeniwa Japanese</span>
     </a>
     <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" hidden>Menu</button>
-    <nav id="main-nav" class="site-nav" aria-label="Main"><a href="/vocab/" class="active" aria-current="page">Vocabulary</a><a href="/quiz/">Grammar quiz</a><a href="/reading/">Sentences</a><a href="/reading/articles/">Long reading</a><a href="/blog/">Culture & language</a><a href="/books/">Books</a><a href="/fans/">Fan guides</a></nav>
+    <nav id="main-nav" class="site-nav" aria-label="Main"><a href="/library/">Library</a><a href="/vocab/" class="active" aria-current="page">Vocabulary</a><a href="/quiz/">Grammar quiz</a><a href="/reading/">Sentences</a><a href="/reading/articles/">Long reading</a><a href="/blog/">Culture & language</a><a href="/books/">Books</a><a href="/fans/">Fan guides</a></nav>
   </div>
 </header>
 </div>
@@ -105,11 +107,13 @@ if(location.hostname==="ja.kokeniwa.net"){gtag("js",new Date());gtag("config","G
 <p class="lead">Learn Japanese words from JLPT N5 to N1, plus themed sets and
 survival phrases — 5436 cards in total. Tap a card to flip between the
 Japanese word and its English meaning and reading. Free, no sign-up.</p>
+<p><a class="kw-entry" href="/word-search/">Search across all public vocabulary sets →</a></p>
 <h2>By JLPT level</h2>
 <p class="level-guide">New to Japanese? Start with <a href="/vocab/n5/">N5</a>. The levels progress from N5 (beginner) through N4, N3, and N2 to N1 (advanced).</p>
 <div class="card-grid"><a class="card card-jp" href="/vocab/n5/"><span class="card-icon">🌱</span><h2>JLPT N5 Vocabulary</h2><p>The most common Japanese words for absolute beginners. Everyday nouns, verbs and adjectives you meet first.</p><div class="card-meta">803 cards · tap to flip</div></a><a class="card card-jp" href="/vocab/n4/"><span class="card-icon">🌿</span><h2>JLPT N4 Vocabulary</h2><p>Elementary Japanese vocabulary. Build on N5 with words for daily conversations and simple texts.</p><div class="card-meta">600 cards · tap to flip</div></a><a class="card card-jp" href="/vocab/n3/"><span class="card-icon">🍃</span><h2>JLPT N3 Vocabulary</h2><p>Intermediate Japanese vocabulary bridging everyday and more abstract topics.</p><div class="card-meta">803 cards · tap to flip</div></a><a class="card card-jp" href="/vocab/n2/"><span class="card-icon">🌳</span><h2>JLPT N2 Vocabulary</h2><p>Upper-intermediate vocabulary for news, work and academic Japanese.</p><div class="card-meta">900 cards · tap to flip</div></a><a class="card card-jp" href="/vocab/n1/"><span class="card-icon">🎌</span><h2>JLPT N1 Vocabulary</h2><p>Advanced Japanese vocabulary — nuanced, formal and literary words for the highest JLPT level.</p><div class="card-meta">1000 cards · tap to flip</div></a></div>
 <h2>By theme</h2><div class="card-grid"><a class="card card-jp" href="/vocab/travel/"><span class="card-icon">🧳</span><h2>Travel Japanese</h2><p>Practical words for getting around Japan — stations, hotels, restaurants, shopping and emergencies.</p><div class="card-meta">250 cards · tap to flip</div></a><a class="card card-jp" href="/vocab/food/"><span class="card-icon">🍜</span><h2>Food &amp; Cooking Japanese</h2><p>Dishes, ingredients, flavors and restaurant Japanese — everything you need to eat well in Japan.</p><div class="card-meta">250 cards · tap to flip</div></a><a class="card card-jp" href="/vocab/anime/"><span class="card-icon">🎌</span><h2>Anime &amp; Casual Japanese</h2><p>Casual speech, slang and expressions you actually hear in anime, dramas and daily conversation.</p><div class="card-meta">250 cards · tap to flip</div></a><a class="card card-jp" href="/vocab/business/"><span class="card-icon">💼</span><h2>Business Japanese</h2><p>Keigo, office vocabulary and email phrases for working with Japanese companies.</p><div class="card-meta">250 cards · tap to flip</div></a><a class="card card-jp" href="/vocab/onomatopoeia/"><span class="card-icon">💥</span><h2>Japanese Onomatopoeia</h2><p>Giongo and gitaigo — the sound and mimetic words that make Japanese vivid and natural.</p><div class="card-meta">250 cards · tap to flip</div></a></div>
 <h2>Phrases</h2><div class="card-grid"><a class="card card-jp" href="/vocab/phrases/"><span class="card-icon">💬</span><h2>Survival Phrases</h2><p>Practical set phrases for travel and daily life in Japan — greetings, requests and essentials.</p><div class="card-meta">80 cards · tap to flip</div></a></div>
+<section class="ks-preview"><h2>Try four words from each theme</h2><p>Guess the meaning before opening each word. These are actual entries from the public practice sets.</p><section class="ks-set"><h3>Anime &amp; Casual Japanese</h3><div class="ks-grid"><details class="ks-word"><summary lang="ja"><ruby>まさか<rt>まさか</rt></ruby></summary><p>No way; surely not</p><a href="/vocab/anime/#w1">Practice this card →</a></details><details class="ks-word"><summary lang="ja"><ruby>そんな<rt>そんな</rt></ruby></summary><p>No...; not that</p><a href="/vocab/anime/#w2">Practice this card →</a></details><details class="ks-word"><summary lang="ja"><ruby>ありえない<rt>ありえない</rt></ruby></summary><p>That&#x27;s impossible; that&#x27;s unbelievable</p><a href="/vocab/anime/#w3">Practice this card →</a></details><details class="ks-word"><summary lang="ja"><ruby>本当に？<rt>ほんとうに</rt></ruby></summary><p>Really?; is that true?</p><a href="/vocab/anime/#w4">Practice this card →</a></details></div><p><a href="/vocab/anime/">Practice all 250 cards →</a></p></section><section class="ks-set"><h3>Japanese Onomatopoeia</h3><div class="ks-grid"><details class="ks-word"><summary lang="ja"><ruby>わくわく<rt>わくわく</rt></ruby></summary><p>feeling excited/thrilled</p><a href="/vocab/onomatopoeia/#w1">Practice this card →</a></details><details class="ks-word"><summary lang="ja"><ruby>どきどき<rt>どきどき</rt></ruby></summary><p>heart pounding (nervous/excited)</p><a href="/vocab/onomatopoeia/#w2">Practice this card →</a></details><details class="ks-word"><summary lang="ja"><ruby>はらはら<rt>はらはら</rt></ruby></summary><p>feeling anxious/on edge</p><a href="/vocab/onomatopoeia/#w3">Practice this card →</a></details><details class="ks-word"><summary lang="ja"><ruby>うきうき<rt>うきうき</rt></ruby></summary><p>feeling cheerful and buoyant</p><a href="/vocab/onomatopoeia/#w4">Practice this card →</a></details></div><p><a href="/vocab/onomatopoeia/">Practice all 250 cards →</a></p></section><section class="ks-set"><h3>Travel Japanese</h3><div class="ks-grid"><details class="ks-word"><summary lang="ja"><ruby>空港<rt>くうこう</rt></ruby></summary><p>airport</p><a href="/vocab/travel/#w1">Practice this card →</a></details><details class="ks-word"><summary lang="ja"><ruby>搭乗券<rt>とうじょうけん</rt></ruby></summary><p>boarding pass</p><a href="/vocab/travel/#w2">Practice this card →</a></details><details class="ks-word"><summary lang="ja"><ruby>手荷物<rt>てにもつ</rt></ruby></summary><p>baggage; carry-on luggage</p><a href="/vocab/travel/#w3">Practice this card →</a></details><details class="ks-word"><summary lang="ja"><ruby>預け荷物<rt>あずけにもつ</rt></ruby></summary><p>checked baggage</p><a href="/vocab/travel/#w4">Practice this card →</a></details></div><p><a href="/vocab/travel/">Practice all 250 cards →</a></p></section><section class="ks-set"><h3>Business Japanese</h3><div class="ks-grid"><details class="ks-word"><summary lang="ja"><ruby>名刺<rt>めいし</rt></ruby></summary><p>business card</p><a href="/vocab/business/#w1">Practice this card →</a></details><details class="ks-word"><summary lang="ja"><ruby>名刺交換<rt>めいしこうかん</rt></ruby></summary><p>exchanging business cards</p><a href="/vocab/business/#w2">Practice this card →</a></details><details class="ks-word"><summary lang="ja"><ruby>出社<rt>しゅっしゃ</rt></ruby></summary><p>coming to the office</p><a href="/vocab/business/#w3">Practice this card →</a></details><details class="ks-word"><summary lang="ja"><ruby>退社<rt>たいしゃ</rt></ruby></summary><p>leaving the office (also: resigning)</p><a href="/vocab/business/#w4">Practice this card →</a></details></div><p><a href="/vocab/business/">Practice all 250 cards →</a></p></section></section>
 <section class="vocab-preview" aria-labelledby="vocab-sample-title">
 <h2 id="vocab-sample-title">Try six beginner Japanese words in pairs</h2>
 <p>Start with three contrasts: expensive and cheap, hot and cold weather, near and far.
@@ -143,13 +147,14 @@ Each public trainer also links to its downloadable Anki CSV if you prefer review
   <div class="container">
     <p class="footer-brand"><img src="/static/kokemaru.svg?v=b8325e6d" alt="" width="44" height="46" loading="lazy">Kokeniwa Japanese</p>
     <p class="footer-tagline">Like moss over stone — grow your Japanese, little by little.</p>
-    <nav class="footer-nav" aria-label="Footer"><a href="/vocab/" class="active" aria-current="page">Vocabulary</a><a href="/quiz/">Grammar quiz</a><a href="/reading/">Sentences</a><a href="/reading/articles/">Long reading</a><a href="/blog/">Culture & language</a><a href="/books/">Books</a><a href="/fans/">Fan guides</a><a href="/vocab/phrases/">Everyday phrases</a><a href="/about/">About</a></nav>
+    <nav class="footer-nav" aria-label="Footer"><a href="/library/">Library</a><a href="/vocab/" class="active" aria-current="page">Vocabulary</a><a href="/quiz/">Grammar quiz</a><a href="/reading/">Sentences</a><a href="/reading/articles/">Long reading</a><a href="/blog/">Culture & language</a><a href="/books/">Books</a><a href="/fans/">Fan guides</a><a href="/vocab/phrases/">Everyday phrases</a><a href="/about/">About</a></nav>
 <p class="footer-sister">Sister site <a href="https://en.kokeniwa.net" hreflang="ja" rel="noopener">Kokeniwa English</a><span class="footer-sister-note">English study for Japanese speakers (site in Japanese)</span></p>
     <p class="footer-legal"><a href="/privacy/">Privacy Policy</a></p>
     <p class="copyright">&copy; Kokeniwa Japanese</p>
   </div>
 </footer>
-<script src="/static/experience.js?v=38b074b3" defer></script>
+<script src="/static/experience.js?v=07b273b6" defer></script>
+<script src="/static/public-navigation.js?v=ddde0f0e" defer></script>
 
 <script src="/static/announce.js?v=4e6f519c" defer></script>
 <script src="/static/pwa.js?v=5d9f4db9" defer></script>

@@ -23,7 +23,7 @@
 <meta name="twitter:image" content="https://ja.kokeniwa.net/static/og/default.png?v=6c4d9e7d">
 <meta name="theme-color" content="#4d6a38">
 <meta name="application-name" content="Kokeniwa Japanese">
-<meta name="app-version" content="e11cc4cbb246fe73">
+<meta name="app-version" content="bac16d1b03c0c631">
 <link rel="icon" href="/static/favicon.svg?v=9d4d21ee" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/static/apple-touch-icon.png?v=fdbac90d">
 <link rel="manifest" href="/static/manifest.webmanifest">
@@ -35,12 +35,14 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@500;800&amp;display=swap">
 <link rel="stylesheet" href="/static/pop.css?v=957633ea">
+<link rel="stylesheet" href="/static/garden-pro.css?v=318d141b">
+
 
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-RKDRPD1LX3"></script>
 <script>
 window.dataLayer=window.dataLayer||[];
 function gtag(){dataLayer.push(arguments);}
-if(location.hostname==="ja.kokeniwa.net"){gtag("js",new Date());gtag("config","G-RKDRPD1LX3");}
+if(location.hostname==="ja.kokeniwa.net"){window.KokeniwaAnalyticsEnabled=true;gtag("js",new Date());gtag("config","G-RKDRPD1LX3");}
 </script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "Kokeniwa Japanese", "description": "Free JLPT vocabulary flashcards for English speakers, plus Honne Japan — honest notes on Japanese language and culture behind the polite face.", "url": "https://ja.kokeniwa.net/", "inLanguage": "en"}</script>
 </head>
@@ -104,7 +106,7 @@ if(location.hostname==="ja.kokeniwa.net"){gtag("js",new Date());gtag("config","G
       <span>Kokeniwa Japanese</span>
     </a>
     <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" hidden>Menu</button>
-    <nav id="main-nav" class="site-nav" aria-label="Main"><a href="/vocab/">Vocabulary</a><a href="/quiz/">Grammar quiz</a><a href="/reading/">Sentences</a><a href="/reading/articles/">Long reading</a><a href="/blog/">Culture & language</a><a href="/books/">Books</a><a href="/fans/">Fan guides</a></nav>
+    <nav id="main-nav" class="site-nav" aria-label="Main"><a href="/library/">Library</a><a href="/vocab/">Vocabulary</a><a href="/quiz/">Grammar quiz</a><a href="/reading/">Sentences</a><a href="/reading/articles/">Long reading</a><a href="/blog/">Culture & language</a><a href="/books/">Books</a><a href="/fans/">Fan guides</a></nav>
   </div>
 </header>
 </div>
@@ -112,20 +114,34 @@ if(location.hostname==="ja.kokeniwa.net"){gtag("js",new Date());gtag("config","G
 
 
 
-<section class="hero home-hero">
-  <p class="eyebrow">Kokeniwa Japanese · Free, no sign-up</p>
-  <h1>Make Japanese part<br>of your everyday.</h1>
-  <p>Build your vocabulary, read in context, and check what you understand. Free practice, at your own pace.</p>
-  <div class="hero-actions"><a class="follow-btn" href="/vocab/n5/">Start with N5 vocabulary →</a><a href="/reading/articles/">Read a Japanese story →</a></div>
-  <p class="hero-bubble" aria-hidden="true">One word at a time!</p>
-  <img class="hero-mascot" src="/static/kokemaru.svg" alt="" width="132" height="142">
+<section class="hero home-hero kg-front">
+  <div class="kg-intro">
+    <p class="eyebrow"><img src="/static/kokemaru.svg" alt="" width="30" height="32">KOKENIWA JAPANESE · FREE, NO SIGN-UP</p>
+    <h1>Read Japanese.<br> Find your world.</h1>
+    <p>From your first JLPT words to the language of anime, daily life and Japanese culture. Learn the words, then meet them in context.</p>
+    <div class="hero-actions"><a class="kg-primary" href="/vocab/">Explore vocabulary →</a><a href="/library/">Find your lesson →</a></div>
+  </div>
+  
+<div class="kg-lesson">
+  <div class="kg-lesson-label"><span>TRY A SENTENCE</span><span>No.1</span></div>
+  <p class="kg-lesson-sentence" lang="ja">昨日、公園で猫を見ました。</p>
+  <p class="kg-lesson-prompt">What does this sentence mean? Read it before checking the English.</p>
+  <details><summary>Reveal the English</summary><p>Yesterday I saw a cat in the park.</p></details>
+  <a href="/reading/1/">Open the full practice question →</a>
+</div>
 </section>
+<nav class="kg-facts" aria-label="Public study materials">
+  <a href="/vocab/"><strong>5,436</strong><small>Vocabulary cards</small></a>
+  <a href="/reading/"><strong>200</strong><small>Reading questions</small></a>
+  <a href="/quiz/"><strong>N5–N1</strong><small>Grammar practice</small></a>
+</nav>
 <div class="learning-paths" aria-label="Choose your practice">
   <a href="/vocab/"><span>01 / Vocabulary</span><strong>Find your level</strong><small>JLPT N5–N1 and everyday themes →</small></a>
   <a href="/reading/articles/"><span>02 / Reading</span><strong>Read in context</strong><small>Stories with sentence translations →</small></a>
   <a href="/quiz/"><span>03 / Practice</span><strong>Check your understanding</strong><small>Multiple-choice Japanese quizzes →</small></a>
 </div>
 
+<section class="kg-home-entry"><div><h2>Find your next lesson</h2><p>Explore vocabulary, grammar, readings and culture guides in one place.</p></div><a class="kg-primary" href="/library/">Explore the library →</a></section>
 <div class="section-head"><h2>JLPT vocabulary by level</h2><a class="more" href="/vocab/">All sets →</a></div>
 <div class="card-grid level-grid"><a class="card card-jp" href="/vocab/n5/"><span class="card-icon">🌱</span><h2>JLPT N5 Vocabulary</h2><p>The most common Japanese words for absolute beginners. Everyday nouns, verbs and adjectives you meet first.</p><div class="card-meta">803 cards · tap to flip</div></a><a class="card card-jp" href="/vocab/n4/"><span class="card-icon">🌿</span><h2>JLPT N4 Vocabulary</h2><p>Elementary Japanese vocabulary. Build on N5 with words for daily conversations and simple texts.</p><div class="card-meta">600 cards · tap to flip</div></a><a class="card card-jp" href="/vocab/n3/"><span class="card-icon">🍃</span><h2>JLPT N3 Vocabulary</h2><p>Intermediate Japanese vocabulary bridging everyday and more abstract topics.</p><div class="card-meta">803 cards · tap to flip</div></a><a class="card card-jp" href="/vocab/n2/"><span class="card-icon">🌳</span><h2>JLPT N2 Vocabulary</h2><p>Upper-intermediate vocabulary for news, work and academic Japanese.</p><div class="card-meta">900 cards · tap to flip</div></a><a class="card card-jp" href="/vocab/n1/"><span class="card-icon">🎌</span><h2>JLPT N1 Vocabulary</h2><p>Advanced Japanese vocabulary — nuanced, formal and literary words for the highest JLPT level.</p><div class="card-meta">1000 cards · tap to flip</div></a></div>
 
@@ -206,13 +222,14 @@ in English/Japanese parallel editions.</p>
   <div class="container">
     <p class="footer-brand"><img src="/static/kokemaru.svg?v=b8325e6d" alt="" width="44" height="46" loading="lazy">Kokeniwa Japanese</p>
     <p class="footer-tagline">Like moss over stone — grow your Japanese, little by little.</p>
-    <nav class="footer-nav" aria-label="Footer"><a href="/vocab/">Vocabulary</a><a href="/quiz/">Grammar quiz</a><a href="/reading/">Sentences</a><a href="/reading/articles/">Long reading</a><a href="/blog/">Culture & language</a><a href="/books/">Books</a><a href="/fans/">Fan guides</a><a href="/vocab/phrases/">Everyday phrases</a><a href="/about/">About</a></nav>
+    <nav class="footer-nav" aria-label="Footer"><a href="/library/">Library</a><a href="/vocab/">Vocabulary</a><a href="/quiz/">Grammar quiz</a><a href="/reading/">Sentences</a><a href="/reading/articles/">Long reading</a><a href="/blog/">Culture & language</a><a href="/books/">Books</a><a href="/fans/">Fan guides</a><a href="/vocab/phrases/">Everyday phrases</a><a href="/about/">About</a></nav>
 <p class="footer-sister">Sister site <a href="https://en.kokeniwa.net" hreflang="ja" rel="noopener">Kokeniwa English</a><span class="footer-sister-note">English study for Japanese speakers (site in Japanese)</span></p>
     <p class="footer-legal"><a href="/privacy/">Privacy Policy</a></p>
     <p class="copyright">&copy; Kokeniwa Japanese</p>
   </div>
 </footer>
-<script src="/static/experience.js?v=38b074b3" defer></script>
+<script src="/static/experience.js?v=07b273b6" defer></script>
+<script src="/static/public-navigation.js?v=ddde0f0e" defer></script>
 
 <script src="/static/announce.js?v=4e6f519c" defer></script>
 <script src="/static/pwa.js?v=5d9f4db9" defer></script>
