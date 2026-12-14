@@ -31,6 +31,9 @@ For requests to wait and indirect responses, see [chotto matte meaning and chott
 
 For acceptance, frustration and intense feelings, read [shouganai and shikata ga nai in context](/blog/shouganai-meaning/).
 
+
+For the distinction between missing knowledge and missing understanding, see [wakaranai vs shiranai](/blog/wakaranai-shiranai-meaning/).
+
 ## The flexible four
 
 *Maji* means “seriously” or “for real.” *Maji de?* is “Really?” and *maji yabai* intensifies the reaction. {{めっちゃ|めっちゃ|meccha · very}} means “very” in casual speech: *meccha oishii* is “really delicious.” {{ウケる|うける|ukeru · hilarious}} literally relates to receiving a reaction, but in conversation it means something is funny or ridiculous.
