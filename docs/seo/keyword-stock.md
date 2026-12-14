@@ -493,6 +493,14 @@ Use group IDs as the planning units. Each group maps to an existing or proposed 
 |---|---:|---:|
 | kimochi warui meaning | 320 | 0 |
 
+### J-17 | 幽霊・怨霊・亡霊の場面別比較
+- Destination: /blog/japanese-word-for-ghost/
+- Dedicated search intent; move keyword ownership from japanese-word-for-demon. Existing stock metrics, not a new measurement.
+
+| Keyword | Monthly searches | Ads competition |
+|---|---:|---:|
+| japanese word for ghost | 480 | 0 |
+
 ### Planning cautions
 
 - Fan terms fujoshi/doujin and sugoi/demon/daijoubu/whereas have large demand but broad intent, strong incumbents, and unproven conversion; do not automatically prioritize them over specific tasks.
