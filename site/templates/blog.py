@@ -11,6 +11,7 @@ from pathlib import Path
 
 from lib.render import esc
 from templates import layout
+from templates.editorial import article_navigation
 
 INDEX_LEAD = ("Honest notes on Japanese language and culture — the real meanings "
               "behind the words and ideas, from someone who grew up with them.")
@@ -238,7 +239,25 @@ def _vocab_box(article):
         '</aside>')
 
 
+
+
+# Topic-level defaults; specific article links can be selected during editorial review.
+PRACTICE_LINKS = {
+    "Japanese Words": ("/vocab/", "Practice Japanese vocabulary", "Review vocabulary by level or topic.", "/books/", "Explore companion books"),
+    "Culture & Communication": ("/reading/", "Practice reading Japanese sentences", "Check how much you understand in context.", "/vocab/phrases/", "Review everyday phrases"),
+    "Real Tokyo": ("/vocab/phrases/", "Practice everyday Japanese", "Review practical phrases for your next encounter.", "/library/", "Explore the study library"),
+}
+
+
+def _practice_next(name):
+    href, action, desc, secondary, secondary_label = PRACTICE_LINKS.get(name, ("/library/", "Find your next resource", "Keep learning with free practice.", "/books/", "Explore books"))
+    return (f'<aside class="note-box" aria-label="Turn reading into practice"><h2>Turn reading into practice</h2>'
+            f'<p>{esc(desc)}</p><p><a class="follow-btn" href="{esc(href)}">{esc(action)} →</a> '
+            f'<a class="book-sitelink" href="{esc(secondary)}">{esc(secondary_label)} →</a></p></aside>')
+
+
 def render_article(cfg, article, related=()):
+    article_body, toc = article_navigation(article['html'], False)
     path = article_url(article)
     name, cls, _icon = _cat_meta(article)
     cat_html = _cat_link(name) if name else ""
@@ -251,16 +270,21 @@ def render_article(cfg, article, related=()):
   <div class="post-grid">{"".join(post_card(a) for a in related)}</div>
 </section>"""
     content = f"""
-<article class="topic-{cls}">
+<article class="topic-{cls} ke-article">
 <header class="article-header">
 <div class="post-head">{cat_html}{_meta_line(article)}</div>
 <h1>{esc(article["title"])}</h1>
+<p class="ke-dek">{esc(article.get("description", ""))}</p>
 </header>
+<div class="ke-article-grid">
+{toc}
 <div class="article-body">
-{article["html"]}
+{article_body}
 {_vocab_box(article)}
 </div>
+</div>
 </article>
+{_practice_next(name)}
 {related_html}
 """
     jsonld = {
@@ -284,4 +308,4 @@ def render_article(cfg, article, related=()):
         cfg, title=article["title"],
         description=article.get("description", article["title"]),
         path=path, content=content, jsonld=jsonld, og_type="article",
-        og_image=cover_og(article), breadcrumbs=crumbs, active_nav="/blog/")
+        og_image=cover_og(article), breadcrumbs=crumbs, active_nav="/blog/", wide=True)

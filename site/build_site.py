@@ -19,6 +19,8 @@ from lib.render import write_page
 from templates import fans as fans_tpl
 from templates import blog as blog_tpl
 from templates import pages as pages_tpl
+from templates import library as library_tpl
+from templates import word_search as word_search_tpl
 from templates import quiz as quiz_tpl
 from templates import vocab as vocab_tpl
 from templates import reading as reading_tpl
@@ -202,7 +204,7 @@ def build(cfg):
             emit(fans_tpl.url(guide), fans_tpl.render_guide(cfg, guide, fan_guides))
 
     # --- static pages ---
-    emit("/", pages_tpl.render_home(cfg, counts=counts, articles=articles))
+    emit("/", pages_tpl.render_home(cfg, counts=counts, articles=articles, reading_problems=reading_problems))
     emit("/about/", pages_tpl.render_about(cfg))
     emit("/books/", pages_tpl.render_books(cfg))
     emit(pages_tpl.ONOMATOPOEIA_BOOK_PATH, pages_tpl.render_onomatopoeia_book(cfg))
@@ -217,6 +219,10 @@ def build(cfg):
     write_page("404.html", pages_tpl.render_404(cfg))
 
     # --- static assets ---
+    # Public library includes sitemap routes and explicitly allowed public trainers.
+    emit("/word-search/", word_search_tpl.render(cfg), noindex=True)
+    emit("/library/", library_tpl.render(cfg, pages, indexable))
+
     static_src = config.SITE_DIR / "static"
     shutil.copytree(static_src, config.DIST_DIR / "static", dirs_exist_ok=True)
     sw_source = (static_src / "sw.js").read_text(encoding="utf-8")
@@ -233,8 +239,12 @@ def build(cfg):
             shutil.copy2(f, downloads / f.name)
 
     # --- sitemap (noindex excluded) / robots / _headers ---
+    lastmod = {blog_tpl.article_url(a): a.get("updated", a["date"]) for a in articles}
+    lastmod.update({reading_articles_tpl.article_url(a): a["date"] for a in long_readings})
     urls = "\n".join(
-        f"  <url><loc>{cfg['base_url']}{path}</loc></url>"
+        f"  <url><loc>{cfg['base_url']}{path}</loc>"
+        + (f"<lastmod>{lastmod[path]}</lastmod>" if path in lastmod else "")
+        + "</url>"
         for path in sorted(indexable))
     write_page("sitemap.xml",
                '<?xml version="1.0" encoding="UTF-8"?>\n'
@@ -258,6 +268,7 @@ def build(cfg):
   Cache-Control: no-cache, no-store, must-revalidate
 
 /downloads/*
+  X-Robots-Tag: noindex
   Cache-Control: public, max-age=86400
   Content-Disposition: attachment
 """)
