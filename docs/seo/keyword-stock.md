@@ -509,6 +509,14 @@ Use group IDs as the planning units. Each group maps to an existing or proposed 
 |---|---:|---:|
 | giri giri meaning | 140 | 0 |
 
+### J-19 | 驚き・真剣さ・強調の会話機能を区別
+- Destination: /blog/maji-de-meaning/
+- Existing stock metrics; no new volume measurement.
+
+| Keyword | Monthly searches | Ads competition |
+|---|---:|---:|
+| maji de meaning | 110 | 0 |
+
 ### Planning cautions
 
 - Fan terms fujoshi/doujin and sugoi/demon/daijoubu/whereas have large demand but broad intent, strong incumbents, and unproven conversion; do not automatically prioritize them over specific tasks.
