@@ -1200,6 +1200,15 @@ def main():
                     assert detail.locator("p").is_visible()
                     detail.locator("summary").click()
                     assert detail.get_attribute("open") is None
+                transfer=page.locator("details").filter(has=page.locator("summary",has_text=__import__("re").compile(r"^[1-6]\. ")))
+                assert transfer.count()==6
+                for detail in transfer.all():
+                    answer=detail.locator("p")
+                    assert detail.get_attribute("open") is None and not answer.is_visible()
+                    detail.locator("summary").click()
+                    assert answer.is_visible()
+                    detail.locator("summary").click()
+                    assert detail.get_attribute("open") is None and not answer.is_visible()
                 for link in page.locator(".ke-toc a").all():
                     assert page.evaluate("(h)=>!!document.getElementById(h.slice(1))",link.get_attribute("href"))
                 assert page.evaluate("document.documentElement.scrollWidth <= document.documentElement.clientWidth + 2")
