@@ -452,3 +452,37 @@ Use group IDs as the planning units. Each group maps to an existing or proposed 
 - Avoid copying competitor article structure, copyrighted manga panels or paid Kindle examples. Use original examples and evidence-backed definitions.
 - No new keyword database write; this repository is the canonical stock.
 
+## Existing articles without covered stock keywords
+
+The following legacy articles already existed on 2026-12-14. Their target queries may be outside this research stock, or precise coverage still needs review. They are **not** new article candidates. Check them before choosing any keyword. When a covered keyword is assigned, remove the corresponding exception. New non-SEO articles require an explicit per-file explanation here; new SEO articles must instead be linked to a covered keyword in this stock.
+
+- `content/blog/hanami.md` — legacy article; no confirmed covered stock keyword yet.
+- `content/blog/hikikomori.md` — legacy article; no confirmed covered stock keyword yet.
+- `content/blog/ikigai-venn-diagram.md` — legacy article; no confirmed covered stock keyword yet.
+- `content/blog/itadakimasu.md` — legacy article; no confirmed covered stock keyword yet.
+- `content/blog/izakaya.md` — legacy article; no confirmed covered stock keyword yet.
+- `content/blog/japanese-bathhouse-phrases.md` — legacy article; no confirmed covered stock keyword yet.
+- `content/blog/japanese-business-manners.md` — legacy article; no confirmed covered stock keyword yet.
+- `content/blog/japanese-counters.md` — legacy article; no confirmed covered stock keyword yet.
+- `content/blog/japanese-english-words.md` — legacy article; no confirmed covered stock keyword yet.
+- `content/blog/japanese-family-words.md` — legacy article; no confirmed covered stock keyword yet.
+- `content/blog/japanese-greetings.md` — legacy article; no confirmed covered stock keyword yet.
+- `content/blog/japanese-menu-words.md` — legacy article; no confirmed covered stock keyword yet.
+- `content/blog/japanese-particles-wa-ga.md` — legacy article; no confirmed covered stock keyword yet.
+- `content/blog/japanese-restaurant-phrases.md` — legacy article; no confirmed covered stock keyword yet.
+- `content/blog/japanese-seasonal-words.md` — legacy article; no confirmed covered stock keyword yet.
+- `content/blog/japanese-shrine-etiquette.md` — legacy article; no confirmed covered stock keyword yet.
+- `content/blog/japanese-table-manners.md` — legacy article; no confirmed covered stock keyword yet.
+- `content/blog/japanese-train-etiquette.md` — legacy article; no confirmed covered stock keyword yet.
+- `content/blog/japanese-travel-words.md` — legacy article; no confirmed covered stock keyword yet.
+- `content/blog/japanese-weather-words.md` — legacy article; no confirmed covered stock keyword yet.
+- `content/blog/kintsugi.md` — legacy article; no confirmed covered stock keyword yet.
+- `content/blog/kissaten.md` — legacy article; no confirmed covered stock keyword yet.
+- `content/blog/konbini.md` — legacy article; no confirmed covered stock keyword yet.
+- `content/blog/mottainai.md` — legacy article; no confirmed covered stock keyword yet.
+- `content/blog/omiyage-japanese-gift-giving.md` — legacy article; no confirmed covered stock keyword yet.
+- `content/blog/omotenashi.md` — legacy article; no confirmed covered stock keyword yet.
+- `content/blog/onsen-with-tattoos.md` — legacy article; no confirmed covered stock keyword yet.
+- `content/blog/sumimasen.md` — legacy article; no confirmed covered stock keyword yet.
+- `content/blog/things-to-do-in-tokyo-like-a-local.md` — legacy article; no confirmed covered stock keyword yet.
+- `content/blog/wabi-sabi.md` — legacy article; no confirmed covered stock keyword yet.
