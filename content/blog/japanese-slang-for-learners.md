@@ -37,6 +37,9 @@ For the distinction between missing knowledge and missing understanding, see [wa
 
 For the difference between a difficult task, a bothersome task and an indirect refusal, see [mendokusai vs muzukashii](/blog/mendokusai-muzukashii-meaning/).
 
+
+For confirmation, surprise and disbelief, read [hontou ni and uso in context](/blog/hontou-ni-uso-meaning/).
+
 ## The flexible four
 
 *Maji* means “seriously” or “for real.” *Maji de?* is “Really?” and *maji yabai* intensifies the reaction. {{めっちゃ|めっちゃ|meccha · very}} means “very” in casual speech: *meccha oishii* is “really delicious.” {{ウケる|うける|ukeru · hilarious}} literally relates to receiving a reaction, but in conversation it means something is funny or ridiculous.
