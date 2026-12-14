@@ -1184,7 +1184,7 @@ def main():
                 inspect(page,base+"/blog/otsukaresama-meaning/","seo-otsukaresama-meaning-"+name)
                 assert "/blog/otsukaresama-meaning/" in articles
                 situations=page.locator("table").filter(has=page.get_by_role("columnheader",name="English and use",exact=True))
-                assert situations.count()==1 and situations.locator("tbody tr").count()==8
+                assert situations.count()==1 and situations.locator("tbody tr").count()==12
                 assert page.locator(".kw-diagram-row").count()==3
                 diagram=page.locator(".kw-concept")
                 assert diagram.evaluate("(el)=>el.scrollWidth <= el.clientWidth + 2")
@@ -1193,6 +1193,10 @@ def main():
                 assert panel.evaluate("(el)=>el.getBoundingClientRect().width <= document.documentElement.clientWidth")
                 panel.scroll_into_view_if_needed()
                 page.screenshot(path=str(OUT / ("seo-otsukaresama-meaning-panel-"+name+".png")))
+                survey=page.locator("table").filter(has=page.get_by_role("columnheader",name="Reported choice (FY2024)",exact=True))
+                assert survey.count()==1
+                assert survey.locator("tbody tr").count()==3
+                assert survey.locator("tbody tr").first.locator("td").all_text_contents()==["お疲れ様（でした）","77.1%","71.2%"]
                 for selector,count in [(".editorial-practice details",8),(".transfer-practice details",4)]:
                     exercises=page.locator(selector)
                     assert exercises.count()==count
