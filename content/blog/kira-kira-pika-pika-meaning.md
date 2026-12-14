@@ -25,7 +25,7 @@ raw_html: true
 <p>The first line expresses admiration, the reply questions what can be inferred from the photo. No claim about a real person's life is needed.</p>
 <h2>Eight original context exercises</h2>
 <ol class="editorial-practice">
-<li><p>Stars are twinkling in the night sky. Which is the more typical choice, キラキラ or ピカピカに磨く?</p><details><summary>Reveal answer</summary><p>キラキラ光る. 磨く means polish; the scene does not involve polishing.</p></details></li>
+<li><p>Stars are twinkling in the night sky. Which is the more typical description of the twinkling: キラキラ光る or ギラギラ光る?</p><details><summary>Reveal answer</summary><p>キラキラ光る is the typical choice for twinkling stars. ギラギラ would emphasize more intense, glaring brightness.</p></details></li>
 <li><p lang="ja">靴を（　）に磨いた。</p><p>Choose キラキラ or ピカピカ for a conventional description of freshly polished shoes.</p><details><summary>Reveal answer</summary><p>ピカピカ. The expression highlights the shiny result of polishing.</p></details></li>
 <li><p>A clean glass sparkles in sunlight. Can both words be useful?</p><details><summary>Reveal answer</summary><p>Yes. ピカピカ can emphasize the clean shine; キラキラ can emphasize the sparkles. The intended focus matters.</p></details></li>
 <li><p lang="ja">ピカピカの新入生</p><p>Are the students literally giving off light?</p><details><summary>Reveal answer</summary><p>No. This playful description emphasizes newness: brand-new students.</p></details></li>
