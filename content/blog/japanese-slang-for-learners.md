@@ -19,6 +19,9 @@ For online fandom vocabulary, try our [gachikoi, yumejoshi and doutan kyohi prof
 
 For everyday reactions, [sugoi and sasuga in context](/blog/sugoi-sasuga-meaning/) explains praise, intensity and recognition with original dialogues.
 
+
+For a closer look at how the same slang reaction can express praise or trouble, see [yabai meaning in context](/blog/yabai-meaning/).
+
 ## The flexible four
 
 *Maji* means “seriously” or “for real.” *Maji de?* is “Really?” and *maji yabai* intensifies the reaction. {{めっちゃ|めっちゃ|meccha · very}} means “very” in casual speech: *meccha oishii* is “really delicious.” {{ウケる|うける|ukeru · hilarious}} literally relates to receiving a reaction, but in conversation it means something is funny or ridiculous.
