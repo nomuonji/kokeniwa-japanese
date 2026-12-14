@@ -25,7 +25,7 @@ def asset(path):
     h = hashlib.sha1(f.read_bytes()).hexdigest()[:8]
     return f"{path}?v={h}"
 
-NAV_ITEMS = [('/vocab/', 'Vocabulary'), ('/quiz/', 'Grammar quiz'), ('/reading/', 'Sentences'), ('/reading/articles/', 'Long reading'), ('/blog/', 'Culture & language'), ('/books/', 'Books'), ('/fans/', 'Fan guides')]
+NAV_ITEMS = [('/library/', 'Library'), ('/vocab/', 'Vocabulary'), ('/quiz/', 'Grammar quiz'), ('/reading/', 'Sentences'), ('/reading/articles/', 'Long reading'), ('/blog/', 'Culture & language'), ('/books/', 'Books'), ('/fans/', 'Fan guides')]
 
 
 
@@ -231,6 +231,7 @@ def page(cfg, *, title, description, path, content, breadcrumbs=None,
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@500;800&amp;display=swap">
 <link rel="stylesheet" href="{esc(asset("/static/pop.css"))}">
+{'<link rel="stylesheet" href="' + esc(asset('/static/library.css')) + '">' if path == '/library/' else ''}
 {'<link rel="stylesheet" href="' + esc(asset('/static/fans.css')) + '">' if path.startswith('/fans/') else ''}
 {_analytics_html(cfg)}{jsonld_html}
 </head>
