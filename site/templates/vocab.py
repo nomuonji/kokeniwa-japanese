@@ -155,19 +155,23 @@ def render_trainer(cfg, set_key, words):
         book = {"anime": ("/books/anime-manga-japanese-250/", "Anime & Manga Japanese in Context"),
                 "onomatopoeia": ("/books/japanese-onomatopoeia-250/", "Japanese Onomatopoeia in Context")}.get(set_key)
         if book:
-            next_study = (f'<section class="note-box" aria-label="Next study step"><h2>Go beyond the flashcards</h2>'
+            next_study = (f'<section class="note-box" aria-label="Companion workbook"><h2>Go beyond the flashcards</h2>'
                           f'<p>Explore the companion workbook for themed chapters and usage guidance.</p>'
                           f'<p><a href="{book[0]}">{esc(book[1])} — book details →</a></p></section>')
-        elif set_key in config.LEVEL_SETS:
+        elif set_key == "n2":
             next_study = (
                 '<section class="note-box" aria-label="Next study step"><h2>Know the words? Read a whole sentence.</h2>'
                 '<p>Practise combining vocabulary with grammar and context. The separate reading workbook includes detailed explanations.</p>'
-                f'<p><a href="/quiz/level/{set_key}/">Try grammar at this level →</a> · '
-                '<a href="/reading/">Try sentence practice →</a> · <a href="/books/#book-reading">Reading workbook</a></p></section>')
+                '<p><a href="/quiz/level/n2/">Try N2 grammar →</a> · <a href="/reading/">Try sentence practice →</a> · '
+                '<a href="/books/#book-reading">Reading workbook</a></p></section>')
+        elif set_key in config.LEVEL_SETS:
+            next_study = (f'<nav class="note-box" aria-label="Related practice"><h2>Put vocabulary into sentences</h2>'
+                          f'<p><a href="/quiz/level/{set_key}/">Try grammar at this level →</a> · '
+                          '<a href="/reading/">Try sentence practice →</a></p></nav>')
         else:
-            next_study = ('<section class="note-box" aria-label="Next study step"><h2>Use words in context</h2>'
+            next_study = ('<nav class="note-box" aria-label="Related practice"><h2>Use words in context</h2>'
                           '<p><a href="/reading/articles/">Explore bilingual reading practice →</a> · '
-                          '<a href="/collocations/">Try the public collocations sample →</a></p></section>')
+                          '<a href="/collocations/">Try the public collocations sample →</a></p></nav>')
     content = f"""
 <h1>{esc(vset["title"])}</h1>
 <p class="lead">{total} cards, shown 48 at a time. Search by Japanese, English, kana, or romaji.
