@@ -218,7 +218,7 @@ def build(cfg):
     write_page("404.html", pages_tpl.render_404(cfg))
 
     # --- static assets ---
-    # Public library uses the exact sitemap eligibility set; no private decks or bonuses.
+    # Public library includes sitemap routes and explicitly allowed public trainers.
     emit("/library/", library_tpl.render(cfg, pages, indexable))
 
     static_src = config.SITE_DIR / "static"
