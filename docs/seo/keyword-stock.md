@@ -474,6 +474,16 @@ Use group IDs as the planning units. Each group maps to an existing or proposed 
 | otsukaresama meaning | 1300 | 0 |
 | otsukaresama reply | 10 | 0 |
 
+### J-15 | うるさい：音・干渉・こだわり・命令
+- Destination: /blog/urusai-meaning/
+- Edge: 音量の描写、口出しへの反応、専門知識・こだわり、黙れとの強さの違いを対話と助詞で読み分ける。
+- Original stock metrics; no new search-volume measurement.
+
+| Keyword | Monthly searches | Ads competition |
+|---|---:|---:|
+| urusai meaning | 720 | 0 |
+| urusai vs damare | 20 | 0 |
+
 ### Planning cautions
 
 - Fan terms fujoshi/doujin and sugoi/demon/daijoubu/whereas have large demand but broad intent, strong incumbents, and unproven conversion; do not automatically prioritize them over specific tasks.
