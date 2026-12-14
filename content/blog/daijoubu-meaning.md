@@ -56,7 +56,7 @@ vocab: 大丈夫|だいじょうぶ|daijoubu · okay; 結構|けっこう|kekkou
 <p>That last clarification is explicit but can sound blunt depending on the setting. In ordinary service conversation, a shorter check such as <span lang="ja">袋はなしでよろしいですか</span> (Is no bag okay?) is often smoother. If the answer could affect health, safety, money or consent, prioritize clarity over elegance.</p>
 <h2>Eight-question context test: do you know what happens next?</h2>
 <p>Choose the most plausible outcome before opening each answer. Some examples are intentionally underdetermined. All conversations here are original examples, not transcripts or quotations from anime.</p>
-<ol>
+<ol class="editorial-practice">
 <li><p lang="ja">店員：ストローはご利用ですか。<br>客：大丈夫です。</p><p>Does the customer probably want a straw?</p><details><summary>Reveal answer</summary><p>Probably not. The clerk offered an optional item. The reply suggests the customer is fine without it, though a gesture or follow-up can clarify.</p></details></li>
 <li><p lang="ja">A：この椅子、使ってもいいですか。<br>B：はい、大丈夫です。</p><p>Is the chair likely available for A to use?</p><details><summary>Reveal answer</summary><p>Yes, if B can authorize it. The question is about permission, and B accepts the action.</p></details></li>
 <li><p lang="ja">A：お腹、痛いの？ 大丈夫？<br>B：まだちょっと痛い。</p><p>Did B confirm that everything is fine?</p><details><summary>Reveal answer</summary><p>No. B says it still hurts a little. Translate the actual answer, not the question that preceded it.</p></details></li>
