@@ -195,3 +195,248 @@ The baseline is transferred from the previous Treasury batch; legacy competition
 | japanese sound effects words | 50 | 0 |
 | japanese mimetic words | 20 | 0 |
 
+## Grouped edge expansion — 2026-12-14
+
+Scope: follow-up research for the previous five edge themes. All rows below have nonzero Google Ads historical volume (Dec 2025–Nov 2026; Japan/ja or US/en as above). Priority A/B is research priority, not predicted SEO ease. Organic competition is a qualitative cluster assessment, not paid competition or a complete localized Google ranking check. Sources are observed public search results, not evidence of absent features. Treat related variants as overlapping; do not sum volumes. Zero/missing-volume ideas omitted.
+
+Use group IDs as the planning units. Each group maps to an existing or proposed hub; individual rows are query opportunities, not a mandate for individual pages. Preserve intentional noindex and Kindle paid material. Broad/high-volume meaning queries must satisfy basic translation intent before the distinctive exercise. No pages published in this research pass.
+
+### J-01 | 推しの距離感：ガチ恋・夢女子・神推し
+
+- Priority: A
+- Destination: /fans/ → fandom vocabulary hub（候補）
+- Edge: 架空のファンプロフィール/交換投稿を読んで推し・ガチ恋・夢・同担拒否の区別を学ぶ。語の使われ方にはコミュニティ差がある。人の心理・属性は断定しない。
+- Organic competition: 高。専門のOshi Labはガチ恋と夢女子等の比較、Yumejoは専用用語辞典を提供。定義だけでは勝てない。
+- Competitor/own-site evidence (2026-12-14): https://oshifuturelab.com/en/articles/gachikoi/ ; https://yumejo.com/en/guide/glossary/yume-joshi ; https://www.japandict.com/%E3%82%AC%E3%83%81%E6%81%8B
+- Next gate: 公開投稿の個人情報を転用せず、自作の読解例で場面選択を検証。oshikatsu meaning既存候補と接続。
+
+| Keyword | Monthly searches | Ads competition |
+|---|---:|---:|
+| gachikoi meaning | 1000 | 0 |
+| yumejoshi meaning | 480 | 0 |
+| kamioshi meaning | 480 | 0 |
+| oshi mark meaning | 170 | 0 |
+| hako oshi meaning | 30 | 0 |
+| otaku slang | 30 | 0 |
+| oshi vs bias | 20 | 0 |
+| oshimen meaning | 10 | 0 |
+| 同担拒否 meaning | 10 | 0 |
+| doutan kyohi meaning | 10 | 0 |
+| fujoshi meaning | 14800 | 0 |
+| doujin meaning | 14800 | 0 |
+
+### J-02 | 推し活実用品：痛バ・チェキ・特典ラベル
+
+- Priority: A
+- Destination: /fans/ita-bag-sizes/ + /fans/ita-bag-inserts/ + /fans/cheki-photo-sizes/ + /fans/japanese-preorder-labels/
+- Edge: 既存の計算器と実寸比較を使い、海外ファンが日本語の商品仕様から購入判断できるようにする。収納・缶バッジ配置・特典の読み方は意図別にまとめる。
+- Organic competition: 高（物販・専門店）。ita bag insertは購入意図が強い。Kokeniwa既存の実寸計算器・インサート案内が検索で観測されたため改稿優先。
+- Competitor/own-site evidence (2026-12-14): https://ja.kokeniwa.net/fans/ita-bag-sizes/ ; https://ja.kokeniwa.net/fans/ita-bag-inserts/ ; https://www.itabag.co/blogs/learn/ita-bag-display-guide ; https://myitabag.com/blogs/ideas/what-size-insert-for-your-ita-bag
+- Next gate: 実寸・メーカー仕様・計算結果を確認。商品ページ意図を奪えると断定しない。
+
+| Keyword | Monthly searches | Ads competition |
+|---|---:|---:|
+| ita bag insert | 1000 | 87 |
+| ita bag ideas | 590 | 24 |
+| ita bag layout | 140 | 3 |
+| oshikatsu crafts | 390 | 1 |
+| oshikatsu ideas | 170 | 0 |
+| oshikatsu bag | 390 | 86 |
+| cheki photo | 90 | 0 |
+| tokuten meaning | 30 | 0 |
+| can badge meaning | 10 | 0 |
+
+### J-03 | 暗闇・影・虚無の選択辞典
+
+- Priority: A
+- Destination: /blog/ → dark Japanese vocabulary hub（候補）
+- Edge: 影/陰/闇/虚無/空虚/奈落などを創作場面と語域で選ぶ。単語の訳・読み・自然な複合語、非自然な造語を分け、作例で語感を比較。
+- Organic competition: 中〜高、辞書・比較記事が存在。個別語のSERPは未精査。
+- Competitor/own-site evidence (2026-12-14): https://tangorin.com/kanji/shadow ; https://www.alexrockinjapanese.com/how-to-say-darkness-in-japanese/
+- Next gate: 創作用と単純翻訳意図を分ける。近義語を同一ハブの節にまとめる。
+
+| Keyword | Monthly searches | Ads competition |
+|---|---:|---:|
+| japanese word for shadow | 2900 | 0 |
+| japanese word for void | 720 | 0 |
+| japanese word for abyss | 30 | 0 |
+| japanese word for black | 880 | 0 |
+| japanese word for emptiness | 10 | 0 |
+| japanese word for dark shadow | 10 | 0 |
+| japanese word for dark soul | 10 | 0 |
+
+### J-04 | 妖怪・悪魔・呪い・幻想世界の語彙
+
+- Priority: A
+- Destination: /blog/ → supernatural vocabulary hub（候補）
+- Edge: 鬼/悪魔/魔王/妖怪/幽霊/怨霊などを同じ英訳に潰さず、伝承・宗教・現代フィクションの用例を分離。架空名・台詞の語を選ぶ。
+- Organic competition: 高。専門学習サイトにも鬼・悪魔・魔王の比較あり。単純な類義語解説では不十分。
+- Competitor/own-site evidence (2026-12-14): https://www.yuki.academy/learn/demon-in-japanese
+- Next gate: 民俗・宗教的説明は一次資料等で裏付ける。創作の用語と実際の信仰を混同しない。
+
+| Keyword | Monthly searches | Ads competition |
+|---|---:|---:|
+| japanese word for demon | 9900 | 0 |
+| japanese word for ghost | 480 | 0 |
+| japanese word for nightmare | 480 | 0 |
+| japanese word for cursed | 90 | 0 |
+| japanese word for curse | 90 | 0 |
+| japanese word for dark angel | 40 | 0 |
+| japanese word for fallen angel | 140 | 0 |
+| japanese word for chaos | 590 | 0 |
+| japanese word for destruction | 50 | 0 |
+| japanese word for illusion | 40 | 0 |
+| japanese word for reincarnation | 20 | 0 |
+
+### J-05 | 黄昏・沈黙・喪失の文学語彙
+
+- Priority: B
+- Destination: /blog/ → literary vocabulary hub（候補）
+- Edge: 黄昏/夕暮れ/薄暮・月明かり/月光・静寂/沈黙、憂鬱/切なさ等を日常・文学・命名用途の違いとして扱う。短いオリジナル例文から選ぶ。
+- Organic competition: 未確定。広いdark vocabularyの関連調査のみ。個別SERPが必要。
+- Competitor/own-site evidence (2026-12-14): https://www.alexrockinjapanese.com/how-to-say-darkness-in-japanese/
+- Next gate: 単なる美しい言葉リストにしない。書籍への転換は別途測る。
+
+| Keyword | Monthly searches | Ads competition |
+|---|---:|---:|
+| japanese word for silence | 590 | 0 |
+| japanese word for dusk | 210 | 0 |
+| japanese word for twilight | 40 | 0 |
+| japanese word for moonlight | 140 | 0 |
+| japanese word for dark moon | 110 | 0 |
+| japanese word for eclipse | 70 | 0 |
+| japanese word for despair | 30 | 0 |
+| japanese word for solitude | 10 | 0 |
+| japanese word for melancholy | 10 | 0 |
+| japanese word for longing | 10 | 0 |
+| japanese word for forgotten | 20 | 0 |
+| japanese word for bittersweet | 20 | 0 |
+| japanese word for decay | 20 | 0 |
+| japanese word for fate | 90 | 0 |
+| japanese word for eternal | 50 | 0 |
+| japanese word for revenge | 40 | 0 |
+
+### J-06 | 漫画SFX：音のないコマを読む
+
+- Priority: A
+- Destination: /blog/japanese-onomatopoeia/ → /books/japanese-onomatopoeia-250/
+- Edge: 原作のコマではなく独自の1コマを作り、同じ絵で効果音を差し替え、読者の解釈を選ばせる。辞書用途と翻訳用途を先に満たす。
+- Organic competition: 高。Magavisの30語翻訳一覧、BasicCATの翻訳方法、学習サイトの音声付き解説あり。
+- Competitor/own-site evidence (2026-12-14): https://magavis.com/guides/translate-manga-sound-effects/ ; https://www.basiccat.org/how-to-translate-japanese-manga-sound-effects/ ; https://ikuzojapanese.com/guides/japanese-onomatopoeia
+- Next gate: 漫画の無断転載なし。既存書籍の全語・例文を公開しない。
+
+| Keyword | Monthly searches | Ads competition |
+|---|---:|---:|
+| manga sound effects list | 70 | 0 |
+| manga sound effects english | 20 | 0 |
+| manga sound effects words | 30 | 0 |
+| manga sfx translation | 40 | 0 |
+| manga sfx dictionary | 10 | 0 |
+| japanese onomatopoeia for explosion | 20 | 0 |
+| japanese onomatopoeia for sleeping | 10 | 0 |
+| japanese onomatopoeia for wind | 10 | 0 |
+| japanese onomatopoeia for smiling | 10 | 0 |
+
+### J-07 | 感情・質感オノマトペの最小対
+
+- Priority: A
+- Destination: /blog/japanese-onomatopoeia/ → feeling/texture 比較ページ候補
+- Edge: ドキドキ（緊張も興奮も）・ワクワク（期待）を場面で使い分け、キラキラ/ピカピカ、さらさら/ふわふわを質感・対象で比較。音声や独自イラストは必要に応じる。
+- Organic competition: 高。Ikuzo/Yuki等の音声・意味解説とdoki/waku/hara比較が既に存在。
+- Competitor/own-site evidence (2026-12-14): https://ikuzojapanese.com/guides/japanese-onomatopoeia ; https://www.yuki.academy/learn/japanese-onomatopoeia ; https://blog.kano.ac/2018/02/07/doki-doki-dokidoki-waku-waku-wakuwaku-hara-hara-harahara/
+- Next gate: 一語の意味ページを乱造せず比較意図・既存内容で分ける。購入特典を保護。
+
+| Keyword | Monthly searches | Ads competition |
+|---|---:|---:|
+| doki doki meaning | 4400 | 0 |
+| waku waku meaning | 590 | 0 |
+| kira kira meaning | 210 | 0 |
+| pika pika meaning | 110 | 0 |
+| fuwafuwa meaning | 110 | 0 |
+| sara sara meaning | 30 | 0 |
+| goro goro meaning | 30 | 0 |
+| paku paku meaning | 50 | 0 |
+| niko niko meaning | 40 | 0 |
+| ira ira meaning | 10 | 0 |
+| gacha gacha meaning | 10 | 0 |
+| zaa zaa meaning | 20 | 0 |
+
+### J-08 | Yes/Noが逆転する返事
+
+- Priority: A
+- Destination: /blog/ → pragmatic refusal hub（候補）
+- Edge: 大丈夫です・いいです・結構ですを申し出/依頼/安否確認で差し替える。判断できない会話には聞き返しの選択肢を示す。
+- Organic competition: 高。ARC日本語学校、HiKana、Japan Nowなどは曖昧さ・返答・例文を既に説明し、一部に英訳開示機能もある。
+- Competitor/own-site evidence (2026-12-14): https://arc.ac.jp/Tokyo/en/mimi-bunpou007/ ; https://hikana.chat/learn/daijoubu/ ; https://thejapannow.com/articles/daijoubu-meaning/
+- Next gate: 正解が文脈で一意に決まらない例を含む比較演習。単純な意味解説より有用か比較。
+
+| Keyword | Monthly searches | Ads competition |
+|---|---:|---:|
+| daijoubu meaning | 6600 | 0 |
+| daijoubu desu meaning | 880 | 0 |
+| ii desu meaning | 30 | 0 |
+| kekkou desu meaning | 50 | 0 |
+| hai meaning japanese | 1000 | 0 |
+| un meaning japanese | 50 | 0 |
+| sou desu ne meaning | 140 | 0 |
+| sou ka meaning | 70 | 0 |
+| maa maa meaning | 10 | 0 |
+| enryo meaning | 10 | 0 |
+
+### J-09 | 温度差のある反応・断り・本音
+
+- Priority: A
+- Destination: /blog/japanese-slang-for-learners/ + /reading/category/discourse-and-implication/
+- Edge: すごい/さすが/嘘/なんで/別に/めんどくさい/難しい等の反応が褒め・驚き・不満・保留などどれに近いか会話で判断。人の本心は決めつけず別解を示す。
+- Organic competition: 高と仮定、返答系の競合は既にある。各語は個別未精査。
+- Competitor/own-site evidence (2026-12-14): https://blog.gokigen.jp/daijoubu-meaning/ ; https://hikana.chat/learn/daijoubu/
+- Next gate: 読みと一般的意味を先に提供。書籍導線は関連性がある場合だけ。
+
+| Keyword | Monthly searches | Ads competition |
+|---|---:|---:|
+| sugoi meaning | 14800 | 0 |
+| sasuga meaning | 590 | 0 |
+| hontou ni meaning | 90 | 0 |
+| uso meaning japanese | 170 | 0 |
+| nande meaning | 880 | 0 |
+| nan de mo nai meaning | 30 | 0 |
+| betsu ni meaning | 90 | 0 |
+| mendokusai meaning | 320 | 0 |
+| muzukashii meaning | 390 | 0 |
+| shiranai meaning | 260 | 0 |
+| wakaranai meaning | 480 | 0 |
+| shouganai meaning | 210 | 0 |
+| shikata ga nai meaning | 320 | 0 |
+| chotto matte meaning | 2400 | 0 |
+| yabai japanese meaning | 480 | 0 |
+| yabai slang | 10 | 0 |
+| yabai meaning anime | 10 | 0 |
+| ki wo tsukete meaning | 20 | 0 |
+
+### J-10 | 一人称・二人称が人物像を変える
+
+- Priority: A
+- Destination: /books/anime-manga-japanese-250/ + /blog/japanese-slang-for-learners/
+- Edge: 同一の発話を俺/僕/私、お前/君/あなたで差し替え、場面・親密度・話者の演出を比較。性別や人格を一義的に推定しない。罵倒表現は理解中心。
+- Organic competition: 未確定。anime語彙競合は日常代替まで扱うため、個別の人称比較が必要。
+- Competitor/own-site evidence (2026-12-14): https://animei.space/en/words/chotto/
+- Next gate: 創作会話と日常の用法を分ける。既存書籍へ接続。
+
+| Keyword | Monthly searches | Ads competition |
+|---|---:|---:|
+| omae meaning | 480 | 0 |
+| anta meaning | 320 | 0 |
+| kimi vs anata | 170 | 0 |
+| ore vs boku | 170 | 0 |
+| atashi vs watashi | 170 | 0 |
+| senpai vs sensei | 1000 | 0 |
+| urusai vs damare | 20 | 0 |
+| baka vs aho | 20 | 0 |
+
+### Planning cautions
+
+- Fan terms fujoshi/doujin and sugoi/demon/daijoubu/whereas have large demand but broad intent, strong incumbents, and unproven conversion; do not automatically prioritize them over specific tasks.
+- Commercial ita bag variants with strong retail intent are not default article targets; target fit/layout queries using existing tools.
+- Avoid copying competitor article structure, copyrighted manga panels or paid Kindle examples. Use original examples and evidence-backed definitions.
+- No new keyword database write; this repository is the canonical stock.
+
