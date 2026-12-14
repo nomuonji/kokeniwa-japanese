@@ -443,6 +443,16 @@ Use group IDs as the planning units. Each group maps to an existing or proposed 
 |---|---:|---:|
 | ni vs de japanese | 110 | 2 |
 
+### J-12 | 自他動詞・結果状態の比較
+
+- Priority: P2 (existing stock regrouped; no new demand measurement)
+- Destination: /blog/japanese-transitive-intransitive-verbs/
+- Edge: 文法の誤読診断・独自演習・関連読解教材への接続。一般的な問題一覧ではなく、構造と意味を比較する。
+
+| Keyword | Monthly searches | Ads competition |
+|---|---:|---:|
+| japanese transitive and intransitive verbs | 110 | 1 |
+
 ### Planning cautions
 
 - Fan terms fujoshi/doujin and sugoi/demon/daijoubu/whereas have large demand but broad intent, strong incumbents, and unproven conversion; do not automatically prioritize them over specific tasks.
