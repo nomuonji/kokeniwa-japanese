@@ -452,6 +452,103 @@ Use group IDs as the planning units. Each group maps to an existing or proposed 
 - Avoid copying competitor article structure, copyrighted manga panels or paid Kindle examples. Use original examples and evidence-backed definitions.
 - No new keyword database write; this repository is the canonical stock.
 
+## Evidence-first keyword stock — 2026-12-14
+
+Purpose: prioritize queries for which original, inspectable learning resources or real-world evidence deliver material value beyond generated prose. This is an editorial quality hypothesis, not a measured AI-classification or Google-ranking probability. Google guidance: https://developers.google.com/search/docs/fundamentals/using-gen-ai-content/ . Demand: Google Ads historical proxy, Dec 2025–Nov 2026, US/en. Ads competition is not SEO difficulty. Organic competition labels below are cluster-level observations or explicitly unverified. Do not add volumes of close variants. No page creation is authorized by this list alone.
+
+Audience hypotheses: japan-context-consumer v0.1 r1; otaku-consumer v0.5 r5; search demand measured independently. Production gate: identify actual sources/rights, inspect existing page, specify original artifact, verify factual/educational correctness and usability; if these cannot be delivered, do not produce an article. Never claim first-hand experience or tests not actually performed. Prefer substantive upgrades of existing canonical pages. For an unassigned group, related rows are not individual page mandates.
+
+### Q-J01 | Printable reading and grammar practice
+
+- Organic competition: High: interactive practice and printables already exist: https://www.readnihongo.com/ ; https://tokidoki.meertens.dev/ . Exact SERPs not checked.
+- Required original deliverable / release gate: Original level-labelled passages, answer keys on separate pages, actual print layout checks, explanations with transfer questions. Do not copy paid Kindle material or imply official JLPT questions.
+
+| Keyword | Monthly searches | Ads competition | Coverage status | Existing page |
+|---|---:|---:|---|---|
+| japanese reading practice pdf | 590 | 0 | review | [/reading/](https://ja.kokeniwa.net/reading/) |
+| jlpt n5 reading practice pdf | 10 | 0 | review | [/reading/](https://ja.kokeniwa.net/reading/) |
+| jlpt n4 reading practice pdf | 10 | 0 | review | [/reading/](https://ja.kokeniwa.net/reading/) |
+| jlpt n3 reading practice pdf | 10 | 0 | review | [/reading/](https://ja.kokeniwa.net/reading/) |
+| japanese particles worksheet | 10 | 2 | review | [/quiz/category/particles/](https://ja.kokeniwa.net/quiz/category/particles/) |
+| japanese particles practice pdf | 10 | 0 | review | [/quiz/category/particles/](https://ja.kokeniwa.net/quiz/category/particles/) |
+| japanese grammar worksheets | 20 | 0 | review | [/quiz/](https://ja.kokeniwa.net/quiz/) |
+| japanese worksheets pdf | 30 | 3 | review | [/quiz/](https://ja.kokeniwa.net/quiz/) |
+| japanese hiragana worksheet | 70 | 33 | unassigned | — |
+
+### Q-J02 | Verb forms and counters: testable practice
+
+- Organic competition: High: competitors already provide printable worksheets, answer keys and online quizzes https://nexaprova.com/tools/japanese/verb-conjugation-quiz ; https://nihoner.com/japanese-verb-conjugation-practice/ .
+- Required original deliverable / release gate: Check current quizzes, then add original minimal pairs with verb class, actual sentence context, and error-specific feedback; print a matching chart only if usable. Do not duplicate existing practice routes.
+
+| Keyword | Monthly searches | Ads competition | Coverage status | Existing page |
+|---|---:|---:|---|---|
+| japanese verb conjugation practice | 480 | 3 | review | [/quiz/category/verb-forms/](https://ja.kokeniwa.net/quiz/category/verb-forms/) |
+| japanese verb conjugation chart | 1000 | 13 | review | [/quiz/category/verb-forms/](https://ja.kokeniwa.net/quiz/category/verb-forms/) |
+| japanese verb conjugation worksheet | 10 | 0 | review | [/quiz/category/verb-forms/](https://ja.kokeniwa.net/quiz/category/verb-forms/) |
+| japanese verb conjugation quiz | 30 | 0 | review | [/quiz/category/verb-forms/](https://ja.kokeniwa.net/quiz/category/verb-forms/) |
+| japanese counters chart | 110 | 8 | review | [/blog/japanese-counters/](https://ja.kokeniwa.net/blog/japanese-counters/) |
+| japanese counters quiz | 10 | 0 | review | [/quiz/category/counters/](https://ja.kokeniwa.net/quiz/category/counters/) |
+| japanese particles chart | 90 | 10 | review | [/quiz/category/particles/](https://ja.kokeniwa.net/quiz/category/particles/) |
+
+### Q-J03 | Read Japanese food packaging, dates and receipts
+
+- Organic competition: High: official English guides exist https://www.caa.go.jp/en/policy/food_labeling/ ; competitor uses examples https://japanlifenotes.com/expiry-dates-japan/ . No gap claimed.
+- Required original deliverable / release gate: Use actual original photographs or clearly labelled reconstructed labels with CAA source and field-by-field glosses. Distinguish date type, storage and nutrition units; never promise food safety from a photo. Receipts are a separate task; redact all personal details.
+
+| Keyword | Monthly searches | Ads competition | Coverage status | Existing page |
+|---|---:|---:|---|---|
+| japanese food labels | 1900 | 0 | unassigned | — |
+| japanese food label translation | 10 | 0 | unassigned | — |
+| japanese nutrition label | 140 | 0 | unassigned | — |
+| japanese expiration date format | 590 | 0 | unassigned | — |
+| japanese best before date | 10 | 0 | unassigned | — |
+| japanese receipt | 1300 | 0 | unassigned | — |
+| japanese receipt translation | 10 | 0 | unassigned | — |
+| japanese date format | 1000 | 0 | unassigned | — |
+
+### Q-J04 | Laundry care and household controls
+
+- Organic competition: High for laundry: official current/legacy tables https://www.caa.go.jp/policies/policy/representation/household_goods/guide/wash_02.html ; https://www.caa.go.jp/policies/policy/representation/household_goods/guide/wash.html ; competitor https://guide.ikuracart.org/en/read-japanese-clothing-care-labels/ . Appliance exact SERPs unverified.
+- Required original deliverable / release gate: Show dated genuine labels or original diagrams tied to current/legacy standards. For appliances use identified model and verified manufacturer manual; no universal assumptions. Add Japanese reading/glosses and model-specific examples, not generic travel advice.
+
+| Keyword | Monthly searches | Ads competition | Coverage status | Existing page |
+|---|---:|---:|---|---|
+| japanese laundry symbols | 720 | 29 | unassigned | — |
+| japanese washing machine translation | 10 | 0 | unassigned | — |
+| japanese washing machine symbols | 10 | 0 | unassigned | — |
+| japanese washing machine buttons | 10 | 0 | unassigned | — |
+| japanese air conditioner remote translation | 10 | 0 | unassigned | — |
+| japanese air conditioner remote | 20 | 0 | unassigned | — |
+| japanese toilet buttons | 110 | 6 | unassigned | — |
+
+### Q-J05 | Read real-world Japanese signs and formats
+
+- Organic competition: Unverified: individual SERPs not sampled; transport and address official sources must be checked before production.
+- Required original deliverable / release gate: Label real signs or original example diagrams, with reading, literal meaning and what action the user takes. Verify actual operator guidance and date; do not invent ticket examples as real. Use existing travel/menu articles for overlapping intent.
+
+| Keyword | Monthly searches | Ads competition | Coverage status | Existing page |
+|---|---:|---:|---|---|
+| japanese address example | 260 | 0 | unassigned | — |
+| japanese address order | 10 | 0 | unassigned | — |
+| japanese address format example | 10 | 0 | unassigned | — |
+| japanese menu translation | 20 | 0 | review | [/blog/japanese-menu-words/](https://ja.kokeniwa.net/blog/japanese-menu-words/) |
+| japanese train signs | 260 | 26 | review | [/blog/japanese-travel-words/](https://ja.kokeniwa.net/blog/japanese-travel-words/) |
+| japanese train ticket machine | 10 | 0 | review | [/blog/japanese-travel-words/](https://ja.kokeniwa.net/blog/japanese-travel-words/) |
+| japanese convenience store phrases | 20 | 4 | review | [/blog/konbini/](https://ja.kokeniwa.net/blog/konbini/) |
+| japanese hotel phrases | 10 | 1 | review | [/blog/japanese-travel-words/](https://ja.kokeniwa.net/blog/japanese-travel-words/) |
+
+### Q-J06 | Shrine fortunes and fandom physical items
+
+- Organic competition: Unverified: exact SERPs not sampled. Manufacturer and shrine sources required.
+- Required original deliverable / release gate: For omikuji use a permission-cleared sample or own labelled reconstruction and distinguish shrine-specific rankings; for acrylic stands use manufacturer dimensions or actual measurement, never invent physical tests. Do not repeat existing fan guides.
+
+| Keyword | Monthly searches | Ads competition | Coverage status | Existing page |
+|---|---:|---:|---|---|
+| japanese omikuji | 50 | 3 | review | [/blog/japanese-shrine-etiquette/](https://ja.kokeniwa.net/blog/japanese-shrine-etiquette/) |
+| omikuji translation | 720 | 0 | review | [/blog/japanese-shrine-etiquette/](https://ja.kokeniwa.net/blog/japanese-shrine-etiquette/) |
+| acrylic stand size | 20 | 57 | review | [/fans/acrylic-stand-vs-keychain/](https://ja.kokeniwa.net/fans/acrylic-stand-vs-keychain/) |
+
+
 ## Existing articles without covered stock keywords
 
 The following legacy articles already existed on 2026-12-14. Their target queries may be outside this research stock, or precise coverage still needs review. They are **not** new article candidates. Check them before choosing any keyword. When a covered keyword is assigned, remove the corresponding exception. New non-SEO articles require an explicit per-file explanation here; new SEO articles must instead be linked to a covered keyword in this stock.
