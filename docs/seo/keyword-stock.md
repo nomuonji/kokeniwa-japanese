@@ -484,6 +484,15 @@ Use group IDs as the planning units. Each group maps to an existing or proposed 
 | urusai meaning | 720 | 0 |
 | urusai vs damare | 20 | 0 |
 
+### J-16 | 気持ち悪い：身体感覚・嫌悪・不気味さ
+- Destination: /blog/kimochi-warui-meaning/
+- Edge: 身体状態と対象への評価を区別し、気味が悪い・キモい・気分が悪いの比較を行う。
+- Original stock metrics; no new search-volume measurement.
+
+| Keyword | Monthly searches | Ads competition |
+|---|---:|---:|
+| kimochi warui meaning | 320 | 0 |
+
 ### Planning cautions
 
 - Fan terms fujoshi/doujin and sugoi/demon/daijoubu/whereas have large demand but broad intent, strong incumbents, and unproven conversion; do not automatically prioritize them over specific tasks.
