@@ -1184,7 +1184,7 @@ def main():
                 inspect(page,base+"/blog/japanese-word-for-abyss/","seo-japanese-word-for-abyss-"+name)
                 assert "/blog/japanese-word-for-abyss/" in articles
                 vocabulary=page.locator("table").filter(has=page.get_by_role("columnheader",name="Reading",exact=True))
-                assert vocabulary.count()==1 and vocabulary.locator("tbody tr").count()==7
+                assert vocabulary.count()==1 and vocabulary.locator("tbody tr").count()==9
                 assert page.locator(".kw-diagram-row").count()==3
                 diagram=page.locator(".kw-concept")
                 assert diagram.evaluate("(el)=>el.scrollWidth <= el.clientWidth + 2")
@@ -1193,6 +1193,18 @@ def main():
                 assert panel.evaluate("(el)=>el.getBoundingClientRect().width <= document.documentElement.clientWidth")
                 panel.scroll_into_view_if_needed()
                 page.screenshot(path=str(OUT / ("seo-japanese-word-for-abyss-panel-"+name+".png")))
+                marine=page.locator('svg[aria-label^="Original marine depth diagram"]')
+                assert marine.count()==1 and marine.is_visible()
+                assert marine.evaluate("(el)=>el.getBoundingClientRect().width <= document.documentElement.clientWidth")
+                marine.scroll_into_view_if_needed()
+                page.screenshot(path=str(OUT / ("seo-japanese-word-for-abyss-marine-"+name+".png")))
+                translation=page.locator("details").filter(has=page.locator("summary",has_text="Read the English translation and explanation"))
+                assert translation.count()==1 and translation.locator("p").count()==2
+                assert not translation.locator("p").first.is_visible()
+                translation.locator("summary").click()
+                assert all(p.is_visible() for p in translation.locator("p").all())
+                translation.locator("summary").click()
+                assert not translation.locator("p").first.is_visible()
                 for selector,count in [(".editorial-practice details",8),(".transfer-practice details",4)]:
                     exercises=page.locator(selector)
                     assert exercises.count()==count
