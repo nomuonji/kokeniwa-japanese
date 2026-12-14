@@ -203,7 +203,7 @@ def build(cfg):
             emit(fans_tpl.url(guide), fans_tpl.render_guide(cfg, guide, fan_guides))
 
     # --- static pages ---
-    emit("/", pages_tpl.render_home(cfg, counts=counts, articles=articles))
+    emit("/", pages_tpl.render_home(cfg, counts=counts, articles=articles, reading_problems=reading_problems))
     emit("/about/", pages_tpl.render_about(cfg))
     emit("/books/", pages_tpl.render_books(cfg))
     emit(pages_tpl.ONOMATOPOEIA_BOOK_PATH, pages_tpl.render_onomatopoeia_book(cfg))
