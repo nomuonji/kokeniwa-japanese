@@ -72,6 +72,21 @@ def render_vocab_home(cfg, counts, vocab_data):
         f'<td>{esc(w["en"])}</td>'
         f'<td><span lang="ja">{esc(w["example_ja"])}</span><br>{esc(w["example_en"])}</td></tr>'
         for w in (sample_words[i] for i in sample_ids))
+    samples = []
+    for key in ("anime", "onomatopoeia", "travel", "business"):
+        words = vocab_data.get(key, [])
+        if not words:
+            continue
+        vset = config.VOCAB_SETS[key]
+        cards_html = "".join(
+            f'<details class="ks-word"><summary lang="ja"><ruby>{esc(w["jp"])}<rt>{esc(w["kana"])}</rt></ruby></summary>'
+            f'<p>{esc(w["en"])}</p><a href="{set_url(key)}#w{w["id"]}">Practice this card →</a></details>'
+            for w in words[:4])
+        samples.append(f'<section class="ks-set"><h3>{esc(vset["title"])}</h3>'
+                       f'<div class="ks-grid">{cards_html}</div><p><a href="{set_url(key)}">Practice all {counts[key]} cards →</a></p></section>')
+    preview = ('<section class="ks-preview"><h2>Try four words from each theme</h2>'
+               '<p>Guess the meaning before opening each word. These are actual entries from the public practice sets.</p>'
+               + "".join(samples) + '</section>')
     content = f"""
 <h1>Japanese Vocabulary Flashcards</h1>
 <p class="lead">Learn Japanese words from JLPT N5 to N1, plus themed sets and
@@ -82,6 +97,7 @@ Japanese word and its English meaning and reading. Free, no sign-up.</p>
 {_set_cards(counts, level_keys)}
 {themed_html}
 {other_html}
+{preview}
 <section class="vocab-preview" aria-labelledby="vocab-sample-title">
 <h2 id="vocab-sample-title">Try six beginner Japanese words in pairs</h2>
 <p>Start with three contrasts: expensive and cheap, hot and cold weather, near and far.
@@ -133,16 +149,25 @@ def render_trainer(cfg, set_key, words):
         anki_link = (f'<p class="fc-bar-note">Prefer spaced repetition? '
                      f'<a href="/downloads/{vset["slug"]}_anki.csv" download>'
                      f'Download this set as an Anki deck (CSV)</a>.</p>')
-    # N2 pilot: a next study step, not a claim that the reading book is an N2 word list.
+    # Offer relevant next steps without exposing purchaser-only materials.
     next_study = ""
-    if set_key == "n2" and not mature:
-        next_study = (
-            '<section class="note-box" aria-label="Next study step">'
-            '<strong>Know the words? Try reading a whole sentence.</strong>'
-            '<p>Practise combining vocabulary with grammar and context in our free Japanese reading questions. '
-            'If you want detailed explanations, the separate reading workbook is available on our books page.</p>'
-            '<p><a href="/reading/">Try free reading questions →</a> · '
-            '<a href="/books/#book-reading">See the reading workbook</a></p></section>')
+    if not mature:
+        book = {"anime": ("/books/anime-manga-japanese-250/", "Anime & Manga Japanese in Context"),
+                "onomatopoeia": ("/books/japanese-onomatopoeia-250/", "Japanese Onomatopoeia in Context")}.get(set_key)
+        if book:
+            next_study = (f'<section class="note-box" aria-label="Next study step"><h2>Go beyond the flashcards</h2>'
+                          f'<p>Explore the companion workbook for themed chapters and usage guidance.</p>'
+                          f'<p><a href="{book[0]}">{esc(book[1])} — book details →</a></p></section>')
+        elif set_key in config.LEVEL_SETS:
+            next_study = (
+                '<section class="note-box" aria-label="Next study step"><h2>Know the words? Read a whole sentence.</h2>'
+                '<p>Practise combining vocabulary with grammar and context. The separate reading workbook includes detailed explanations.</p>'
+                f'<p><a href="/quiz/level/{set_key}/">Try grammar at this level →</a> · '
+                '<a href="/reading/">Try sentence practice →</a> · <a href="/books/#book-reading">Reading workbook</a></p></section>')
+        else:
+            next_study = ('<section class="note-box" aria-label="Next study step"><h2>Use words in context</h2>'
+                          '<p><a href="/reading/articles/">Explore bilingual reading practice →</a> · '
+                          '<a href="/collocations/">Try the public collocations sample →</a></p></section>')
     content = f"""
 <h1>{esc(vset["title"])}</h1>
 <p class="lead">{total} cards, shown 48 at a time. Search by Japanese, English, kana, or romaji.
