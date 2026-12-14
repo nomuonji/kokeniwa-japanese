@@ -20,6 +20,7 @@ from templates import fans as fans_tpl
 from templates import blog as blog_tpl
 from templates import pages as pages_tpl
 from templates import library as library_tpl
+from templates import study_garden as garden_tpl
 from templates import quiz as quiz_tpl
 from templates import vocab as vocab_tpl
 from templates import reading as reading_tpl
@@ -220,6 +221,7 @@ def build(cfg):
     # --- static assets ---
     # Public library uses the exact sitemap eligibility set; no private decks or bonuses.
     emit("/library/", library_tpl.render(cfg, pages, indexable))
+    emit("/my-study/", garden_tpl.render(cfg), noindex=True)
 
     static_src = config.SITE_DIR / "static"
     shutil.copytree(static_src, config.DIST_DIR / "static", dirs_exist_ok=True)
