@@ -22,6 +22,8 @@ Textbooks teach the polite layer first, which is sensible. Real conversations qu
 
 Use slang with friends of a similar age, in casual online spaces, and when quoting what you heard. Avoid it with customers, teachers, older strangers, and job interviews. Listening comprehension matters more than production: you can understand *yabai* without making it part of your own speech.
 
+For replies that can change meaning with the preceding question, try our [daijoubu meaning and context test](/blog/daijoubu-meaning/). It compares acceptance, refusal and reassurance without assuming that a speaker's intentions are always obvious.
+
 ## A safer learning habit
 
 Record the whole sentence, not the slang word alone. Note the speaker’s age, relationship, and emotional tone. A word that sounds friendly in a drama may be too intimate in a shop. Japanese speakers constantly adjust register; learners do not need to sound “native” by using the strongest slang available.
