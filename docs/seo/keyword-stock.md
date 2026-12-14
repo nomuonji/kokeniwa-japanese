@@ -464,6 +464,16 @@ Use group IDs as the planning units. Each group maps to an existing or proposed 
 | japanese particles practice | 140 | 10 |
 | japanese particle quiz | 70 | 1 |
 
+### J-14 | お疲れ様：関係・タイミング・返答
+- Destination: /blog/otsukaresama-meaning/
+- Edge: 職場チャット、退勤、会議、外部顧客、友人の場面で返答を分ける。絶対的な上下関係ルールとはせず、文化庁調査・辞書と照合。
+- Sources: https://kotobank.jp/word/%E5%BE%A1%E7%96%B2%E3%82%8C%E6%A7%98-453042 ; https://www.bunka.go.jp/tokei_hakusho_shuppan/tokeichosa/kokugo_yoronchosa/h17/ ; https://portal.jp-mirai.org/en/work/s/work-in-japan/greeting-in-workplace
+
+| Keyword | Monthly searches | Ads competition |
+|---|---:|---:|
+| otsukaresama meaning | 1300 | 0 |
+| otsukaresama reply | 10 | 0 |
+
 ### Planning cautions
 
 - Fan terms fujoshi/doujin and sugoi/demon/daijoubu/whereas have large demand but broad intent, strong incumbents, and unproven conversion; do not automatically prioritize them over specific tasks.

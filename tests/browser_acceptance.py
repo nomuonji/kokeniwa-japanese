@@ -1181,6 +1181,34 @@ def main():
                 exercises.first.scroll_into_view_if_needed()
                 exercises.first.locator("summary").click()
                 page.screenshot(path=str(OUT / ("seo-japanese-word-for-illusion-exercise-"+name+".png")))
+                inspect(page,base+"/blog/otsukaresama-meaning/","seo-otsukaresama-meaning-"+name)
+                assert "/blog/otsukaresama-meaning/" in articles
+                situations=page.locator("table").filter(has=page.get_by_role("columnheader",name="English and use",exact=True))
+                assert situations.count()==1 and situations.locator("tbody tr").count()==8
+                assert page.locator(".kw-diagram-row").count()==3
+                diagram=page.locator(".kw-concept")
+                assert diagram.evaluate("(el)=>el.scrollWidth <= el.clientWidth + 2")
+                panel=page.locator('svg[aria-label^="Original workplace greeting timeline"]')
+                assert panel.count()==1 and panel.is_visible()
+                assert panel.evaluate("(el)=>el.getBoundingClientRect().width <= document.documentElement.clientWidth")
+                panel.scroll_into_view_if_needed()
+                page.screenshot(path=str(OUT / ("seo-otsukaresama-meaning-panel-"+name+".png")))
+                for selector,count in [(".editorial-practice details",8),(".transfer-practice details",4)]:
+                    exercises=page.locator(selector)
+                    assert exercises.count()==count
+                    for detail in exercises.all():
+                        answer=detail.locator("p")
+                        assert detail.get_attribute("open") is None and not answer.is_visible()
+                        detail.locator("summary").click()
+                        assert answer.is_visible()
+                        detail.locator("summary").click()
+                        assert detail.get_attribute("open") is None and not answer.is_visible()
+                for link in page.locator(".ke-toc a").all():
+                    assert page.evaluate("(h)=>!!document.getElementById(h.slice(1))",link.get_attribute("href"))
+                assert page.evaluate("document.documentElement.scrollWidth <= document.documentElement.clientWidth + 2")
+                og=page.locator('meta[property="og:image"]').get_attribute("content")
+                assert "/static/og/blog/otsukaresama-meaning.png" in og
+                assert page.request.get(base+"/static/og/blog/otsukaresama-meaning.png").ok
                 inspect(page,base+"/blog/japanese-word-for-abyss/","seo-japanese-word-for-abyss-"+name)
                 assert "/blog/japanese-word-for-abyss/" in articles
                 vocabulary=page.locator("table").filter(has=page.get_by_role("columnheader",name="Reading",exact=True))
