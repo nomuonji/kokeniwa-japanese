@@ -535,7 +535,7 @@ def render_home(cfg, *, counts, articles, reading_problems=()):
 <section class="hero home-hero kg-front">
   <div class="kg-intro">
     <p class="eyebrow"><img src="/static/kokemaru.svg" alt="" width="30" height="32">KOKENIWA JAPANESE · FREE, NO SIGN-UP</p>
-    <h1>Read Japanese.<br>Find your world.</h1>
+    <h1>Read Japanese.<br> Find your world.</h1>
     <p>From your first JLPT words to the language of anime, daily life and Japanese culture. Learn the words, then meet them in context.</p>
     <div class="hero-actions"><a class="kg-primary" href="/vocab/">Explore vocabulary →</a><a href="/library/">Find your lesson →</a></div>
   </div>
