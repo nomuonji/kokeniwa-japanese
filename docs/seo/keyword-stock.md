@@ -2,6 +2,18 @@
 
 Updated: 2026-12-14. Canonical research stock for this repository. Not a publication or deployment instruction.
 
+## Article ownership and duplication gate (2026-12-14)
+
+Every keyword row has a coverage status and a single existing page when applicable. URLs are verified against the repository's generated `dist` routes; this is not a claim of production deployment or Google indexation.
+
+- **covered**: an existing page addresses the core search intent. Do not create a competing page; improve the linked page if needed.
+- **review**: an existing page is related, but coverage of the precise intent is not established. Read its source and compare search intent before deciding whether to extend it or create a distinct page. Do not treat this as an approved new article.
+- **unassigned**: no suitable existing page is assigned yet. Search the complete article inventory and source, including synonyms and other clusters, before reserving a new URL. Absence of a link does not establish a content gap.
+- Before writing, check this stock across **all** groups (including baseline and edge variants), normalize synonyms, and inspect `content/blog/`, other indexable pages, and the generated sitemap. Choose one canonical URL per search intent; a new page requires a distinct intent and a short justification. Never create one article per keyword variant.
+- When creating or substantially retargeting a page, update the affected rows **in the same commit/PR** to covered and the canonical URL after verifying the actual content. Do not mark merely planned or drafted pages covered. If a group spans multiple intents, update individual rows, not the entire group indiscriminately. Keep research metrics intact. Existing unrelated articles may remain outside the stock, but must still be checked for overlap.
+- Preserve intentional noindex and Kindle-exclusive content. For renamed/deleted pages, update every linked row and redirects in the same change. Review actual page content rather than relying only on the URL or title.
+
+
 ## Evidence and selection rules
 
 - Market: US / English searches (not worldwide; other English-speaking countries not measured)
@@ -24,13 +36,13 @@ Exact demand check at 2026-12-14; all listed edge terms have nonzero reported vo
 - Next gate: compare exact query top pages and existing content; only test if the task and differentiator are distinct.
 - Competitor references: https://www.nippon.com/en/articles/-/14038 ; https://www.crunchyroll.com/th/news/guides/2026/1/30/tamons-b-side-japanese-idol-culture-101 ; https://otakuoshi.com/us/dictionary/oshikatsu/ ; https://youritbag.com/ita-bag-guide/ita-bag-glossary/
 
-| Keyword | Monthly searches | Ads competition |
-|---|---:|---:|
-| oshikatsu meaning | 2400 | 0 |
-| oshi meaning japanese | 880 | 0 |
-| ita bag meaning | 480 | 8 |
-| cheki meaning | 210 | 0 |
-| can badge size | 10 | 29 |
+| Keyword | Monthly searches | Ads competition | Coverage status | Existing page |
+|---|---:|---:|---|---|
+| oshikatsu meaning | 2400 | 0 | review | [/fans/](https://ja.kokeniwa.net/fans/) |
+| oshi meaning japanese | 880 | 0 | review | [/fans/](https://ja.kokeniwa.net/fans/) |
+| ita bag meaning | 480 | 8 | review | [/fans/ita-bag-sizes/](https://ja.kokeniwa.net/fans/ita-bag-sizes/) |
+| cheki meaning | 210 | 0 | review | [/fans/cheki-photo-sizes/](https://ja.kokeniwa.net/fans/cheki-photo-sizes/) |
+| can badge size | 10 | 29 | covered | [/fans/can-badge-sizes/](https://ja.kokeniwa.net/fans/can-badge-sizes/) |
 
 ### 無音の効果音・漫画翻訳
 
@@ -41,17 +53,17 @@ Exact demand check at 2026-12-14; all listed edge terms have nonzero reported vo
 - Next gate: compare exact query top pages and existing content; only test if the task and differentiator are distinct.
 - Competitor references: https://j-ono.com/ ; https://mangastudies.com/sfx.html ; https://bublate.com/guides/japanese-sound-effects-manga ; https://gootaku.com/blog/japanese-manga-sfx-onomatopoeia-guide
 
-| Keyword | Monthly searches | Ads competition |
-|---|---:|---:|
-| japanese manga sound effects | 40 | 1 |
-| manga sound effects translation | 10 | 0 |
-| manga sound effects dictionary | 10 | 0 |
-| japanese onomatopoeia for silence | 10 | 0 |
-| japanese onomatopoeia for crying | 20 | 0 |
-| japanese onomatopoeia for laughing | 20 | 0 |
-| japanese onomatopoeia for eating | 20 | 0 |
-| japanese onomatopoeia for rain | 20 | 0 |
-| japanese onomatopoeia for dog barking | 10 | 0 |
+| Keyword | Monthly searches | Ads competition | Coverage status | Existing page |
+|---|---:|---:|---|---|
+| japanese manga sound effects | 40 | 1 | review | [/blog/japanese-onomatopoeia/](https://ja.kokeniwa.net/blog/japanese-onomatopoeia/) |
+| manga sound effects translation | 10 | 0 | review | [/blog/japanese-onomatopoeia/](https://ja.kokeniwa.net/blog/japanese-onomatopoeia/) |
+| manga sound effects dictionary | 10 | 0 | review | [/blog/japanese-onomatopoeia/](https://ja.kokeniwa.net/blog/japanese-onomatopoeia/) |
+| japanese onomatopoeia for silence | 10 | 0 | review | [/blog/japanese-onomatopoeia/](https://ja.kokeniwa.net/blog/japanese-onomatopoeia/) |
+| japanese onomatopoeia for crying | 20 | 0 | review | [/blog/japanese-onomatopoeia/](https://ja.kokeniwa.net/blog/japanese-onomatopoeia/) |
+| japanese onomatopoeia for laughing | 20 | 0 | review | [/blog/japanese-onomatopoeia/](https://ja.kokeniwa.net/blog/japanese-onomatopoeia/) |
+| japanese onomatopoeia for eating | 20 | 0 | review | [/blog/japanese-onomatopoeia/](https://ja.kokeniwa.net/blog/japanese-onomatopoeia/) |
+| japanese onomatopoeia for rain | 20 | 0 | review | [/blog/japanese-onomatopoeia/](https://ja.kokeniwa.net/blog/japanese-onomatopoeia/) |
+| japanese onomatopoeia for dog barking | 10 | 0 | review | [/blog/japanese-onomatopoeia/](https://ja.kokeniwa.net/blog/japanese-onomatopoeia/) |
 
 ### 訳が正反対になる日本語
 
@@ -62,17 +74,17 @@ Exact demand check at 2026-12-14; all listed edge terms have nonzero reported vo
 - Next gate: compare exact query top pages and existing content; only test if the task and differentiator are distinct.
 - Competitor references: https://animekotoba.com/words/yabai/ ; https://animei.space/en/words/chotto/ ; https://langlibra.com/grammar-guide/japanese/japanese-common-phrases-daily-conversation-reference ; https://www.tofugu.com/japanese/japanese-slang/
 
-| Keyword | Monthly searches | Ads competition |
-|---|---:|---:|
-| yabai meaning | 2400 | 0 |
-| urusai meaning | 720 | 0 |
-| chotto meaning japanese | 260 | 0 |
-| kimochi warui meaning | 320 | 0 |
-| maji de meaning | 110 | 0 |
-| giri giri meaning | 140 | 0 |
-| moya moya meaning | 40 | 1 |
-| why do japanese say hai | 10 | 0 |
-| kuuki wo yomu meaning | 10 | 0 |
+| Keyword | Monthly searches | Ads competition | Coverage status | Existing page |
+|---|---:|---:|---|---|
+| yabai meaning | 2400 | 0 | covered | [/blog/japanese-slang-for-learners/](https://ja.kokeniwa.net/blog/japanese-slang-for-learners/) |
+| urusai meaning | 720 | 0 | review | [/blog/japanese-slang-for-learners/](https://ja.kokeniwa.net/blog/japanese-slang-for-learners/) |
+| chotto meaning japanese | 260 | 0 | review | [/blog/honne-tatemae/](https://ja.kokeniwa.net/blog/honne-tatemae/) |
+| kimochi warui meaning | 320 | 0 | review | [/blog/japanese-slang-for-learners/](https://ja.kokeniwa.net/blog/japanese-slang-for-learners/) |
+| maji de meaning | 110 | 0 | covered | [/blog/japanese-slang-for-learners/](https://ja.kokeniwa.net/blog/japanese-slang-for-learners/) |
+| giri giri meaning | 140 | 0 | review | [/blog/japanese-slang-for-learners/](https://ja.kokeniwa.net/blog/japanese-slang-for-learners/) |
+| moya moya meaning | 40 | 1 | review | [/blog/japanese-slang-for-learners/](https://ja.kokeniwa.net/blog/japanese-slang-for-learners/) |
+| why do japanese say hai | 10 | 0 | review | [/blog/japanese-slang-for-learners/](https://ja.kokeniwa.net/blog/japanese-slang-for-learners/) |
+| kuuki wo yomu meaning | 10 | 0 | review | [/blog/honne-tatemae/](https://ja.kokeniwa.net/blog/honne-tatemae/) |
 
 ### 暗い美学・言葉の選択
 
@@ -83,14 +95,14 @@ Exact demand check at 2026-12-14; all listed edge terms have nonzero reported vo
 - Next gate: compare exact query top pages and existing content; only test if the task and differentiator are distinct.
 - Competitor references: https://www.alexrockinjapanese.com/how-to-say-darkness-in-japanese/ ; https://kanji.jepang.org/en/vocabulary/%E9%97%87
 
-| Keyword | Monthly searches | Ads competition |
-|---|---:|---:|
-| japanese words with deep meaning | 590 | 0 |
-| japanese words for darkness | 480 | 0 |
-| japanese phrases with deep meaning | 210 | 1 |
-| japanese words for death | 90 | 0 |
-| badass japanese phrases | 30 | 0 |
-| aesthetic japanese words for bio | 40 | 0 |
+| Keyword | Monthly searches | Ads competition | Coverage status | Existing page |
+|---|---:|---:|---|---|
+| japanese words with deep meaning | 590 | 0 | unassigned | — |
+| japanese words for darkness | 480 | 0 | unassigned | — |
+| japanese phrases with deep meaning | 210 | 1 | unassigned | — |
+| japanese words for death | 90 | 0 | unassigned | — |
+| badass japanese phrases | 30 | 0 | unassigned | — |
+| aesthetic japanese words for bio | 40 | 0 | unassigned | — |
 
 ## Baseline keyword stock (prior research, 2026-12-14)
 
@@ -106,19 +118,19 @@ The baseline is transferred from the previous Treasury batch; legacy competition
 - Next check: 級別問題数・形式・英訳の現状と競合を比較。
 - Competitor references (prior research, recheck before production): https://www.readnihongo.com/ ; https://bunpro.jp/reading_passages ; https://jlptpass.jp/en/reading/n4/ ; https://www.nihongochallenge.com/n4/reading ; https://sukyojuku.com/eibun-seidoku/ ; https://www.haradaeigo.com/eigopdf-download/worksheets/ ; https://e-hunter.jp/
 
-| Keyword | Monthly searches | Ads competition |
-|---|---:|---:|
-| japanese reading practice | 5400 | 1 |
-| jlpt n4 reading | 880 | 0 |
-| japanese reading practice for beginners | 480 | 3 |
-| japanese reading exercises | 320 | 0 |
-| jlpt n5 reading practice | 210 | 1 |
-| jlpt n3 reading | 90 | 7 |
-| jlpt n2 reading | 50 | 0 |
-| jlpt n4 reading practice | 40 | 1 |
-| jlpt n1 reading | 40 | 1 |
-| jlpt n3 reading practice | 20 | 5 |
-| japanese reading practice with english translation | 10 | 0 |
+| Keyword | Monthly searches | Ads competition | Coverage status | Existing page |
+|---|---:|---:|---|---|
+| japanese reading practice | 5400 | 1 | covered | [/reading/](https://ja.kokeniwa.net/reading/) |
+| jlpt n4 reading | 880 | 0 | review | [/reading/](https://ja.kokeniwa.net/reading/) |
+| japanese reading practice for beginners | 480 | 3 | review | [/reading/](https://ja.kokeniwa.net/reading/) |
+| japanese reading exercises | 320 | 0 | covered | [/reading/](https://ja.kokeniwa.net/reading/) |
+| jlpt n5 reading practice | 210 | 1 | review | [/reading/](https://ja.kokeniwa.net/reading/) |
+| jlpt n3 reading | 90 | 7 | review | [/reading/](https://ja.kokeniwa.net/reading/) |
+| jlpt n2 reading | 50 | 0 | review | [/reading/](https://ja.kokeniwa.net/reading/) |
+| jlpt n4 reading practice | 40 | 1 | review | [/reading/](https://ja.kokeniwa.net/reading/) |
+| jlpt n1 reading | 40 | 1 | review | [/reading/](https://ja.kokeniwa.net/reading/) |
+| jlpt n3 reading practice | 20 | 5 | review | [/reading/](https://ja.kokeniwa.net/reading/) |
+| japanese reading practice with english translation | 10 | 0 | covered | [/reading/](https://ja.kokeniwa.net/reading/) |
 
 ### particles
 
@@ -130,13 +142,13 @@ The baseline is transferred from the previous Treasury batch; legacy competition
 - Next check: 無料クイズ既存機能と最小対説明の深さを比較。
 - Competitor references (prior research, recheck before production): https://www.amikoapp.com/japanese/labs/particles ; https://nexaprova.com/tools/japanese/particles-quiz ; https://testnihongo.com/ni-vs-de-jlpt-n5 ; https://ja.kokeniwa.net/quiz/
 
-| Keyword | Monthly searches | Ads competition |
-|---|---:|---:|
-| japanese particles practice | 140 | 10 |
-| ni vs de japanese | 110 | 2 |
-| japanese transitive and intransitive verbs | 110 | 1 |
-| japanese particle quiz | 70 | 1 |
-| japanese grammar quiz | 20 | 4 |
+| Keyword | Monthly searches | Ads competition | Coverage status | Existing page |
+|---|---:|---:|---|---|
+| japanese particles practice | 140 | 10 | covered | [/quiz/category/particles/](https://ja.kokeniwa.net/quiz/category/particles/) |
+| ni vs de japanese | 110 | 2 | review | [/quiz/category/particles/](https://ja.kokeniwa.net/quiz/category/particles/) |
+| japanese transitive and intransitive verbs | 110 | 1 | review | [/quiz/category/verb-forms/](https://ja.kokeniwa.net/quiz/category/verb-forms/) |
+| japanese particle quiz | 70 | 1 | covered | [/quiz/category/particles/](https://ja.kokeniwa.net/quiz/category/particles/) |
+| japanese grammar quiz | 20 | 4 | covered | [/quiz/](https://ja.kokeniwa.net/quiz/) |
 
 ### culture
 
@@ -148,17 +160,17 @@ The baseline is transferred from the previous Treasury batch; legacy competition
 - Next check: 各意味・返信クエリの上位本文比較。単純翻訳だけの需要を区別。
 - Competitor references (prior research, recheck before production): not confirmed
 
-| Keyword | Monthly searches | Ads competition |
-|---|---:|---:|
-| otsukaresama meaning | 1300 | 0 |
-| yoroshiku onegaishimasu meaning | 590 | 0 |
-| tatemae meaning | 210 | 0 |
-| gaman meaning japanese | 140 | 0 |
-| honne meaning | 110 | 0 |
-| japanese collocations | 20 | 0 |
-| yoroshiku onegaishimasu response | 10 | 0 |
-| otsukaresama reply | 10 | 0 |
-| honne and tatemae examples | 10 | 0 |
+| Keyword | Monthly searches | Ads competition | Coverage status | Existing page |
+|---|---:|---:|---|---|
+| otsukaresama meaning | 1300 | 0 | review | [/blog/japanese-business-manners/](https://ja.kokeniwa.net/blog/japanese-business-manners/) |
+| yoroshiku onegaishimasu meaning | 590 | 0 | covered | [/blog/yoroshiku-onegaishimasu/](https://ja.kokeniwa.net/blog/yoroshiku-onegaishimasu/) |
+| tatemae meaning | 210 | 0 | covered | [/blog/honne-tatemae/](https://ja.kokeniwa.net/blog/honne-tatemae/) |
+| gaman meaning japanese | 140 | 0 | covered | [/blog/gaman/](https://ja.kokeniwa.net/blog/gaman/) |
+| honne meaning | 110 | 0 | covered | [/blog/honne-tatemae/](https://ja.kokeniwa.net/blog/honne-tatemae/) |
+| japanese collocations | 20 | 0 | covered | [/collocations/](https://ja.kokeniwa.net/collocations/) |
+| yoroshiku onegaishimasu response | 10 | 0 | covered | [/blog/yoroshiku-onegaishimasu/](https://ja.kokeniwa.net/blog/yoroshiku-onegaishimasu/) |
+| otsukaresama reply | 10 | 0 | review | [/blog/japanese-business-manners/](https://ja.kokeniwa.net/blog/japanese-business-manners/) |
+| honne and tatemae examples | 10 | 0 | covered | [/blog/honne-tatemae/](https://ja.kokeniwa.net/blog/honne-tatemae/) |
 
 ### anime
 
@@ -170,13 +182,13 @@ The baseline is transferred from the previous Treasury batch; legacy competition
 - Next check: キャラ口調・特定フレーズのロングテールを実測。著作物の台詞転載なし。
 - Competitor references (prior research, recheck before production): https://www.yuki.academy/guides/anime-japanese-phrases ; https://kitsumi.org/anime-phrases ; https://jpyokoso.com/japanese-anime-phrases/
 
-| Keyword | Monthly searches | Ads competition |
-|---|---:|---:|
-| japanese anime phrases | 720 | 0 |
-| japanese anime words | 590 | 0 |
-| japanese words for anime fans | 10 | 0 |
-| japanese anime slang | 10 | 0 |
-| japanese anime vocabulary | 10 | 0 |
+| Keyword | Monthly searches | Ads competition | Coverage status | Existing page |
+|---|---:|---:|---|---|
+| japanese anime phrases | 720 | 0 | review | [/books/anime-manga-japanese-250/](https://ja.kokeniwa.net/books/anime-manga-japanese-250/) |
+| japanese anime words | 590 | 0 | review | [/books/anime-manga-japanese-250/](https://ja.kokeniwa.net/books/anime-manga-japanese-250/) |
+| japanese words for anime fans | 10 | 0 | review | [/books/anime-manga-japanese-250/](https://ja.kokeniwa.net/books/anime-manga-japanese-250/) |
+| japanese anime slang | 10 | 0 | review | [/books/anime-manga-japanese-250/](https://ja.kokeniwa.net/books/anime-manga-japanese-250/) |
+| japanese anime vocabulary | 10 | 0 | review | [/books/anime-manga-japanese-250/](https://ja.kokeniwa.net/books/anime-manga-japanese-250/) |
 
 ### onomatopoeia
 
@@ -188,12 +200,12 @@ The baseline is transferred from the previous Treasury batch; legacy competition
 - Next check: 場面語・類似語の検索需要と既存書籍との差を検証。
 - Competitor references (prior research, recheck before production): https://penguinlanguage.com/en/posts/japanese-onomatopoeia/ ; https://www.shiritai.app/resources/onomatopoeia ; https://ono.jepang.org/en
 
-| Keyword | Monthly searches | Ads competition |
-|---|---:|---:|
-| japanese onomatopoeia | 2400 | 0 |
-| japanese onomatopoeia list | 480 | 0 |
-| japanese sound effects words | 50 | 0 |
-| japanese mimetic words | 20 | 0 |
+| Keyword | Monthly searches | Ads competition | Coverage status | Existing page |
+|---|---:|---:|---|---|
+| japanese onomatopoeia | 2400 | 0 | covered | [/blog/japanese-onomatopoeia/](https://ja.kokeniwa.net/blog/japanese-onomatopoeia/) |
+| japanese onomatopoeia list | 480 | 0 | covered | [/blog/japanese-onomatopoeia/](https://ja.kokeniwa.net/blog/japanese-onomatopoeia/) |
+| japanese sound effects words | 50 | 0 | review | [/blog/japanese-onomatopoeia/](https://ja.kokeniwa.net/blog/japanese-onomatopoeia/) |
+| japanese mimetic words | 20 | 0 | covered | [/blog/japanese-onomatopoeia/](https://ja.kokeniwa.net/blog/japanese-onomatopoeia/) |
 
 ## Grouped edge expansion — 2026-12-14
 
@@ -210,20 +222,20 @@ Use group IDs as the planning units. Each group maps to an existing or proposed 
 - Competitor/own-site evidence (2026-12-14): https://oshifuturelab.com/en/articles/gachikoi/ ; https://yumejo.com/en/guide/glossary/yume-joshi ; https://www.japandict.com/%E3%82%AC%E3%83%81%E6%81%8B
 - Next gate: 公開投稿の個人情報を転用せず、自作の読解例で場面選択を検証。oshikatsu meaning既存候補と接続。
 
-| Keyword | Monthly searches | Ads competition |
-|---|---:|---:|
-| gachikoi meaning | 1000 | 0 |
-| yumejoshi meaning | 480 | 0 |
-| kamioshi meaning | 480 | 0 |
-| oshi mark meaning | 170 | 0 |
-| hako oshi meaning | 30 | 0 |
-| otaku slang | 30 | 0 |
-| oshi vs bias | 20 | 0 |
-| oshimen meaning | 10 | 0 |
-| 同担拒否 meaning | 10 | 0 |
-| doutan kyohi meaning | 10 | 0 |
-| fujoshi meaning | 14800 | 0 |
-| doujin meaning | 14800 | 0 |
+| Keyword | Monthly searches | Ads competition | Coverage status | Existing page |
+|---|---:|---:|---|---|
+| gachikoi meaning | 1000 | 0 | review | [/fans/](https://ja.kokeniwa.net/fans/) |
+| yumejoshi meaning | 480 | 0 | review | [/fans/](https://ja.kokeniwa.net/fans/) |
+| kamioshi meaning | 480 | 0 | review | [/fans/](https://ja.kokeniwa.net/fans/) |
+| oshi mark meaning | 170 | 0 | review | [/fans/](https://ja.kokeniwa.net/fans/) |
+| hako oshi meaning | 30 | 0 | review | [/fans/](https://ja.kokeniwa.net/fans/) |
+| otaku slang | 30 | 0 | review | [/fans/](https://ja.kokeniwa.net/fans/) |
+| oshi vs bias | 20 | 0 | review | [/fans/](https://ja.kokeniwa.net/fans/) |
+| oshimen meaning | 10 | 0 | review | [/fans/](https://ja.kokeniwa.net/fans/) |
+| 同担拒否 meaning | 10 | 0 | review | [/fans/](https://ja.kokeniwa.net/fans/) |
+| doutan kyohi meaning | 10 | 0 | review | [/fans/](https://ja.kokeniwa.net/fans/) |
+| fujoshi meaning | 14800 | 0 | review | [/fans/](https://ja.kokeniwa.net/fans/) |
+| doujin meaning | 14800 | 0 | review | [/fans/](https://ja.kokeniwa.net/fans/) |
 
 ### J-02 | 推し活実用品：痛バ・チェキ・特典ラベル
 
@@ -234,17 +246,17 @@ Use group IDs as the planning units. Each group maps to an existing or proposed 
 - Competitor/own-site evidence (2026-12-14): https://ja.kokeniwa.net/fans/ita-bag-sizes/ ; https://ja.kokeniwa.net/fans/ita-bag-inserts/ ; https://www.itabag.co/blogs/learn/ita-bag-display-guide ; https://myitabag.com/blogs/ideas/what-size-insert-for-your-ita-bag
 - Next gate: 実寸・メーカー仕様・計算結果を確認。商品ページ意図を奪えると断定しない。
 
-| Keyword | Monthly searches | Ads competition |
-|---|---:|---:|
-| ita bag insert | 1000 | 87 |
-| ita bag ideas | 590 | 24 |
-| ita bag layout | 140 | 3 |
-| oshikatsu crafts | 390 | 1 |
-| oshikatsu ideas | 170 | 0 |
-| oshikatsu bag | 390 | 86 |
-| cheki photo | 90 | 0 |
-| tokuten meaning | 30 | 0 |
-| can badge meaning | 10 | 0 |
+| Keyword | Monthly searches | Ads competition | Coverage status | Existing page |
+|---|---:|---:|---|---|
+| ita bag insert | 1000 | 87 | covered | [/fans/ita-bag-inserts/](https://ja.kokeniwa.net/fans/ita-bag-inserts/) |
+| ita bag ideas | 590 | 24 | review | [/fans/ita-bag-sizes/](https://ja.kokeniwa.net/fans/ita-bag-sizes/) |
+| ita bag layout | 140 | 3 | covered | [/fans/ita-bag-sizes/](https://ja.kokeniwa.net/fans/ita-bag-sizes/) |
+| oshikatsu crafts | 390 | 1 | review | [/fans/ita-bag-sizes/](https://ja.kokeniwa.net/fans/ita-bag-sizes/) |
+| oshikatsu ideas | 170 | 0 | review | [/fans/ita-bag-sizes/](https://ja.kokeniwa.net/fans/ita-bag-sizes/) |
+| oshikatsu bag | 390 | 86 | review | [/fans/ita-bag-sizes/](https://ja.kokeniwa.net/fans/ita-bag-sizes/) |
+| cheki photo | 90 | 0 | review | [/fans/cheki-photo-sizes/](https://ja.kokeniwa.net/fans/cheki-photo-sizes/) |
+| tokuten meaning | 30 | 0 | review | [/fans/japanese-preorder-labels/](https://ja.kokeniwa.net/fans/japanese-preorder-labels/) |
+| can badge meaning | 10 | 0 | review | [/fans/can-badge-sizes/](https://ja.kokeniwa.net/fans/can-badge-sizes/) |
 
 ### J-03 | 暗闇・影・虚無の選択辞典
 
@@ -255,15 +267,15 @@ Use group IDs as the planning units. Each group maps to an existing or proposed 
 - Competitor/own-site evidence (2026-12-14): https://tangorin.com/kanji/shadow ; https://www.alexrockinjapanese.com/how-to-say-darkness-in-japanese/
 - Next gate: 創作用と単純翻訳意図を分ける。近義語を同一ハブの節にまとめる。
 
-| Keyword | Monthly searches | Ads competition |
-|---|---:|---:|
-| japanese word for shadow | 2900 | 0 |
-| japanese word for void | 720 | 0 |
-| japanese word for abyss | 30 | 0 |
-| japanese word for black | 880 | 0 |
-| japanese word for emptiness | 10 | 0 |
-| japanese word for dark shadow | 10 | 0 |
-| japanese word for dark soul | 10 | 0 |
+| Keyword | Monthly searches | Ads competition | Coverage status | Existing page |
+|---|---:|---:|---|---|
+| japanese word for shadow | 2900 | 0 | unassigned | — |
+| japanese word for void | 720 | 0 | unassigned | — |
+| japanese word for abyss | 30 | 0 | unassigned | — |
+| japanese word for black | 880 | 0 | unassigned | — |
+| japanese word for emptiness | 10 | 0 | unassigned | — |
+| japanese word for dark shadow | 10 | 0 | unassigned | — |
+| japanese word for dark soul | 10 | 0 | unassigned | — |
 
 ### J-04 | 妖怪・悪魔・呪い・幻想世界の語彙
 
@@ -274,19 +286,19 @@ Use group IDs as the planning units. Each group maps to an existing or proposed 
 - Competitor/own-site evidence (2026-12-14): https://www.yuki.academy/learn/demon-in-japanese
 - Next gate: 民俗・宗教的説明は一次資料等で裏付ける。創作の用語と実際の信仰を混同しない。
 
-| Keyword | Monthly searches | Ads competition |
-|---|---:|---:|
-| japanese word for demon | 9900 | 0 |
-| japanese word for ghost | 480 | 0 |
-| japanese word for nightmare | 480 | 0 |
-| japanese word for cursed | 90 | 0 |
-| japanese word for curse | 90 | 0 |
-| japanese word for dark angel | 40 | 0 |
-| japanese word for fallen angel | 140 | 0 |
-| japanese word for chaos | 590 | 0 |
-| japanese word for destruction | 50 | 0 |
-| japanese word for illusion | 40 | 0 |
-| japanese word for reincarnation | 20 | 0 |
+| Keyword | Monthly searches | Ads competition | Coverage status | Existing page |
+|---|---:|---:|---|---|
+| japanese word for demon | 9900 | 0 | unassigned | — |
+| japanese word for ghost | 480 | 0 | unassigned | — |
+| japanese word for nightmare | 480 | 0 | unassigned | — |
+| japanese word for cursed | 90 | 0 | unassigned | — |
+| japanese word for curse | 90 | 0 | unassigned | — |
+| japanese word for dark angel | 40 | 0 | unassigned | — |
+| japanese word for fallen angel | 140 | 0 | unassigned | — |
+| japanese word for chaos | 590 | 0 | unassigned | — |
+| japanese word for destruction | 50 | 0 | unassigned | — |
+| japanese word for illusion | 40 | 0 | unassigned | — |
+| japanese word for reincarnation | 20 | 0 | unassigned | — |
 
 ### J-05 | 黄昏・沈黙・喪失の文学語彙
 
@@ -297,24 +309,24 @@ Use group IDs as the planning units. Each group maps to an existing or proposed 
 - Competitor/own-site evidence (2026-12-14): https://www.alexrockinjapanese.com/how-to-say-darkness-in-japanese/
 - Next gate: 単なる美しい言葉リストにしない。書籍への転換は別途測る。
 
-| Keyword | Monthly searches | Ads competition |
-|---|---:|---:|
-| japanese word for silence | 590 | 0 |
-| japanese word for dusk | 210 | 0 |
-| japanese word for twilight | 40 | 0 |
-| japanese word for moonlight | 140 | 0 |
-| japanese word for dark moon | 110 | 0 |
-| japanese word for eclipse | 70 | 0 |
-| japanese word for despair | 30 | 0 |
-| japanese word for solitude | 10 | 0 |
-| japanese word for melancholy | 10 | 0 |
-| japanese word for longing | 10 | 0 |
-| japanese word for forgotten | 20 | 0 |
-| japanese word for bittersweet | 20 | 0 |
-| japanese word for decay | 20 | 0 |
-| japanese word for fate | 90 | 0 |
-| japanese word for eternal | 50 | 0 |
-| japanese word for revenge | 40 | 0 |
+| Keyword | Monthly searches | Ads competition | Coverage status | Existing page |
+|---|---:|---:|---|---|
+| japanese word for silence | 590 | 0 | unassigned | — |
+| japanese word for dusk | 210 | 0 | unassigned | — |
+| japanese word for twilight | 40 | 0 | unassigned | — |
+| japanese word for moonlight | 140 | 0 | unassigned | — |
+| japanese word for dark moon | 110 | 0 | unassigned | — |
+| japanese word for eclipse | 70 | 0 | unassigned | — |
+| japanese word for despair | 30 | 0 | unassigned | — |
+| japanese word for solitude | 10 | 0 | unassigned | — |
+| japanese word for melancholy | 10 | 0 | unassigned | — |
+| japanese word for longing | 10 | 0 | unassigned | — |
+| japanese word for forgotten | 20 | 0 | unassigned | — |
+| japanese word for bittersweet | 20 | 0 | unassigned | — |
+| japanese word for decay | 20 | 0 | unassigned | — |
+| japanese word for fate | 90 | 0 | unassigned | — |
+| japanese word for eternal | 50 | 0 | unassigned | — |
+| japanese word for revenge | 40 | 0 | unassigned | — |
 
 ### J-06 | 漫画SFX：音のないコマを読む
 
@@ -325,17 +337,17 @@ Use group IDs as the planning units. Each group maps to an existing or proposed 
 - Competitor/own-site evidence (2026-12-14): https://magavis.com/guides/translate-manga-sound-effects/ ; https://www.basiccat.org/how-to-translate-japanese-manga-sound-effects/ ; https://ikuzojapanese.com/guides/japanese-onomatopoeia
 - Next gate: 漫画の無断転載なし。既存書籍の全語・例文を公開しない。
 
-| Keyword | Monthly searches | Ads competition |
-|---|---:|---:|
-| manga sound effects list | 70 | 0 |
-| manga sound effects english | 20 | 0 |
-| manga sound effects words | 30 | 0 |
-| manga sfx translation | 40 | 0 |
-| manga sfx dictionary | 10 | 0 |
-| japanese onomatopoeia for explosion | 20 | 0 |
-| japanese onomatopoeia for sleeping | 10 | 0 |
-| japanese onomatopoeia for wind | 10 | 0 |
-| japanese onomatopoeia for smiling | 10 | 0 |
+| Keyword | Monthly searches | Ads competition | Coverage status | Existing page |
+|---|---:|---:|---|---|
+| manga sound effects list | 70 | 0 | review | [/blog/japanese-onomatopoeia/](https://ja.kokeniwa.net/blog/japanese-onomatopoeia/) |
+| manga sound effects english | 20 | 0 | review | [/blog/japanese-onomatopoeia/](https://ja.kokeniwa.net/blog/japanese-onomatopoeia/) |
+| manga sound effects words | 30 | 0 | review | [/blog/japanese-onomatopoeia/](https://ja.kokeniwa.net/blog/japanese-onomatopoeia/) |
+| manga sfx translation | 40 | 0 | review | [/blog/japanese-onomatopoeia/](https://ja.kokeniwa.net/blog/japanese-onomatopoeia/) |
+| manga sfx dictionary | 10 | 0 | review | [/blog/japanese-onomatopoeia/](https://ja.kokeniwa.net/blog/japanese-onomatopoeia/) |
+| japanese onomatopoeia for explosion | 20 | 0 | review | [/blog/japanese-onomatopoeia/](https://ja.kokeniwa.net/blog/japanese-onomatopoeia/) |
+| japanese onomatopoeia for sleeping | 10 | 0 | review | [/blog/japanese-onomatopoeia/](https://ja.kokeniwa.net/blog/japanese-onomatopoeia/) |
+| japanese onomatopoeia for wind | 10 | 0 | review | [/blog/japanese-onomatopoeia/](https://ja.kokeniwa.net/blog/japanese-onomatopoeia/) |
+| japanese onomatopoeia for smiling | 10 | 0 | review | [/blog/japanese-onomatopoeia/](https://ja.kokeniwa.net/blog/japanese-onomatopoeia/) |
 
 ### J-07 | 感情・質感オノマトペの最小対
 
@@ -346,20 +358,20 @@ Use group IDs as the planning units. Each group maps to an existing or proposed 
 - Competitor/own-site evidence (2026-12-14): https://ikuzojapanese.com/guides/japanese-onomatopoeia ; https://www.yuki.academy/learn/japanese-onomatopoeia ; https://blog.kano.ac/2018/02/07/doki-doki-dokidoki-waku-waku-wakuwaku-hara-hara-harahara/
 - Next gate: 一語の意味ページを乱造せず比較意図・既存内容で分ける。購入特典を保護。
 
-| Keyword | Monthly searches | Ads competition |
-|---|---:|---:|
-| doki doki meaning | 4400 | 0 |
-| waku waku meaning | 590 | 0 |
-| kira kira meaning | 210 | 0 |
-| pika pika meaning | 110 | 0 |
-| fuwafuwa meaning | 110 | 0 |
-| sara sara meaning | 30 | 0 |
-| goro goro meaning | 30 | 0 |
-| paku paku meaning | 50 | 0 |
-| niko niko meaning | 40 | 0 |
-| ira ira meaning | 10 | 0 |
-| gacha gacha meaning | 10 | 0 |
-| zaa zaa meaning | 20 | 0 |
+| Keyword | Monthly searches | Ads competition | Coverage status | Existing page |
+|---|---:|---:|---|---|
+| doki doki meaning | 4400 | 0 | review | [/blog/japanese-onomatopoeia/](https://ja.kokeniwa.net/blog/japanese-onomatopoeia/) |
+| waku waku meaning | 590 | 0 | review | [/blog/japanese-onomatopoeia/](https://ja.kokeniwa.net/blog/japanese-onomatopoeia/) |
+| kira kira meaning | 210 | 0 | covered | [/blog/japanese-onomatopoeia/](https://ja.kokeniwa.net/blog/japanese-onomatopoeia/) |
+| pika pika meaning | 110 | 0 | review | [/blog/japanese-onomatopoeia/](https://ja.kokeniwa.net/blog/japanese-onomatopoeia/) |
+| fuwafuwa meaning | 110 | 0 | covered | [/blog/japanese-onomatopoeia/](https://ja.kokeniwa.net/blog/japanese-onomatopoeia/) |
+| sara sara meaning | 30 | 0 | review | [/blog/japanese-onomatopoeia/](https://ja.kokeniwa.net/blog/japanese-onomatopoeia/) |
+| goro goro meaning | 30 | 0 | review | [/blog/japanese-onomatopoeia/](https://ja.kokeniwa.net/blog/japanese-onomatopoeia/) |
+| paku paku meaning | 50 | 0 | review | [/blog/japanese-onomatopoeia/](https://ja.kokeniwa.net/blog/japanese-onomatopoeia/) |
+| niko niko meaning | 40 | 0 | review | [/blog/japanese-onomatopoeia/](https://ja.kokeniwa.net/blog/japanese-onomatopoeia/) |
+| ira ira meaning | 10 | 0 | review | [/blog/japanese-onomatopoeia/](https://ja.kokeniwa.net/blog/japanese-onomatopoeia/) |
+| gacha gacha meaning | 10 | 0 | review | [/blog/japanese-onomatopoeia/](https://ja.kokeniwa.net/blog/japanese-onomatopoeia/) |
+| zaa zaa meaning | 20 | 0 | review | [/blog/japanese-onomatopoeia/](https://ja.kokeniwa.net/blog/japanese-onomatopoeia/) |
 
 ### J-08 | Yes/Noが逆転する返事
 
@@ -370,18 +382,18 @@ Use group IDs as the planning units. Each group maps to an existing or proposed 
 - Competitor/own-site evidence (2026-12-14): https://arc.ac.jp/Tokyo/en/mimi-bunpou007/ ; https://hikana.chat/learn/daijoubu/ ; https://thejapannow.com/articles/daijoubu-meaning/
 - Next gate: 正解が文脈で一意に決まらない例を含む比較演習。単純な意味解説より有用か比較。
 
-| Keyword | Monthly searches | Ads competition |
-|---|---:|---:|
-| daijoubu meaning | 6600 | 0 |
-| daijoubu desu meaning | 880 | 0 |
-| ii desu meaning | 30 | 0 |
-| kekkou desu meaning | 50 | 0 |
-| hai meaning japanese | 1000 | 0 |
-| un meaning japanese | 50 | 0 |
-| sou desu ne meaning | 140 | 0 |
-| sou ka meaning | 70 | 0 |
-| maa maa meaning | 10 | 0 |
-| enryo meaning | 10 | 0 |
+| Keyword | Monthly searches | Ads competition | Coverage status | Existing page |
+|---|---:|---:|---|---|
+| daijoubu meaning | 6600 | 0 | review | [/blog/honne-tatemae/](https://ja.kokeniwa.net/blog/honne-tatemae/) |
+| daijoubu desu meaning | 880 | 0 | review | [/blog/honne-tatemae/](https://ja.kokeniwa.net/blog/honne-tatemae/) |
+| ii desu meaning | 30 | 0 | review | [/blog/honne-tatemae/](https://ja.kokeniwa.net/blog/honne-tatemae/) |
+| kekkou desu meaning | 50 | 0 | review | [/blog/honne-tatemae/](https://ja.kokeniwa.net/blog/honne-tatemae/) |
+| hai meaning japanese | 1000 | 0 | review | [/blog/honne-tatemae/](https://ja.kokeniwa.net/blog/honne-tatemae/) |
+| un meaning japanese | 50 | 0 | review | [/blog/honne-tatemae/](https://ja.kokeniwa.net/blog/honne-tatemae/) |
+| sou desu ne meaning | 140 | 0 | review | [/blog/honne-tatemae/](https://ja.kokeniwa.net/blog/honne-tatemae/) |
+| sou ka meaning | 70 | 0 | review | [/blog/honne-tatemae/](https://ja.kokeniwa.net/blog/honne-tatemae/) |
+| maa maa meaning | 10 | 0 | review | [/blog/honne-tatemae/](https://ja.kokeniwa.net/blog/honne-tatemae/) |
+| enryo meaning | 10 | 0 | review | [/blog/honne-tatemae/](https://ja.kokeniwa.net/blog/honne-tatemae/) |
 
 ### J-09 | 温度差のある反応・断り・本音
 
@@ -392,26 +404,26 @@ Use group IDs as the planning units. Each group maps to an existing or proposed 
 - Competitor/own-site evidence (2026-12-14): https://blog.gokigen.jp/daijoubu-meaning/ ; https://hikana.chat/learn/daijoubu/
 - Next gate: 読みと一般的意味を先に提供。書籍導線は関連性がある場合だけ。
 
-| Keyword | Monthly searches | Ads competition |
-|---|---:|---:|
-| sugoi meaning | 14800 | 0 |
-| sasuga meaning | 590 | 0 |
-| hontou ni meaning | 90 | 0 |
-| uso meaning japanese | 170 | 0 |
-| nande meaning | 880 | 0 |
-| nan de mo nai meaning | 30 | 0 |
-| betsu ni meaning | 90 | 0 |
-| mendokusai meaning | 320 | 0 |
-| muzukashii meaning | 390 | 0 |
-| shiranai meaning | 260 | 0 |
-| wakaranai meaning | 480 | 0 |
-| shouganai meaning | 210 | 0 |
-| shikata ga nai meaning | 320 | 0 |
-| chotto matte meaning | 2400 | 0 |
-| yabai japanese meaning | 480 | 0 |
-| yabai slang | 10 | 0 |
-| yabai meaning anime | 10 | 0 |
-| ki wo tsukete meaning | 20 | 0 |
+| Keyword | Monthly searches | Ads competition | Coverage status | Existing page |
+|---|---:|---:|---|---|
+| sugoi meaning | 14800 | 0 | review | [/blog/japanese-slang-for-learners/](https://ja.kokeniwa.net/blog/japanese-slang-for-learners/) |
+| sasuga meaning | 590 | 0 | review | [/blog/japanese-slang-for-learners/](https://ja.kokeniwa.net/blog/japanese-slang-for-learners/) |
+| hontou ni meaning | 90 | 0 | review | [/blog/japanese-slang-for-learners/](https://ja.kokeniwa.net/blog/japanese-slang-for-learners/) |
+| uso meaning japanese | 170 | 0 | review | [/blog/japanese-slang-for-learners/](https://ja.kokeniwa.net/blog/japanese-slang-for-learners/) |
+| nande meaning | 880 | 0 | review | [/blog/japanese-slang-for-learners/](https://ja.kokeniwa.net/blog/japanese-slang-for-learners/) |
+| nan de mo nai meaning | 30 | 0 | review | [/blog/japanese-slang-for-learners/](https://ja.kokeniwa.net/blog/japanese-slang-for-learners/) |
+| betsu ni meaning | 90 | 0 | review | [/blog/japanese-slang-for-learners/](https://ja.kokeniwa.net/blog/japanese-slang-for-learners/) |
+| mendokusai meaning | 320 | 0 | review | [/blog/japanese-slang-for-learners/](https://ja.kokeniwa.net/blog/japanese-slang-for-learners/) |
+| muzukashii meaning | 390 | 0 | review | [/blog/japanese-slang-for-learners/](https://ja.kokeniwa.net/blog/japanese-slang-for-learners/) |
+| shiranai meaning | 260 | 0 | review | [/blog/japanese-slang-for-learners/](https://ja.kokeniwa.net/blog/japanese-slang-for-learners/) |
+| wakaranai meaning | 480 | 0 | review | [/blog/japanese-slang-for-learners/](https://ja.kokeniwa.net/blog/japanese-slang-for-learners/) |
+| shouganai meaning | 210 | 0 | covered | [/blog/shoganai/](https://ja.kokeniwa.net/blog/shoganai/) |
+| shikata ga nai meaning | 320 | 0 | covered | [/blog/shoganai/](https://ja.kokeniwa.net/blog/shoganai/) |
+| chotto matte meaning | 2400 | 0 | review | [/blog/japanese-slang-for-learners/](https://ja.kokeniwa.net/blog/japanese-slang-for-learners/) |
+| yabai japanese meaning | 480 | 0 | covered | [/blog/japanese-slang-for-learners/](https://ja.kokeniwa.net/blog/japanese-slang-for-learners/) |
+| yabai slang | 10 | 0 | covered | [/blog/japanese-slang-for-learners/](https://ja.kokeniwa.net/blog/japanese-slang-for-learners/) |
+| yabai meaning anime | 10 | 0 | review | [/blog/japanese-slang-for-learners/](https://ja.kokeniwa.net/blog/japanese-slang-for-learners/) |
+| ki wo tsukete meaning | 20 | 0 | review | [/blog/japanese-slang-for-learners/](https://ja.kokeniwa.net/blog/japanese-slang-for-learners/) |
 
 ### J-10 | 一人称・二人称が人物像を変える
 
@@ -422,16 +434,16 @@ Use group IDs as the planning units. Each group maps to an existing or proposed 
 - Competitor/own-site evidence (2026-12-14): https://animei.space/en/words/chotto/
 - Next gate: 創作会話と日常の用法を分ける。既存書籍へ接続。
 
-| Keyword | Monthly searches | Ads competition |
-|---|---:|---:|
-| omae meaning | 480 | 0 |
-| anta meaning | 320 | 0 |
-| kimi vs anata | 170 | 0 |
-| ore vs boku | 170 | 0 |
-| atashi vs watashi | 170 | 0 |
-| senpai vs sensei | 1000 | 0 |
-| urusai vs damare | 20 | 0 |
-| baka vs aho | 20 | 0 |
+| Keyword | Monthly searches | Ads competition | Coverage status | Existing page |
+|---|---:|---:|---|---|
+| omae meaning | 480 | 0 | review | [/blog/japanese-slang-for-learners/](https://ja.kokeniwa.net/blog/japanese-slang-for-learners/) |
+| anta meaning | 320 | 0 | review | [/blog/japanese-slang-for-learners/](https://ja.kokeniwa.net/blog/japanese-slang-for-learners/) |
+| kimi vs anata | 170 | 0 | review | [/blog/japanese-slang-for-learners/](https://ja.kokeniwa.net/blog/japanese-slang-for-learners/) |
+| ore vs boku | 170 | 0 | review | [/blog/japanese-slang-for-learners/](https://ja.kokeniwa.net/blog/japanese-slang-for-learners/) |
+| atashi vs watashi | 170 | 0 | review | [/blog/japanese-slang-for-learners/](https://ja.kokeniwa.net/blog/japanese-slang-for-learners/) |
+| senpai vs sensei | 1000 | 0 | review | [/blog/japanese-slang-for-learners/](https://ja.kokeniwa.net/blog/japanese-slang-for-learners/) |
+| urusai vs damare | 20 | 0 | review | [/blog/japanese-slang-for-learners/](https://ja.kokeniwa.net/blog/japanese-slang-for-learners/) |
+| baka vs aho | 20 | 0 | review | [/blog/japanese-slang-for-learners/](https://ja.kokeniwa.net/blog/japanese-slang-for-learners/) |
 
 ### Planning cautions
 
