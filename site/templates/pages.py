@@ -177,11 +177,11 @@ def render_books(cfg):
 <p class="lead">Context-first Japanese workbooks, a focused reading trainer, and three
 public-domain classics for extensive reading. Choose the kind of practice you need.</p>
 
-<section class="kg-choose" aria-labelledby="book-chooser"><h2 id="book-chooser">Choose by what you want to understand</h2><div class="kg-choose-grid">
-<a href="#book-reading"><span>01 / Reading</span><strong>Read complete sentences</strong><small>200 questions with explanations</small></a>
-<a href="{ANIME_BOOK_PATH}"><span>02 / Dialogue</span><strong>Understand anime and manga</strong><small>250 entries in context</small></a>
-<a href="{ONOMATOPOEIA_BOOK_PATH}"><span>03 / Expression</span><strong>Understand Japanese sound words</strong><small>250 mimetic expressions</small></a>
-<a href="{COLLOCATIONS_BOOK_PATH}"><span>04 / Natural Japanese</span><strong>Choose words that go together</strong><small>500 collocations and a free sample</small></a>
+<section class="kg-choose kg-shelf" aria-labelledby="book-chooser"><h2 id="book-chooser">Find your next workbook</h2><div class="kg-choose-grid">
+<a href="#book-reading"><img src="{READING_BOOK['cover']}" alt="" width="500" height="800"><span>READING / 200 QUESTIONS</span><strong>Japanese Reading Training</strong><small>Read grammar in context →</small></a>
+<a href="{ANIME_BOOK_PATH}"><img src="{ANIME_COVER}" alt="" width="500" height="800"><span>DIALOGUE / 250 ENTRIES</span><strong>Anime &amp; Manga Japanese</strong><small>See details and free practice →</small></a>
+<a href="{ONOMATOPOEIA_BOOK_PATH}"><img src="{ONOMATOPOEIA_COVER}" alt="" width="500" height="800"><span>EXPRESSION / 250 ENTRIES</span><strong>Japanese Onomatopoeia</strong><small>Learn sound and mimetic words →</small></a>
+<a href="{COLLOCATIONS_BOOK_PATH}"><img src="{COLLOCATIONS_COVER}" alt="" width="500" height="800"><span>NATURAL JAPANESE / 500 PAIRS</span><strong>Natural Japanese Collocations</strong><small>See the 50-item public sample →</small></a>
 </div></section>
 
 <h2>Japanese Training Series</h2>
@@ -251,6 +251,8 @@ public-domain classics for extensive reading. Choose the kind of practice you ne
   </div>
 </article>
 
+<h2>Free practice or a workbook?</h2>
+<table class="kg-books-scope"><thead><tr><th scope="col">Topic</th><th scope="col">Try for free</th><th scope="col">Workbook</th></tr></thead><tbody><tr><th scope="row">Reading</th><td><a href="/reading/">Questions and English answers</a></td><td>Detailed explanations</td></tr><tr><th scope="row">Anime &amp; manga</th><td><a href="/vocab/anime/">Public cards</a></td><td>Themed chapters and usage guidance</td></tr><tr><th scope="row">Onomatopoeia</th><td><a href="/vocab/onomatopoeia/">Public cards</a></td><td>Register, comparisons and chapter checks</td></tr><tr><th scope="row">Collocations</th><td><a href="/collocations/">50-item sample</a></td><td>500 word pairings and purchaser file</td></tr></tbody></table>
 <h2>Bilingual classics</h2>
 <p>Three public-domain classics, each published as a Kindle edition with the
 original English and a Japanese translation side by side, sentence by sentence — part of the
