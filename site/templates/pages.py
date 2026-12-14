@@ -176,6 +176,13 @@ def render_books(cfg):
 <p class="lead">Context-first Japanese workbooks, a focused reading trainer, and three
 public-domain classics for extensive reading. Choose the kind of practice you need.</p>
 
+<section class="kg-choose" aria-labelledby="book-chooser"><h2 id="book-chooser">Choose by what you want to understand</h2><div class="kg-choose-grid">
+<a href="#book-reading"><span>01 / Reading</span><strong>Read complete sentences</strong><small>200 questions with explanations</small></a>
+<a href="{ANIME_BOOK_PATH}"><span>02 / Dialogue</span><strong>Understand anime and manga</strong><small>250 entries in context</small></a>
+<a href="{ONOMATOPOEIA_BOOK_PATH}"><span>03 / Expression</span><strong>Understand Japanese sound words</strong><small>250 mimetic expressions</small></a>
+<a href="{COLLOCATIONS_BOOK_PATH}"><span>04 / Natural Japanese</span><strong>Choose words that go together</strong><small>500 collocations and a free sample</small></a>
+</div></section>
+
 <h2>Japanese Training Series</h2>
 <article class="bl-card" id="book-reading">
   <div class="book-cover">
@@ -282,10 +289,8 @@ textbook.</p>
 {_AFFILIATE_NOTICE}
 """
     return layout.page(
-        cfg, title="Books — Bilingual Classics for Reading Practice",
-        description="Public-domain classics (Sherlock Holmes, Virginia Woolf, Karl Marx) as "
-                    "Kindle editions with English and Japanese side by side, sentence by "
-                    "sentence. Free with Kindle Unlimited.",
+        cfg, title="Japanese Learning Books — Reading, Anime, Onomatopoeia & Collocations",
+        description="Japanese workbooks for reading, anime and manga, onomatopoeia and natural collocations, plus bilingual classics. Find free practice before choosing a book.",
         path="/books/", content=content, og_image="books",
         breadcrumbs=[("/books/", "Books")], active_nav="/books/")
 
