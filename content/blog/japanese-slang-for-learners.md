@@ -40,6 +40,9 @@ For the difference between a difficult task, a bothersome task and an indirect r
 
 For confirmation, surprise and disbelief, read [hontou ni and uso in context](/blog/hontou-ni-uso-meaning/).
 
+
+For short replies that depend on the preceding question, see [betsu ni meaning and context exercises](/blog/betsu-ni-meaning/).
+
 ## The flexible four
 
 *Maji* means “seriously” or “for real.” *Maji de?* is “Really?” and *maji yabai* intensifies the reaction. {{めっちゃ|めっちゃ|meccha · very}} means “very” in casual speech: *meccha oishii* is “really delicious.” {{ウケる|うける|ukeru · hilarious}} literally relates to receiving a reaction, but in conversation it means something is funny or ridiculous.
