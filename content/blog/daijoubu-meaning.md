@@ -4,6 +4,7 @@ date: 2026-12-14
 category: Japanese Words
 description: Why 大丈夫です can mean yes or no, with six everyday situations and eight context questions.
 seo_tracking: {"group":"J-08","market":"US","language":"en","research_date":"2026-12-14","volume_period":"2025-12/2026-11","source":"docs/seo/keyword-stock.md (Google Ads historical)","primary":"daijoubu meaning","keywords":[{"query":"daijoubu meaning","monthly_searches":6600,"ads_competition":0},{"query":"daijoubu desu meaning","monthly_searches":880,"ads_competition":0},{"query":"ii desu meaning","monthly_searches":30,"ads_competition":0},{"query":"kekkou desu meaning","monthly_searches":50,"ads_competition":0}]}
+seo_cover: {"headline":"大丈夫です。","subheadline":"Daijoubu meaning","line1":"Yes, no, or “I’m fine”?","line2":"Read the situation, not just the word.","panels":[["Need a bag?","Likely NO"],["May I sit here?","Likely YES"],["Are you okay?","Reassurance"]],"footer":"8 context questions"}
 raw_html: true
 vocab: 大丈夫|だいじょうぶ|daijoubu · okay; 結構|けっこう|kekkou · sufficient / fine; 遠慮|えんりょ|enryo · restraint / declining
 ---
