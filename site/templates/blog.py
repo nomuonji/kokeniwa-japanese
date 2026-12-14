@@ -238,6 +238,23 @@ def _vocab_box(article):
         '</aside>')
 
 
+
+
+# Topic-level defaults; specific article links can be selected during editorial review.
+PRACTICE_LINKS = {
+    "Japanese Words": ("/vocab/", "Practice Japanese vocabulary", "Review vocabulary by level or topic.", "/books/", "Explore companion books"),
+    "Culture & Communication": ("/reading/", "Practice reading Japanese sentences", "Check how much you understand in context.", "/vocab/phrases/", "Review everyday phrases"),
+    "Real Tokyo": ("/vocab/phrases/", "Practice everyday Japanese", "Review practical phrases for your next encounter.", "/library/", "Explore the study library"),
+}
+
+
+def _practice_next(name):
+    href, action, desc, secondary, secondary_label = PRACTICE_LINKS.get(name, ("/library/", "Find your next resource", "Keep learning with free practice.", "/books/", "Explore books"))
+    return (f'<aside class="note-box" aria-label="Turn reading into practice"><h2>Turn reading into practice</h2>'
+            f'<p>{esc(desc)}</p><p><a class="follow-btn" href="{esc(href)}">{esc(action)} →</a> '
+            f'<a class="book-sitelink" href="{esc(secondary)}">{esc(secondary_label)} →</a></p></aside>')
+
+
 def render_article(cfg, article, related=()):
     path = article_url(article)
     name, cls, _icon = _cat_meta(article)
@@ -261,6 +278,7 @@ def render_article(cfg, article, related=()):
 {_vocab_box(article)}
 </div>
 </article>
+{_practice_next(name)}
 {related_html}
 """
     jsonld = {
