@@ -1182,6 +1182,8 @@ def main():
                 exercises.first.locator("summary").click()
                 page.screenshot(path=str(OUT / ("seo-japanese-word-for-illusion-exercise-"+name+".png")))
                 inspect(page,base+"/blog/japanese-word-for-eternal/","seo-japanese-word-for-eternal-"+name)
+                vocabulary=page.locator("table").filter(has=page.get_by_role("columnheader",name="Meaning and focus",exact=True))
+                assert vocabulary.count()==1 and vocabulary.locator("tbody tr").count()==9
                 assert "/blog/japanese-word-for-eternal/" in articles
                 assert page.locator(".kw-diagram-row").count()==3
                 diagram=page.locator(".kw-concept")
