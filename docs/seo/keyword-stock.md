@@ -453,6 +453,17 @@ Use group IDs as the planning units. Each group maps to an existing or proposed 
 |---|---:|---:|
 | japanese transitive and intransitive verbs | 110 | 1 |
 
+### J-13 | 助詞の役割を診断する文脈演習
+
+- Priority: P2 (existing stock regrouped; no new demand measurement)
+- Destination: /blog/japanese-particle-quiz/
+- Edge: 文脈と構造を区別する誤答診断・独自演習・既存読解教材への接続。
+
+| Keyword | Monthly searches | Ads competition |
+|---|---:|---:|
+| japanese particles practice | 140 | 10 |
+| japanese particle quiz | 70 | 1 |
+
 ### Planning cautions
 
 - Fan terms fujoshi/doujin and sugoi/demon/daijoubu/whereas have large demand but broad intent, strong incumbents, and unproven conversion; do not automatically prioritize them over specific tasks.
