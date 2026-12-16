@@ -53,6 +53,9 @@ def render_index(cfg, problems):
     content = f'''<h1>Japanese Reading Training</h1>
 <p class="lead">Read complete Japanese sentences in context. This free set includes {len(problems)} questions with natural English answers.</p>
 <p class="scope-note">These exercises include answers and translations. For free grammar and vocabulary notes alongside the text, try <a href="/reading/articles/">long reading</a>.</p>
+<h2>Start with a sentence, not another textbook</h2>
+<p>Choose a category you already know a little about. Read one sentence before opening the answer. Notice whether you got stuck on a word, a grammar pattern, or how the ideas fit together. Compare your reading with the English answer, then try reading the Japanese sentence again.</p>
+<p>If you can recognise words but cannot follow a longer passage, try the <a href="/reading/articles/">free annotated readings</a> instead. Use the notes to resolve the specific difficulty before adding more study materials.</p>
 <p><a class="follow-btn" href="{problem_url(problems[0])}">Try the first sentence →</a></p>
 <h2>Browse by category</h2>{_category_chips(problems)}<h2>All questions</h2>{_list_items(problems)}'''
     return layout.page(cfg, title="Japanese Reading Training", description=f"Japanese reading practice: {len(problems)} sentences with English answers.", path="/reading/", content=content, og_image="reading", breadcrumbs=[("/reading/", "Reading")], active_nav="/reading/")
