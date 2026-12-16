@@ -312,6 +312,24 @@ def main():
         for slug in re.findall(r'href="/books/#book-([^"]+)"', html):
             if books.count(f'id="book-{slug}"') != 1:
                 broken.append(f"{path} -> /books/#book-{slug}")
+    # Verify category-local next links against the source order, including each
+    # category's final question and non-contiguous categories in the full list.
+    reading_problems = data_loader.load_reading_problems()
+    reading_groups = {}
+    for p in reading_problems:
+        reading_groups.setdefault(p["category"], []).append(p)
+    for group in reading_groups.values():
+        for i, p in enumerate(group):
+            path = reading_tpl.problem_url(p)
+            html = pages.get(path, "")
+            expected = [reading_tpl.problem_url(group[i + 1])] if i + 1 < len(group) else []
+            actual = re.findall(r'data-category-next href="([^"]+)"', html)
+            if actual != expected:
+                broken.append(f"{path} -> wrong category continuation: {actual}")
+            if f"Question {i + 1} of {len(group)} in this category." not in html:
+                broken.append(f"{path} -> wrong category position")
+            if f'href="{reading_tpl.category_url(p["category"])}">All questions in this category</a>' not in html:
+                broken.append(f"{path} -> missing category review")
     print(f"generated {len(pages) + 1} pages -> {config.DIST_DIR}")  # +1 = 404.html
     if broken:
         print("BROKEN LINKS:")

@@ -68,6 +68,23 @@ def render_category(cfg, problems, category):
     return layout.page(cfg, title=f"Japanese Reading: {category}", description=f"Japanese reading practice on {category}.", path=path, content=content, og_image="reading", breadcrumbs=[("/reading/", "Reading"), (path, category)], active_nav="/reading/")
 
 
+def _category_continuation(problems, index):
+    """Keep practice on the current theme without recording user progress."""
+    p = problems[index]
+    subset = [q for q in problems if q["category"] == p["category"]]
+    position = next(i for i, q in enumerate(subset) if q["id"] == p["id"])
+    category = category_url(p["category"])
+    next_link = (
+        f'<p><a class="follow-btn" data-category-next href="{problem_url(subset[position + 1])}">Next in this category →</a></p>'
+        if position + 1 < len(subset)
+        else f'<p>You are at the last question in this category. <a href="{category}">Review the category</a>.</p>'
+    )
+    return (f'<section class="note-box" aria-label="Practice this category">'
+            f'<h2>Keep practising {esc(p["category"])}</h2>'
+            f'<p>Question {position + 1} of {len(subset)} in this category.</p>'
+            f'{next_link}<p><a href="{category}">All questions in this category</a></p></section>')
+
+
 def _answer_panel_body(p):
     return f'''<h2>Natural English</h2><p lang="en">{esc(p["translation_en"])}</p>
 <div class="note-box"><p>📘 The detailed grammar and nuance explanation is included in the Kindle edition <a href="/books/#book-reading">Japanese Reading Training: 200 Questions</a>.</p></div>'''
@@ -85,5 +102,5 @@ def render_problem(cfg, problems, index):
         attrs = ""
     prev_link = f'<a class="prev" href="{problem_url(problems[index-1])}">← Previous</a>' if index else ""
     next_link = f'<a class="next" href="{problem_url(problems[index+1])}">Next →</a>' if index < len(problems)-1 else ""
-    content = f'''<h1>Japanese Reading No.{p["id"]}</h1><article class="quiz"{attrs}><div class="quiz-meta">{_badges(p)}<span class="badge">{esc(p["point"])}</span></div><p class="sentence-en" lang="ja">{esc(p["sentence_ja"])}</p>{interaction}</article><nav class="pager">{prev_link}{next_link}</nav><p><a href="/reading/">Back to all questions →</a></p>'''
+    content = f'''<h1>Japanese Reading No.{p["id"]}</h1><article class="quiz"{attrs}><div class="quiz-meta">{_badges(p)}<span class="badge">{esc(p["point"])}</span></div><p class="sentence-en" lang="ja">{esc(p["sentence_ja"])}</p>{interaction}</article>{_category_continuation(problems, index)}<nav class="pager" aria-label="All questions">{prev_link}{next_link}</nav><p><a href="/reading/">Back to all questions →</a></p>'''
     return layout.page(cfg, title=f"Japanese Reading No.{p['id']} | {p['point']}", description=f"Japanese reading practice No.{p['id']}: {p['sentence_ja']}", path=path, content=content, og_image="reading", breadcrumbs=[("/reading/", "Reading"), (path, f"No.{p['id']}")], active_nav="/reading/", extra_scripts=QUIZ_SCRIPT)
