@@ -14,7 +14,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-from lib import config, data_loader, md
+from lib import config, data_loader, md, study_guides
 from lib.render import write_page
 from templates import fans as fans_tpl
 from templates import blog as blog_tpl
@@ -112,6 +112,7 @@ def build(cfg):
     indexable = set()  # paths for the sitemap (noindex excluded)
 
     def emit(path, html, noindex=False):
+        html = study_guides.add_links(path, html, articles, cfg["lang"])
         pages[path] = html
         if not noindex:
             indexable.add(path)
@@ -237,6 +238,8 @@ def build(cfg):
         downloads.mkdir(parents=True, exist_ok=True)
         for f in anki_dir.glob("*.csv"):
             shutil.copy2(f, downloads / f.name)
+
+    study_guides.validate(indexable)
 
     # --- sitemap (noindex excluded) / robots / _headers ---
     lastmod = {blog_tpl.article_url(a): a.get("updated", a["date"]) for a in articles}
