@@ -135,11 +135,24 @@ def render_problem(cfg, problems, index):
         f'<span class="marker">{chr(65 + i)}</span><span class="label" lang="ja">{esc(c)}</span>'
         f'</button></li>'
         for i, c in enumerate(p["choices"]))
+    study_notes = ""
+    if p.get("review_en"):
+        study_notes = f"""
+<h2>Why the alternatives differ</h2>
+<p>{esc(p["review_en"])}</p>
+<h2>Another example</h2>
+<p lang="ja">{esc(p["example_ja"])}</p>
+<p>{esc(p["example_en"])}</p>
+"""
+    review_label = "Answer, explanation and another example" if study_notes else "Answer and explanation"
     content_panel = f"""
+<h2>Answer</h2>
+<p>{esc(p["choices"][p["answer_index"]])}</p>
 <h2>Translation</h2>
 <p>{esc(p["translation_en"])}</p>
 <h2>Explanation</h2>
 <p>{esc(p["explanation_en"])}</p>
+{study_notes}
 """
 
     prev_link = next_link = ""
@@ -153,14 +166,17 @@ def render_problem(cfg, problems, index):
                      f'<span class="dir">Next →</span>No.{q["id"]} {esc(q["point"])}</a>')
 
     content = f"""
-<h1>Grammar Quiz No.{p["id"]}</h1>
+<h1>Japanese Grammar Quiz — {esc(p["point"])}</h1>
 <article class="quiz" data-quiz data-answer="{p["answer_index"]}">
   <div class="quiz-meta">{_badges(p)}<span class="badge">{esc(p["point"])}</span></div>
   <p class="sentence-en" lang="ja">{esc(p["sentence_ja"])}</p>
   <p class="question-ja">Q. {esc(p["question_en"])}</p>
   <ul class="choices">{choices}</ul>
   <p class="verdict" role="status"></p>
-  <div class="answer-panel" id="{panel_id}">{content_panel}</div>
+  <details class="quiz-review">
+    <summary>{review_label}</summary>
+    <div class="answer-panel open" id="{panel_id}">{content_panel}</div>
+  </details>
 </article>
 <nav class="pager">{prev_link}{next_link}</nav><p><a href="/quiz/">Back to all questions →</a></p>
 """
@@ -173,7 +189,7 @@ def render_problem(cfg, problems, index):
         "inLanguage": "en",
     }
     return layout.page(
-        cfg, title=f"Grammar Quiz No.{p['id']} — {p['point']} ({lv['label']})",
+        cfg, title=f"Japanese Grammar Quiz: {p['point']} — {lv['label']} No.{p['id']}",
         description=f"[JLPT {lv['label']}] {p['sentence_ja'][:60]} — {p['question_en'][:80]} With answer and English explanation.",
         path=path, content=content, jsonld=jsonld, og_image="quiz",
         breadcrumbs=[("/quiz/", "Quiz"),

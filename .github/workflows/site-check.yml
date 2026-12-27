@@ -33,6 +33,8 @@ jobs:
         run: node --check site/static/library.js
       - name: Editorial anchor regression tests
         run: python -m unittest discover -s tests -p 'test_editorial.py'
+      - name: Quiz explanation regression tests
+        run: python -m unittest discover -s tests -p 'test_quiz_study_notes.py'
       - name: Reading search metadata regression
         run: python -m unittest discover -s tests -p 'test_reading_search_metadata.py'
       - name: Study guide navigation regression
