@@ -121,5 +121,36 @@ class ShrineTranslationTest(unittest.TestCase):
                 self.assertTrue((root / f"content/blog/{target}.md").is_file())
 
 
+class GamanUsageTest(unittest.TestCase):
+    def test_examples_render_with_their_translations(self):
+        from lib import md
+        import re
+
+        root = Path(__file__).resolve().parents[1]
+        meta, html = md.render_article((root / "content/blog/gaman.md").read_text(encoding="utf-8"))
+        self.assertIn("Gaman", meta["title"])
+        items = re.findall(r"<li>(.*?)</li>", html, re.S)
+        for japanese, translation in [
+            ("バスが来るまで", "let’s put up with it"),
+            ("夕飯まではお菓子を我慢する", "hold off on sweets"),
+            ("この音はもう我慢できない", "can’t stand this noise"),
+            ("笑うのを我慢できなかった", "couldn’t stop myself from laughing"),
+            ("試験が終わるまで、ゲームは我慢する", "hold off on gaming"),
+        ]:
+            with self.subTest(japanese=japanese):
+                self.assertTrue(any(japanese in item and translation in item for item in items))
+        self.assertNotIn("{{", html)
+        self.assertNotIn("](", html)
+
+    def test_context_links_resolve(self):
+        from lib import md
+
+        root = Path(__file__).resolve().parents[1]
+        _, html = md.render_article((root / "content/blog/gaman.md").read_text(encoding="utf-8"))
+        self.assertIn('href="/blog/shoganai/"', html)
+        self.assertTrue((root / "content/blog/shoganai.md").is_file())
+        self.assertIn('href="https://www.nichiren.or.jp/glossary/id39/"', html)
+
+
 if __name__ == "__main__":
     unittest.main()
