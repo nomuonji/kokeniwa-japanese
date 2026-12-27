@@ -77,7 +77,7 @@ Exact demand check at 2026-12-14; all listed edge terms have nonzero reported vo
 | Keyword | Monthly searches | Ads competition | Coverage status | Existing page |
 |---|---:|---:|---|---|
 | yabai meaning | 2400 | 0 | covered | [/blog/japanese-slang-for-learners/](https://ja.kokeniwa.net/blog/japanese-slang-for-learners/) |
-| urusai meaning | 720 | 0 | review | [/blog/japanese-slang-for-learners/](https://ja.kokeniwa.net/blog/japanese-slang-for-learners/) |
+| urusai meaning | 720 | 0 | covered | [/blog/japanese-slang-for-learners/](https://ja.kokeniwa.net/blog/japanese-slang-for-learners/) |
 | chotto meaning japanese | 260 | 0 | review | [/blog/honne-tatemae/](https://ja.kokeniwa.net/blog/honne-tatemae/) |
 | kimochi warui meaning | 320 | 0 | review | [/blog/japanese-slang-for-learners/](https://ja.kokeniwa.net/blog/japanese-slang-for-learners/) |
 | maji de meaning | 110 | 0 | covered | [/blog/japanese-slang-for-learners/](https://ja.kokeniwa.net/blog/japanese-slang-for-learners/) |
@@ -162,14 +162,14 @@ The baseline is transferred from the previous Treasury batch; legacy competition
 
 | Keyword | Monthly searches | Ads competition | Coverage status | Existing page |
 |---|---:|---:|---|---|
-| otsukaresama meaning | 1300 | 0 | review | [/blog/japanese-business-manners/](https://ja.kokeniwa.net/blog/japanese-business-manners/) |
+| otsukaresama meaning | 1300 | 0 | covered | [/blog/japanese-business-manners/](https://ja.kokeniwa.net/blog/japanese-business-manners/) |
 | yoroshiku onegaishimasu meaning | 590 | 0 | covered | [/blog/yoroshiku-onegaishimasu/](https://ja.kokeniwa.net/blog/yoroshiku-onegaishimasu/) |
 | tatemae meaning | 210 | 0 | covered | [/blog/honne-tatemae/](https://ja.kokeniwa.net/blog/honne-tatemae/) |
 | gaman meaning japanese | 140 | 0 | covered | [/blog/gaman/](https://ja.kokeniwa.net/blog/gaman/) |
 | honne meaning | 110 | 0 | covered | [/blog/honne-tatemae/](https://ja.kokeniwa.net/blog/honne-tatemae/) |
 | japanese collocations | 20 | 0 | covered | [/collocations/](https://ja.kokeniwa.net/collocations/) |
 | yoroshiku onegaishimasu response | 10 | 0 | covered | [/blog/yoroshiku-onegaishimasu/](https://ja.kokeniwa.net/blog/yoroshiku-onegaishimasu/) |
-| otsukaresama reply | 10 | 0 | review | [/blog/japanese-business-manners/](https://ja.kokeniwa.net/blog/japanese-business-manners/) |
+| otsukaresama reply | 10 | 0 | covered | [/blog/japanese-business-manners/](https://ja.kokeniwa.net/blog/japanese-business-manners/) |
 | honne and tatemae examples | 10 | 0 | covered | [/blog/honne-tatemae/](https://ja.kokeniwa.net/blog/honne-tatemae/) |
 
 ### anime
@@ -559,7 +559,6 @@ The following legacy articles already existed on 2026-12-14. Their target querie
 - `content/blog/itadakimasu.md` — legacy article; no confirmed covered stock keyword yet.
 - `content/blog/izakaya.md` — legacy article; no confirmed covered stock keyword yet.
 - `content/blog/japanese-bathhouse-phrases.md` — legacy article; no confirmed covered stock keyword yet.
-- `content/blog/japanese-business-manners.md` — legacy article; no confirmed covered stock keyword yet.
 - `content/blog/japanese-counters.md` — legacy article; no confirmed covered stock keyword yet.
 - `content/blog/japanese-english-words.md` — legacy article; no confirmed covered stock keyword yet.
 - `content/blog/japanese-family-words.md` — legacy article; no confirmed covered stock keyword yet.

@@ -1,7 +1,8 @@
 ---
-title: Japanese Slang You Will Hear Before You See It in a Textbook
+title: Japanese Slang in Context: Yabai, Maji and Urusai
 date: 2026-08-20
-description: A careful guide to everyday Japanese slang, including やばい, まじ, うける, and めっちゃ, with notes on age and context.
+updated: 2026-12-27
+description: Japanese slang in context, including yabai, maji and urusai. Learn when urusai means noisy, annoying or picky, and how to respond politely.
 category: Japanese Words
 vocab: やばい|やばい|yabai · dangerous / amazing; マジ|まじ|maji · seriously; めっちゃ|めっちゃ|meccha · very; ウケる|うける|ukeru · hilarious; だるい|だるい|darui · tiring; 微妙|びみょう|bimyou · questionable / so-so
 ---
@@ -17,6 +18,18 @@ Textbooks teach the polite layer first, which is sensible. Real conversations qu
 ## Words with a mood
 
 *Darui* means tired, sluggish, or annoying depending on tone. *Bimyou* — {{微妙|びみょう|bimyou · questionable / so-so}} — is a useful soft negative. If someone says *bimyou da ne* about a plan, they may be declining without saying a sharp “no.” *Mendoi* is an even more casual “what a hassle.”
+
+## Urusai meaning: noisy, annoying or picky?
+
+{{うるさい|うるさい|urusai · noisy / annoying}} is an everyday adjective. Its meaning shifts with what is bothering the speaker.
+
+- *Terebi ga urusai* (テレビがうるさい) means “The TV is too loud.” The sound is the problem. A softer request is *terebi no oto o chiisaku shite moraemasu ka?* (“Could you turn down the TV?”).
+- *Ryoushin ga benkyou shiro tte urusai* (両親が勉強しろってうるさい) can mean “My parents keep nagging me to study.” Here the irritation comes from repeated demands.
+- *Aji ni urusai* (味にうるさい) describes someone who is particular about taste. It need not refer to sound at all.
+
+Said alone as *Urusai!* to another person, it can sound like “Shut up!” or “Be quiet!” The tone and relationship matter. With a stranger or supervisor, a concrete request such as *mou sukoshi shizuka ni shite itadakemasu ka?* (“Could you be a little quieter?”) is safer.
+
+Try this context check. If a person says *ano hito wa ryouri ni urusai*, are they necessarily complaining about a loud voice? No. The particle *ni* and the topic *ryouri* point toward being particular about cooking. The speaker’s tone may still make the comment critical.
 
 ## Who should use them?
 
@@ -39,6 +52,9 @@ Online writing often shortens words or adds repeated vowels, emoji, and punctuat
 Ask three questions: Am I speaking to a close friend? Is the setting private and casual? Have I heard this exact expression used by someone like me? If any answer is no, choose a neutral phrase such as *hontou desu ka* or *sugoi desu ne*. Understanding slang is useful even when producing it would be inappropriate.
 
 ## Sources & further reading
+
+- [National Institute for Japanese Language and Linguistics: うるさい](https://www2.ninjal.ac.jp/dictionaries/IPALBA/pdf_dir/%E3%81%86%E3%82%8B%E3%81%95%E3%81%84.pdf) gives lexical information on the sound-related sense.
+- [Cambridge Japanese–English Dictionary: うるさい](https://dictionary.cambridge.org/ja/dictionary/japanese-english/%E3%81%86%E3%82%8B%E3%81%95%E3%81%84) also lists senses involving repeated complaints and being particular.
 
 *Japanese-language sources — what Japanese readers read about this, not what's written for visitors.*
 
