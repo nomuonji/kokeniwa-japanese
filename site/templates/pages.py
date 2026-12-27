@@ -1,6 +1,6 @@
 """Home, About, Books, and 404 pages."""
 import json
-from lib import config
+from lib import config, book_covers
 from lib.render import esc
 from templates import blog as blog_tpl
 from templates import layout
@@ -101,20 +101,16 @@ COLLOCATIONS_SAMPLE_PATH = "/collocations/"
 def _book_strip():
     """Cover thumbnail strip for the home page; click through to /books/."""
     reading = (f'<a class="book-thumb" href="/books/">'
-               f'<img src="{READING_BOOK["cover"]}" alt="{esc(READING_BOOK["title"])} cover" '
-               f'width="1600" height="2560" loading="lazy">'
+               f'{book_covers.cover_image(READING_BOOK["cover"], READING_BOOK["title"] + " cover", sizes="(max-width: 600px) 45vw, 280px", lazy=True)}'
                f'<span>{esc(READING_BOOK["title"])}</span></a>')
     onomatopoeia = (f'<a class="book-thumb" href="{ONOMATOPOEIA_BOOK_PATH}">'
-                    f'<img src="{ONOMATOPOEIA_COVER}" alt="{esc(ONOMATOPOEIA_BOOK["title"])} cover" '
-                    f'width="1600" height="2560" loading="lazy">'
+                    f'{book_covers.cover_image(ONOMATOPOEIA_COVER, ONOMATOPOEIA_BOOK["title"] + " cover", sizes="(max-width: 600px) 45vw, 280px", lazy=True)}'
                     f'<span>{esc(ONOMATOPOEIA_BOOK["title"])}</span></a>')
     anime = (f'<a class="book-thumb" href="{ANIME_BOOK_PATH}">'
-             f'<img src="{ANIME_COVER}" alt="{esc(ANIME_BOOK["title"])} cover" '
-             f'width="1600" height="2560" loading="lazy">'
+             f'{book_covers.cover_image(ANIME_COVER, ANIME_BOOK["title"] + " cover", sizes="(max-width: 600px) 45vw, 280px", lazy=True)}'
              f'<span>{esc(ANIME_BOOK["title"])}</span></a>')
     collocations = (f'<a class="book-thumb" href="{COLLOCATIONS_BOOK_PATH}">'
-                    f'<img src="{COLLOCATIONS_COVER}" alt="{esc(COLLOCATIONS_BOOK["title"])} cover" '
-                    f'width="1600" height="2560" loading="lazy">'
+                    f'{book_covers.cover_image(COLLOCATIONS_COVER, COLLOCATIONS_BOOK["title"] + " cover", sizes="(max-width: 600px) 45vw, 280px", lazy=True)}'
                     f'<span>{esc(COLLOCATIONS_BOOK["title"])}</span></a>')
     return reading + onomatopoeia + anime + collocations + "".join(
         f'<a class="book-thumb" href="/books/">'
@@ -178,16 +174,16 @@ def render_books(cfg):
 public-domain classics for extensive reading. Choose the kind of practice you need.</p>
 
 <section class="kg-choose kg-shelf" aria-labelledby="book-chooser"><h2 id="book-chooser">Find your next workbook</h2><div class="kg-choose-grid">
-<a href="#book-reading"><img src="{READING_BOOK['cover']}" alt="" width="500" height="800"><span>READING / 200 QUESTIONS</span><strong>Japanese Reading Training</strong><small>Read grammar in context →</small></a>
-<a href="{ANIME_BOOK_PATH}"><img src="{ANIME_COVER}" alt="" width="500" height="800"><span>DIALOGUE / 250 ENTRIES</span><strong>Anime &amp; Manga Japanese</strong><small>See details and free practice →</small></a>
-<a href="{ONOMATOPOEIA_BOOK_PATH}"><img src="{ONOMATOPOEIA_COVER}" alt="" width="500" height="800"><span>EXPRESSION / 250 ENTRIES</span><strong>Japanese Onomatopoeia</strong><small>Learn sound and mimetic words →</small></a>
-<a href="{COLLOCATIONS_BOOK_PATH}"><img src="{COLLOCATIONS_COVER}" alt="" width="500" height="800"><span>NATURAL JAPANESE / 500 PAIRS</span><strong>Natural Japanese Collocations</strong><small>See the 50-item public sample →</small></a>
+<a href="#book-reading">{book_covers.cover_image(READING_BOOK['cover'], "", sizes="(max-width: 600px) 140px, 180px")}<span>READING / 200 QUESTIONS</span><strong>Japanese Reading Training</strong><small>Read grammar in context →</small></a>
+<a href="{ANIME_BOOK_PATH}">{book_covers.cover_image(ANIME_COVER, "", sizes="(max-width: 600px) 140px, 180px")}<span>DIALOGUE / 250 ENTRIES</span><strong>Anime &amp; Manga Japanese</strong><small>See details and free practice →</small></a>
+<a href="{ONOMATOPOEIA_BOOK_PATH}">{book_covers.cover_image(ONOMATOPOEIA_COVER, "", sizes="(max-width: 600px) 140px, 180px")}<span>EXPRESSION / 250 ENTRIES</span><strong>Japanese Onomatopoeia</strong><small>Learn sound and mimetic words →</small></a>
+<a href="{COLLOCATIONS_BOOK_PATH}">{book_covers.cover_image(COLLOCATIONS_COVER, "", sizes="(max-width: 600px) 140px, 180px")}<span>NATURAL JAPANESE / 500 PAIRS</span><strong>Natural Japanese Collocations</strong><small>See the 50-item public sample →</small></a>
 </div></section>
 
 <h2>Japanese Training Series</h2>
 <article class="bl-card" id="book-reading">
   <div class="book-cover">
-    <img src="{READING_BOOK['cover']}" alt="{esc(READING_BOOK['title'])} cover" loading="lazy">
+    {book_covers.cover_image(READING_BOOK['cover'], READING_BOOK['title'] + " cover", sizes="150px", lazy=True)}
   </div>
   <div class="bl-body">
     <h3>📘 {esc(READING_BOOK['title'])}</h3>
@@ -205,7 +201,7 @@ public-domain classics for extensive reading. Choose the kind of practice you ne
 
 <article class="bl-card">
   <div class="book-cover">
-    <img src="{ANIME_COVER}" alt="{esc(ANIME_BOOK['title'])} cover" loading="lazy">
+    {book_covers.cover_image(ANIME_COVER, ANIME_BOOK['title'] + " cover", sizes="150px", lazy=True)}
   </div>
   <div class="bl-body">
     <h3>💬 {esc(ANIME_BOOK['title'])}</h3>
@@ -221,7 +217,7 @@ public-domain classics for extensive reading. Choose the kind of practice you ne
 
 <article class="bl-card">
   <div class="book-cover">
-    <img src="{COLLOCATIONS_COVER}" alt="{esc(COLLOCATIONS_BOOK['title'])} cover" loading="lazy">
+    {book_covers.cover_image(COLLOCATIONS_COVER, COLLOCATIONS_BOOK['title'] + " cover", sizes="150px", lazy=True)}
   </div>
   <div class="bl-body">
     <h3>🔗 {esc(COLLOCATIONS_BOOK['title'])}</h3>
@@ -237,7 +233,7 @@ public-domain classics for extensive reading. Choose the kind of practice you ne
 
 <article class="bl-card">
   <div class="book-cover">
-    <img src="{ONOMATOPOEIA_COVER}" alt="{esc(ONOMATOPOEIA_BOOK['title'])} cover" loading="lazy">
+    {book_covers.cover_image(ONOMATOPOEIA_COVER, ONOMATOPOEIA_BOOK['title'] + " cover", sizes="150px", lazy=True)}
   </div>
   <div class="bl-body">
     <h3>💥 {esc(ONOMATOPOEIA_BOOK['title'])}</h3>
@@ -308,7 +304,7 @@ def render_onomatopoeia_book(cfg):
 <p class="lead">{esc(ONOMATOPOEIA_BOOK['subtitle'])}</p>
 <p class="book-status">See Amazon for current availability, price, and edition details.</p>
 <div class="bl-card">
-  <div class="book-cover"><img src="{ONOMATOPOEIA_COVER}" alt="Book cover" loading="lazy"></div>
+  <div class="book-cover">{book_covers.cover_image(ONOMATOPOEIA_COVER, "Book cover", sizes="150px", lazy=True)}</div>
   <div class="bl-body">
     <p>Japanese mimetic words are easy to translate badly and hard to use naturally. This
     workbook groups 250 expressions by scene and explains what each one can describe,
@@ -373,7 +369,7 @@ def render_anime_book(cfg):
 <p class="lead">{esc(ANIME_BOOK['subtitle'])}</p>
 <p class="book-status">See Amazon for current availability, price, and edition details.</p>
 <div class="bl-card">
-  <div class="book-cover"><img src="{ANIME_COVER}" alt="Book cover" loading="lazy"></div>
+  <div class="book-cover">{book_covers.cover_image(ANIME_COVER, "Book cover", sizes="150px", lazy=True)}</div>
   <div class="bl-body">
     <p>This context-first guide separates language heard in stories from words used to discuss
     characters, production, genres, games, and fan activity.</p>
@@ -412,7 +408,7 @@ def render_collocations_book(cfg):
 <p class="lead">{esc(COLLOCATIONS_BOOK['subtitle'])}</p>
 <p class="book-status">See Amazon for current availability, price, and edition details.</p>
 <div class="bl-card">
-  <div class="book-cover"><img src="{COLLOCATIONS_COVER}" alt="Book cover" loading="lazy"></div>
+  <div class="book-cover">{book_covers.cover_image(COLLOCATIONS_COVER, "Book cover", sizes="150px", lazy=True)}</div>
   <div class="bl-body">
     <p>Knowing individual words is not enough: natural Japanese depends on the words and particles
 that normally occur together. This workbook turns those pairings into a chapter-by-chapter practice set.</p>

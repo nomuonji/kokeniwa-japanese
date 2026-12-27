@@ -160,6 +160,12 @@ def main():
                 assert page.locator(".kg-choose-grid a").count() >= 3
                 covers=page.locator(".kg-shelf img")
                 assert covers.count() == page.locator(".kg-shelf .kg-choose-grid a").count()
+                pictures=page.locator(".kg-shelf picture.book-art img")
+                assert pictures.count() == 4
+                for cover in pictures.all():
+                    cover.scroll_into_view_if_needed()
+                    cover.evaluate("(img)=>img.decode()")
+                    assert cover.evaluate("(img)=>/-\\d+\\.webp$/.test(img.currentSrc)")
                 for cover in covers.all():
                     cover.scroll_into_view_if_needed()
                     cover.evaluate("(img)=>img.decode()")
