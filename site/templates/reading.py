@@ -102,5 +102,16 @@ def render_problem(cfg, problems, index):
         attrs = ""
     prev_link = f'<a class="prev" href="{problem_url(problems[index-1])}">← Previous</a>' if index else ""
     next_link = f'<a class="next" href="{problem_url(problems[index+1])}">Next →</a>' if index < len(problems)-1 else ""
-    content = f'''<h1>Japanese Reading No.{p["id"]}</h1><article class="quiz"{attrs}><div class="quiz-meta">{_badges(p)}<span class="badge">{esc(p["point"])}</span></div><p class="sentence-en" lang="ja">{esc(p["sentence_ja"])}</p>{interaction}</article>{_category_continuation(problems, index)}<nav class="pager" aria-label="All questions">{prev_link}{next_link}</nav><p><a href="/reading/">Back to all questions →</a></p>'''
-    return layout.page(cfg, title=f"Japanese Reading No.{p['id']} | {p['point']}", description=f"Japanese reading practice No.{p['id']}: {p['sentence_ja']}", path=path, content=content, og_image="reading", breadcrumbs=[("/reading/", "Reading"), (path, f"No.{p['id']}")], active_nav="/reading/", extra_scripts=QUIZ_SCRIPT)
+    content = f'''<h1>Japanese Reading: {esc(p["point"])} <span class="num">No.{p["id"]}</span></h1><article class="quiz"{attrs}><div class="quiz-meta">{_badges(p)}</div><p class="sentence-en" lang="ja">{esc(p["sentence_ja"])}</p>{interaction}</article>{_category_continuation(problems, index)}<nav class="pager" aria-label="All questions">{prev_link}{next_link}</nav><p><a href="/reading/">Back to all questions →</a></p>'''
+    sentence_preview = p["sentence_ja"][:45]
+    if len(p["sentence_ja"]) > 45:
+        sentence_preview += "…"
+    return layout.page(
+        cfg, title=f"{p['point']} — Japanese Reading No.{p['id']}",
+        description=f"Practice Japanese reading: {p['point']}. {sentence_preview} "
+                    f"Check the natural English answer in this free exercise.",
+        path=path, content=content, og_image="reading",
+        breadcrumbs=[("/reading/", "Reading"),
+                     (category_url(p["category"]), p["category"]),
+                     (path, f"No.{p['id']}")],
+        active_nav="/reading/", extra_scripts=QUIZ_SCRIPT)
