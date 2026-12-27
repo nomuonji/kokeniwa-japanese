@@ -47,6 +47,47 @@ def check_font_styles(browser, base):
         context.close()
 
 
+def check_practice_crosslinks(browser, base):
+    """Follow both directions after revealing answers, including after a retry."""
+    context = browser.new_context()
+    context.route("**/*", lambda route: route.continue_() if route.request.url.startswith(base + "/") else route.abort())
+    page = context.new_page()
+    response = page.goto(base + "/quiz/2/")
+    assert response and response.ok
+    quiz = page.locator(".quiz[data-quiz]")
+    link = quiz.locator(".practice-crosslink a")
+    assert link.get_attribute("href") == "/reading/2/"
+    assert not link.is_visible()
+    correct = int(quiz.get_attribute("data-answer"))
+    choices = quiz.locator(".choice")
+    wrong = next(i for i in range(choices.count()) if i != correct)
+    choices.nth(wrong).click()
+    assert link.is_visible()
+    quiz.locator(".quiz-retry").click()
+    assert not link.is_visible()
+    choices.nth(correct).click()
+    assert link.is_visible()
+    link.click()
+    assert urlsplit(page.url).path == "/reading/2/"
+    reverse = page.locator(".practice-crosslink a")
+    assert reverse.get_attribute("href") == "/quiz/2/"
+    assert not reverse.is_visible()
+    reveal = page.locator("[data-reveal]")
+    reveal.click()
+    assert reverse.is_visible()
+    reveal.click()
+    assert not reverse.is_visible()
+    reveal.click()
+    reverse.click()
+    assert urlsplit(page.url).path == "/quiz/2/"
+    assert not page.locator(".practice-crosslink a").is_visible()
+    for path in ("/quiz/28/", "/reading/28/", "/quiz/19/", "/reading/19/"):
+        response = page.goto(base + path)
+        assert response and response.ok
+        assert page.locator(".practice-crosslink").count() == 0
+    context.close()
+
+
 def main():
     server = ThreadingHTTPServer(("127.0.0.1", 0), partial(QuietHandler, directory=str(ROOT / "dist")))
     Thread(target=server.serve_forever, daemon=True).start()
@@ -57,6 +98,7 @@ def main():
         with sync_playwright() as p:
             browser = p.chromium.launch()
             check_font_styles(browser, base)
+            check_practice_crosslinks(browser, base)
             for width, height, theme in [(390,844,"light"),(1440,1000,"light"),(390,844,"dark")]:
                 name=f"{width}-{theme}"
                 context=browser.new_context(viewport={"width":width,"height":height}, color_scheme=theme, reduced_motion="reduce")
@@ -187,8 +229,11 @@ def main():
             page.goto(base+"/quiz/2/")
             review=page.locator(".quiz-review")
             assert not review.locator(".answer-panel").is_visible()
+            assert not review.locator(".practice-crosslink a").is_visible()
             review.locator("summary").click()
             assert review.locator(".answer-panel").is_visible()
+            assert review.locator(".practice-crosslink a").get_attribute("href") == "/reading/2/"
+            assert review.locator(".practice-crosslink a").is_visible()
             no_script.close()
             browser.close()
     finally:

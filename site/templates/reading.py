@@ -107,20 +107,25 @@ def _category_continuation(problems, index):
             f'{next_link}<p><a href="{category}">All questions in this category</a></p></section>')
 
 
-def _answer_panel_body(p):
+def _answer_panel_body(p, related_quiz_id=None):
+    practice_link = (
+        f'<p class="practice-crosslink"><a href="/quiz/{related_quiz_id}/">'
+        'Review the grammar quiz for this sentence →</a></p>'
+        if related_quiz_id is not None else ""
+    )
     return f'''<h2>Natural English</h2><p lang="en">{esc(p["translation_en"])}</p>
-<div class="note-box"><p>📘 The detailed grammar and nuance explanation is included in the Kindle edition <a href="/books/#book-reading">Japanese Reading Training: 200 Questions</a>.</p></div>'''
+<div class="note-box"><p>📘 The detailed grammar and nuance explanation is included in the Kindle edition <a href="/books/#book-reading">Japanese Reading Training: 200 Questions</a>.</p></div>{practice_link}'''
 
 
-def render_problem(cfg, problems, index):
+def render_problem(cfg, problems, index, *, related_quiz_id=None):
     p = problems[index]
     path = problem_url(p); panel_id = f"answer-{p['id']}"
     if p["format"] == "quiz":
         choices = "".join(f'<li><button type="button" class="choice" data-index="{i}"><span class="marker">{chr(65+i)}</span><span class="label">{esc(c)}</span></button></li>' for i, c in enumerate(p["choices"]))
-        interaction = f'<p class="question-ja">Q. {esc(p["question_en"])}</p><ul class="choices">{choices}</ul><p class="verdict" role="status"></p><div class="answer-panel" id="{panel_id}">{_answer_panel_body(p)}</div>'
+        interaction = f'<p class="question-ja">Q. {esc(p["question_en"])}</p><ul class="choices">{choices}</ul><p class="verdict" role="status"></p><div class="answer-panel" id="{panel_id}">{_answer_panel_body(p, related_quiz_id)}</div>'
         attrs = f' data-quiz data-answer="{p["answer_index"]}"'
     else:
-        interaction = f'<p class="question-ja">Q. {esc(p["question_en"])}</p><p><button type="button" class="reveal-btn" data-reveal="{panel_id}">Show English answer</button></p><div class="answer-panel" id="{panel_id}">{_answer_panel_body(p)}</div>'
+        interaction = f'<p class="question-ja">Q. {esc(p["question_en"])}</p><p><button type="button" class="reveal-btn" data-reveal="{panel_id}">Show English answer</button></p><div class="answer-panel" id="{panel_id}">{_answer_panel_body(p, related_quiz_id)}</div>'
         attrs = ""
     prev_link = f'<a class="prev" href="{problem_url(problems[index-1])}">← Previous</a>' if index else ""
     next_link = f'<a class="next" href="{problem_url(problems[index+1])}">Next →</a>' if index < len(problems)-1 else ""

@@ -14,7 +14,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-from lib import config, data_loader, md, study_guides
+from lib import config, data_loader, md, practice_links, study_guides
 from lib.render import write_page
 from templates import fans as fans_tpl
 from templates import blog as blog_tpl
@@ -139,8 +139,12 @@ def build(cfg):
                        ensure_ascii=False, separators=(",", ":")),
             encoding="utf-8")
 
-    # --- grammar quiz (indexable; one page per problem) ---
+    # Load both published sets before rendering their answer-only cross-links.
     problems = data_loader.load_quiz_problems()
+    reading_problems = data_loader.load_reading_problems()
+    quiz_to_reading, reading_to_quiz = practice_links.match_practices(problems, reading_problems)
+
+    # --- grammar quiz (indexable; one page per problem) ---
     if problems:
         emit("/quiz/", quiz_tpl.render_index(cfg, problems))
         for level_key in config.QUIZ_LEVELS:
@@ -153,10 +157,10 @@ def build(cfg):
                      quiz_tpl.render_category(cfg, problems, slug))
         for i in range(len(problems)):
             emit(quiz_tpl.problem_url(problems[i]),
-                 quiz_tpl.render_problem(cfg, problems, i))
+                 quiz_tpl.render_problem(cfg, problems, i,
+                                         related_reading_id=quiz_to_reading.get(problems[i]["id"])))
 
     # --- Japanese reading practice (public answers only; Kindle holds explanations) ---
-    reading_problems = data_loader.load_reading_problems()
     if reading_problems:
         emit("/reading/", reading_tpl.render_index(cfg, reading_problems))
         categories = []
@@ -166,7 +170,9 @@ def build(cfg):
         for category in categories:
             emit(reading_tpl.category_url(category), reading_tpl.render_category(cfg, reading_problems, category))
         for i in range(len(reading_problems)):
-            emit(reading_tpl.problem_url(reading_problems[i]), reading_tpl.render_problem(cfg, reading_problems, i))
+            emit(reading_tpl.problem_url(reading_problems[i]),
+                 reading_tpl.render_problem(cfg, reading_problems, i,
+                                            related_quiz_id=reading_to_quiz.get(reading_problems[i]["id"])))
 
     # --- long-form Japanese reading (separate from one-sentence training) ---
     if long_readings:
