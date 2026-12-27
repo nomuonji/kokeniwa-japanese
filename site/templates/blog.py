@@ -24,8 +24,8 @@ CATEGORY_ORDER = ["Japanese Words", "Culture & Communication", "Real Tokyo"]
 # カテゴリ → (CSSのアクセントクラス, アイコン, アーカイブの説明)
 CATEGORY_META = {
     "Japanese Words": ("reading", "🈁",
-                       "Words that don't survive translation — ikigai, wabi-sabi, mottainai — "
-                       "and what they actually mean to the people who use them."),
+                       "Japanese words and phrases explained in context, from everyday "
+                       "reactions and family terms to cultural ideas such as ikigai and wabi-sabi."),
     "Culture & Communication": ("uscpa", "🤝",
                                 "How Japanese people actually talk to each other: what goes "
                                 "unsaid, what's polite, and what foreigners keep misreading."),
@@ -33,6 +33,53 @@ CATEGORY_META = {
                    "Tokyo as it is lived, not as it is marketed. Konbini, kissaten, "
                    "and the parts of the city no guidebook sends you to."),
 }
+
+# Editorial routes through the Japanese Words archive. Each entry points to an
+# existing article in this category and explains when it is useful to read it.
+JAPANESE_WORDS_GUIDE = (
+    ("Everyday reactions and routines", (
+        ("shoganai", "Shōganai (しょうがない)", "Compare acceptance and frustration when something cannot be changed."),
+        ("japanese-slang-for-learners", "Sugoi and yabai", "See how tone and context change a reaction, and when casual speech fits."),
+        ("itadakimasu", "Itadakimasu", "Compare the phrases said before and after a meal."),
+        ("japanese-english-words", "Japanese words from English", "See why manshon usually refers to an apartment building."),
+    )),
+    ("Choosing words in a sentence", (
+        ("japanese-family-words", "Family terms", "Compare haha for your own mother when speaking to an outsider with okaasan when addressing her."),
+        ("japanese-counters", "Counters", "Find out how the object being counted affects the counter and its pronunciation."),
+        ("japanese-particles-wa-ga", "Wa and ga", "Use the question and the information being introduced to compare the particles."),
+    )),
+    ("Describing sensations and seasons", (
+        ("japanese-onomatopoeia", "Doki doki and waku waku", "Distinguish a pounding heart from the feeling of anticipation."),
+        ("japanese-weather-words", "Weather words", "Learn expressions for humidity, rain and everyday weather talk."),
+        ("japanese-seasonal-words", "Seasonal words", "Explore expressions connected with the Japanese calendar."),
+    )),
+    ("Exploring cultural ideas", (
+        ("ikigai-venn-diagram", "Ikigai", "Compare everyday usage with the familiar four-circle diagram."),
+        ("wabi-sabi", "Wabi-sabi", "Explore the idea through tea and objects with signs of age."),
+        ("mottainai", "Mottainai", "See how the word can express regret at wasting something of value."),
+        ("kintsugi", "Kintsugi", "Learn what lacquer repair involves and how the craft differs from its metaphorical use."),
+    )),
+)
+
+
+def _japanese_words_guide(arts):
+    """Link only to articles that still belong to this category."""
+    available = {a["slug"]: a for a in arts}
+    sections = []
+    for heading, entries in JAPANESE_WORDS_GUIDE:
+        items = []
+        for slug, label, note in entries:
+            if slug in available:
+                items.append(f'<li><a href="{article_url(available[slug])}">{esc(label)}</a>'
+                             f' — {esc(note)}</li>')
+        if items:
+            sections.append(f'<h3>{esc(heading)}</h3><ul>{"".join(items)}</ul>')
+    if not sections:
+        return ""
+    return ('<section class="note-box" aria-labelledby="japanese-words-guide">'
+            '<h2 id="japanese-words-guide">Find a Japanese word guide by situation</h2>'
+            '<p>Choose a guide by what you want to understand. Each article explains '
+            'the word or expression in context.</p>' + "".join(sections) + '</section>')
 
 _TAG_RE = re.compile(r"<[^>]+>")
 _COVER_DIR = Path(__file__).resolve().parent.parent / "static" / "og" / "blog"
@@ -203,11 +250,13 @@ def render_category(cfg, cat, arts, all_articles=()):
   <p class="hero-count">{len(arts)} {"story" if len(arts) == 1 else "stories"}</p>
 </header>"""
     body += _category_rail(all_articles or arts, active=cat)
+    if cat == "Japanese Words":
+        body += _japanese_words_guide(arts)
     body += post_card(head, heading="h2", featured=True)
     if rest:
         body += f'<div class="post-grid">{"".join(post_card(a, heading="h2") for a in rest)}</div>'
     return layout.page(
-        cfg, title=cat,
+        cfg, title="Japanese Words: Meanings and Usage" if cat == "Japanese Words" else cat,
         description=desc or f"Honne Japan — articles on {cat}.",
         path=path, content=body, og_image="blog", wide=True,
         breadcrumbs=[("/blog/", "Honne Japan"), (path, cat)], active_nav="/blog/")
