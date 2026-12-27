@@ -89,6 +89,29 @@ def main():
                     assert answer.is_visible()
                     reveal.click()
                     assert not answer.is_visible()
+                for quiz_id, correct_label in [(2, "で"), (47, "安ければ"), (121, "に")]:
+                    response=page.goto(base+f"/quiz/{quiz_id}/")
+                    assert response and response.ok
+                    quiz=page.locator(".quiz[data-quiz]")
+                    choices=quiz.locator(".choice")
+                    review=quiz.locator(".quiz-review")
+                    assert not review.locator(".answer-panel").is_visible()
+                    correct=int(quiz.get_attribute("data-answer"))
+                    wrong=next(i for i in range(choices.count()) if i != correct)
+                    choices.nth(wrong).click()
+                    assert "wrong" in choices.nth(wrong).get_attribute("class")
+                    assert "correct" in choices.nth(correct).get_attribute("class")
+                    assert review.get_attribute("open") is not None
+                    assert review.get_by_text("Why the alternatives differ").is_visible()
+                    assert review.get_by_text("Another example").is_visible()
+                    assert choices.nth(correct).locator(".label").inner_text() == correct_label
+                    quiz.locator(".quiz-retry").click()
+                    assert not review.locator(".answer-panel").is_visible()
+                    assert choices.nth(correct).is_enabled()
+                    choices.nth(correct).click()
+                    assert quiz.locator(".verdict").inner_text() == "Correct."
+                    assert review.locator(".answer-panel").is_visible()
+                    assert page.evaluate("document.documentElement.scrollWidth <= document.documentElement.clientWidth + 2")
                 inspect(page,base+"/vocab/n5/","deck-"+name)
                 cell=page.locator(".fc-cell").first
                 cell.wait_for(state="visible")
@@ -128,6 +151,14 @@ def main():
                         href=link.get_attribute("href")
                         assert page.evaluate("(h)=>!!document.getElementById(h.slice(1))",href),href
                 context.close()
+            no_script=browser.new_context(java_script_enabled=False)
+            page=no_script.new_page()
+            page.goto(base+"/quiz/2/")
+            review=page.locator(".quiz-review")
+            assert not review.locator(".answer-panel").is_visible()
+            review.locator("summary").click()
+            assert review.locator(".answer-panel").is_visible()
+            no_script.close()
             browser.close()
     finally:
         server.shutdown()
