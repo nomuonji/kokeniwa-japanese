@@ -59,6 +59,22 @@ class QuizStudyNotesTest(unittest.TestCase):
         self.assertIn("without using", self.by_id[74]["question_en"])
         self.assertNotIn("___", self.by_id[98]["sentence_ja"])
 
+    def test_register_and_intention_questions_are_unambiguous(self):
+        warning = self.by_id[77]
+        self.assertIn("softer", warning["question_en"])
+        self.assertEqual(warning["choices"][warning["answer_index"]], "行かないで")
+        visit = self.by_id[137]
+        self.assertEqual(visit["choices"][visit["answer_index"]], "伺っ")
+        self.assertNotIn("参っ", visit["choices"])
+        deliberate = self.by_id[150]
+        self.assertEqual(deliberate["choices"][deliberate["answer_index"]], "わざと")
+        self.assertNotIn("わざわざ", deliberate["choices"])
+
+    def test_reading_homework_uses_possessive(self):
+        reading = {p["id"]: p for p in data_loader.load_reading_problems()}
+        self.assertEqual(reading[121]["sentence_ja"], "私は妹の宿題を手伝ってあげました。")
+        self.assertIn("妹の宿題", reading[121]["explanation_en"])
+
     def test_review_is_available_in_rendered_html(self):
         cfg = dict(config.load_config(), build_version="test")
         for id_ in (2, 47, 98, 121, 144):
