@@ -11,6 +11,20 @@ from templates import layout
 
 QUIZ_SCRIPT = f'<script src="{layout.asset("/static/quiz.js")}" defer></script>'
 
+# Specific search descriptions for questions whose short grammar labels omit
+# the Japanese expression or the context being practiced.
+QUIZ_SEARCH_DETAILS = {
+    38: {
+        "topic": "お/ご + 連絡 in Business Japanese",
+        "description": "Practice choosing the polite prefix for 連絡 in a Japanese business sentence, with an English explanation.",
+        "guide": ("/blog/japanese-business-manners/", "Japanese business etiquette and email phrases"),
+    },
+    41: {
+        "topic": "Potential Form + ようになる",
+        "description": "Practice the Japanese potential form with ようになる to describe a change in ability, with an English explanation.",
+    },
+}
+
 
 def category_url(category):
     return f"/quiz/category/{category}/"
@@ -129,6 +143,8 @@ def render_problem(cfg, problems, index, *, related_reading_id=None):
     lv = config.QUIZ_LEVELS[p["level"]]
     path = problem_url(p)
     panel_id = f"answer-{p['id']}"
+    search_details = QUIZ_SEARCH_DETAILS.get(p["id"], {})
+    topic = search_details.get("topic", p["point"])
 
     choices = "".join(
         f'<li><button type="button" class="choice" data-index="{i}">'
@@ -149,6 +165,11 @@ def render_problem(cfg, problems, index, *, related_reading_id=None):
         'Practice translating this sentence without choices →</a></p>'
         if related_reading_id is not None else ""
     )
+    guide = search_details.get("guide")
+    guide_link = (
+        f'<p><a href="{esc(guide[0])}">Read about {esc(guide[1])} →</a></p>'
+        if guide else ""
+    )
     review_label = "Answer, explanation and another example" if study_notes else "Answer and explanation"
     content_panel = f"""
 <h2>Answer</h2>
@@ -159,6 +180,7 @@ def render_problem(cfg, problems, index, *, related_reading_id=None):
 <p>{esc(p["explanation_en"])}</p>
 {study_notes}
 {practice_link}
+{guide_link}
 """
 
     prev_link = next_link = ""
@@ -172,7 +194,7 @@ def render_problem(cfg, problems, index, *, related_reading_id=None):
                      f'<span class="dir">Next →</span>No.{q["id"]} {esc(q["point"])}</a>')
 
     content = f"""
-<h1>Japanese Grammar Quiz — {esc(p["point"])}</h1>
+<h1>Japanese Grammar Quiz — {esc(topic)}</h1>
 <article class="quiz" data-quiz data-answer="{p["answer_index"]}">
   <div class="quiz-meta">{_badges(p)}<span class="badge">{esc(p["point"])}</span></div>
   <p class="sentence-en" lang="ja">{esc(p["sentence_ja"])}</p>
@@ -195,8 +217,8 @@ def render_problem(cfg, problems, index, *, related_reading_id=None):
         "inLanguage": "en",
     }
     return layout.page(
-        cfg, title=f"Japanese Grammar Quiz: {p['point']} — {lv['label']} No.{p['id']}",
-        description=f"[JLPT {lv['label']}] {p['sentence_ja'][:60]} — {p['question_en'][:80]} With answer and English explanation.",
+        cfg, title=f"Japanese Grammar Quiz: {topic} — {lv['label']} No.{p['id']}",
+        description=search_details.get("description") or f"[JLPT {lv['label']}] {p['sentence_ja'][:60]} — {p['question_en'][:80]} With answer and English explanation.",
         path=path, content=content, jsonld=jsonld, og_image="quiz",
         breadcrumbs=[("/quiz/", "Quiz"),
                      (category_url(p["category"]), config.QUIZ_CATEGORIES[p["category"]]),
