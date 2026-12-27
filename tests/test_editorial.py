@@ -81,5 +81,45 @@ class BlogPracticeTest(unittest.TestCase):
         self.assertTrue((root / "content/blog/honne-tatemae.md").is_file())
 
 
+class ShrineTranslationTest(unittest.TestCase):
+    def test_worked_translation_and_answers_render(self):
+        from lib import md
+        from html import unescape
+
+        root = Path(__file__).resolve().parents[1]
+        source = (root / "content/blog/japanese-shrine-etiquette.md").read_text(encoding="utf-8")
+        meta, html = md.render_article(source)
+        self.assertIn("omikuji translation", meta["description"].lower())
+        self.assertIn("original, fictional practice slip", html)
+        self.assertLess(html.index("Omikuji translation practice"), html.index("Check your understanding"))
+        self.assertLess(html.index("Check your understanding"), html.index("<h3>Answers</h3>"))
+        for japanese, meaning in [
+            ("ゆっくり進めばかなう", "Your wish may come true if you proceed slowly"),
+            ("便りあり", "News will come"),
+            ("近くにあり", "It is nearby"),
+            ("忘れ物に注意", "Watch for things you might leave behind"),
+        ]:
+            with self.subTest(japanese=japanese):
+                self.assertIn(japanese, unescape(html))
+                self.assertIn(meaning, unescape(html))
+        self.assertIn('href="https://www.jinjahoncho.or.jp/omairi/omikuji/"', html)
+        self.assertIn('href="https://www.meijijingu.or.jp/sanpai/6.php"', html)
+        self.assertNotIn("{{", html)
+        self.assertNotIn("](", html)
+
+    def test_travel_and_shrine_guides_link_to_real_targets(self):
+        from lib import md
+
+        root = Path(__file__).resolve().parents[1]
+        for source, target in [
+            ("japanese-shrine-etiquette", "japanese-travel-words"),
+            ("japanese-travel-words", "japanese-shrine-etiquette"),
+        ]:
+            with self.subTest(source=source):
+                _, html = md.render_article((root / f"content/blog/{source}.md").read_text(encoding="utf-8"))
+                self.assertIn(f'href="/blog/{target}/"', html)
+                self.assertTrue((root / f"content/blog/{target}.md").is_file())
+
+
 if __name__ == "__main__":
     unittest.main()
