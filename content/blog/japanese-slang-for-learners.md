@@ -1,5 +1,5 @@
 ---
-title: Japanese Slang in Context: Yabai, Maji and Urusai
+title: Japanese Slang in Context: Sugoi, Yabai, Maji and Urusai
 date: 2026-08-20
 updated: 2026-12-27
 description: Learn how Japanese reactions such as sugoi, sasuga, yabai and urusai change with context. Practice choosing a response and saying chotto matte politely.
