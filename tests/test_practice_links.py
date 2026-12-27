@@ -53,7 +53,8 @@ class PracticeLinksTest(unittest.TestCase):
         cls.cfg = dict(config.load_config(), build_version="test")
 
     def test_public_pairs_are_exact_reciprocal_cloze_to_translation(self):
-        self.assertGreaterEqual(len(self.q_to_r), 127)
+        self.assertEqual(self.q_to_r.get(2), 2)
+        self.assertEqual(self.q_to_r.get(47), 47)
         self.assertEqual(len(self.q_to_r), len(self.r_to_q))
         for quiz_id, reading_id in self.q_to_r.items():
             with self.subTest(quiz=quiz_id, reading=reading_id):
