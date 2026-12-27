@@ -1,6 +1,7 @@
 import sys
 import unittest
 from pathlib import Path
+from html.parser import HTMLParser
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "site"))
 from templates.editorial import article_navigation
 
@@ -150,6 +151,67 @@ class GamanUsageTest(unittest.TestCase):
         self.assertIn('href="/blog/shoganai/"', html)
         self.assertTrue((root / "content/blog/shoganai.md").is_file())
         self.assertIn('href="https://www.nichiren.or.jp/glossary/id39/"', html)
+
+
+class GuideLinks(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.in_guide = False
+        self.links = []
+
+    def handle_starttag(self, tag, attrs):
+        attrs = dict(attrs)
+        if tag == "section" and attrs.get("aria-labelledby") == "japanese-words-guide":
+            self.in_guide = True
+        if self.in_guide and tag == "a":
+            self.links.append(attrs.get("href"))
+
+    def handle_endtag(self, tag):
+        if tag == "section" and self.in_guide:
+            self.in_guide = False
+
+
+def load_articles():
+    from lib import md
+    articles = []
+    for path in (Path(__file__).resolve().parents[1] / "content" / "blog").glob("*.md"):
+        meta, html = md.render_article(path.read_text(encoding="utf-8"))
+        if meta.get("draft") != "true":
+            articles.append(dict(meta, slug=path.stem, html=html))
+    return articles
+
+
+class JapaneseWordsArchiveTest(unittest.TestCase):
+    def test_guide_links_resolve_to_published_articles_in_category(self):
+        articles = load_articles()
+        words = [a for a in articles if a.get("category") == "Japanese Words"]
+        from lib import config
+        from templates import blog
+        cfg = config.load_config()
+        cfg["build_version"] = "test"
+        page = blog.render_category(cfg, "Japanese Words", words, articles)
+        guide = GuideLinks()
+        guide.feed(page)
+        self.assertEqual(len(guide.links), len(set(guide.links)))
+        self.assertTrue(guide.links)
+        targets = {blog.article_url(a) for a in words}
+        self.assertTrue(set(guide.links) <= targets)
+        for path in ("/blog/shoganai/", "/blog/japanese-family-words/",
+                     "/blog/japanese-onomatopoeia/", "/blog/ikigai-venn-diagram/"):
+            with self.subTest(path=path):
+                self.assertIn(path, guide.links)
+        self.assertIn('rel="canonical" href="' + cfg["base_url"]
+                      + '/blog/category/japanese-words/"', page)
+
+    def test_other_categories_do_not_show_the_guide(self):
+        articles = load_articles()
+        culture = [a for a in articles if a.get("category") == "Culture & Communication"]
+        from lib import config
+        from templates import blog
+        cfg = config.load_config()
+        cfg["build_version"] = "test"
+        page = blog.render_category(cfg, "Culture & Communication", culture, articles)
+        self.assertNotIn('aria-labelledby="japanese-words-guide"', page)
 
 
 if __name__ == "__main__":
