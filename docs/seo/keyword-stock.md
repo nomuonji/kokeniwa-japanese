@@ -550,8 +550,8 @@ Audience hypotheses: japan-context-consumer v0.1 r1; otaku-consumer v0.5 r5; sea
 
 | Keyword | Monthly searches | Ads competition | Coverage status | Existing page |
 |---|---:|---:|---|---|
-| japanese omikuji | 50 | 3 | review | [/blog/japanese-shrine-etiquette/](https://ja.kokeniwa.net/blog/japanese-shrine-etiquette/) |
-| omikuji translation | 720 | 0 | review | [/blog/japanese-shrine-etiquette/](https://ja.kokeniwa.net/blog/japanese-shrine-etiquette/) |
+| japanese omikuji | 50 | 3 | covered | [/blog/japanese-shrine-etiquette/](https://ja.kokeniwa.net/blog/japanese-shrine-etiquette/) |
+| omikuji translation | 720 | 0 | covered | [/blog/japanese-shrine-etiquette/](https://ja.kokeniwa.net/blog/japanese-shrine-etiquette/) |
 | acrylic stand size | 20 | 57 | review | [/fans/acrylic-stand-vs-keychain/](https://ja.kokeniwa.net/fans/acrylic-stand-vs-keychain/) |
 
 
@@ -573,7 +573,6 @@ The following legacy articles already existed on 2026-12-14. Their target querie
 - `content/blog/japanese-particles-wa-ga.md` — legacy article; no confirmed covered stock keyword yet.
 - `content/blog/japanese-restaurant-phrases.md` — legacy article; no confirmed covered stock keyword yet.
 - `content/blog/japanese-seasonal-words.md` — legacy article; no confirmed covered stock keyword yet.
-- `content/blog/japanese-shrine-etiquette.md` — legacy article; no confirmed covered stock keyword yet.
 - `content/blog/japanese-table-manners.md` — legacy article; no confirmed covered stock keyword yet.
 - `content/blog/japanese-train-etiquette.md` — legacy article; no confirmed covered stock keyword yet.
 - `content/blog/japanese-travel-words.md` — legacy article; no confirmed covered stock keyword yet.
