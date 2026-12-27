@@ -7,7 +7,7 @@
     var answer = parseInt(quiz.getAttribute("data-answer"), 10);
     var choices = quiz.querySelectorAll(".choice");
     var verdict = quiz.querySelector(".verdict");
-    var panel = quiz.querySelector(".answer-panel");
+    var review = quiz.querySelector(".quiz-review");
     var done = false;
     var retry = document.createElement("button");
     retry.type = "button";
@@ -23,7 +23,7 @@
         button.classList.remove("correct", "wrong", "dim");
       });
       if (verdict) { verdict.textContent = ""; verdict.classList.remove("ok", "ng"); }
-      if (panel) panel.classList.remove("open");
+      if (review) review.open = false;
       retry.hidden = true;
       choices[0].focus({ preventScroll: true });
     });
@@ -54,7 +54,7 @@
             verdict.classList.add("ng");
           }
         }
-        if (panel) panel.classList.add("open");
+        if (review) review.open = true;
         retry.hidden = false;
         retry.focus({ preventScroll: true });
       });
