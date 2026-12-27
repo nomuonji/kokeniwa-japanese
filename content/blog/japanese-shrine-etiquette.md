@@ -1,7 +1,8 @@
 ---
-title: Shrine Etiquette in Japan: A Quiet Visit, Step by Step
+title: Japanese Shrine Etiquette: Visiting Steps and Omikuji Translation
 date: 2026-08-20
-description: What to do at a Japanese shrine, from the torii gate and temizuya to praying, omikuji, and leaving respectfully.
+updated: 2026-12-27
+description: Japanese shrine etiquette and omikuji translation with a worked fortune-slip example, common headings, and phrases for visitors.
 category: Culture & Communication
 vocab: 神社|じんじゃ|jinja · Shinto shrine; 鳥居|とりい|torii · shrine gate; 手水|ちょうず|chouzu · ritual water purification; 拝殿|はいでん|haiden · worship hall; おみくじ|おみくじ|omikuji · fortune paper; お守り|おまもり|omamori · protective charm
 ---
@@ -34,7 +35,45 @@ Not every shrine has the same layout or an open purification basin. Follow signs
 
 ## Offerings and omikuji
 
-A small coin is optional; there is no required amount for a respectful visit. Place it gently in the offering box rather than throwing it toward the shrine. If you draw *omikuji*, read the result quietly and use the designated tying place if one is provided. Charms and talismans are commonly purchased at the shrine office, where staff can explain their purpose.
+A small coin is optional. Place it gently in the offering box rather than throwing it toward the shrine. Charms and talismans are commonly purchased at the shrine office, where staff can explain their purpose.
+
+An omikuji can often be taken home or tied at the designated place. Check local signs before tying it. To ask a staff member, say {{おみくじは持ち帰ってもいいですか|おみくじはもちかえってもいいですか|omikuji wa mochikaette mo ii desu ka · may I take the fortune home?}} If you need to ask where to tie it, try {{どこに結べばいいですか|どこにむすべばいいですか|doko ni musubeba ii desu ka · where should I tie it?}}
+
+## Omikuji translation practice
+
+A fortune slip may give an overall result and short notes about different parts of life. The headings, wording and order vary by shrine. The [Japan Association of Shinto Shrines](https://www.jinjahoncho.or.jp/omairi/omikuji/) gives one example of a ranking, and [Meiji Jingu](https://www.meijijingu.or.jp/sanpai/6.php) offers poems with explanations and English translations. Check the shrine's guidance if you want to know how its slips are arranged.
+
+The following **original, fictional practice slip** uses invented wording for this guide. Try reading each line before checking the explanation below.
+
+### Read the sample
+
+- 吉
+- 願望　ゆっくり進めばかなう
+- 待人　便りあり
+- 失物　近くにあり
+- 旅行　忘れ物に注意
+
+### Worked translation
+
+- **吉 (kichi)** — good fortune. Its position among other results depends on the shrine's system.
+- **願望 (ganbō)** — wishes. 「ゆっくり進めばかなう」 means “Your wish may come true if you proceed slowly.” Here *kanau* means for a wish to come true.
+- **待人 (machibito)** — someone you are waiting for. 「便りあり」 means “News will come.” The person could be someone you expect to hear from.
+- **失物 (usemono)** — a lost item. 「近くにあり」 means “It is nearby.” The short wording leaves the subject unstated.
+- **旅行 (ryokō)** — travel. 「忘れ物に注意」 means “Watch for things you might leave behind.”
+
+### Check your understanding
+
+1. Which line suggests looking close by for a missing umbrella?
+2. Does 待人 necessarily refer to a romantic partner?
+3. If your slip says 吉, can you assume it has the same rank at every shrine?
+
+### Answers
+
+1. **失物** refers to a lost item. In this example, 「近くにあり」 suggests looking nearby.
+2. **No.** 待人 can refer to a person you are expecting or hoping to hear from. The surrounding text helps you interpret it.
+3. **No.** The kinds and order of results vary. Check the local explanation if the precise rank matters to you.
+
+For more words to recognize while travelling, see [Japanese travel words](/blog/japanese-travel-words/).
 
 ## Photography and accessibility
 
@@ -42,8 +81,10 @@ Ask before photographing ceremonies, priests, worshippers, or children. Keep tri
 
 ## Sources & further reading
 
-*Japanese-language sources — what Japanese readers read about this, not what's written for visitors.*
+*Japanese-language sources and shrine guidance.*
 
+- [おみくじ — Association of Shinto Shrines](https://www.jinjahoncho.or.jp/omairi/omikuji/)
+- [おみくじ・お守り — Meiji Jingu](https://www.meijijingu.or.jp/sanpai/6.php)
 - [神社 — Japanese Wikipedia](https://ja.wikipedia.org/wiki/%E7%A5%9E%E7%A4%BE)
 - [鳥居 — Japanese Wikipedia](https://ja.wikipedia.org/wiki/%E9%B3%A5%E5%B1%85)
 
