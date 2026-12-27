@@ -103,7 +103,7 @@ def main():
                     assert "correct" in choices.nth(correct).get_attribute("class")
                     assert review.get_attribute("open") is not None
                     assert review.get_by_text("Why the alternatives differ").is_visible()
-                    assert review.get_by_text("Another example").is_visible()
+                    assert review.get_by_role("heading", name="Another example", exact=True).is_visible()
                     assert choices.nth(correct).locator(".label").inner_text() == correct_label
                     quiz.locator(".quiz-retry").click()
                     assert not review.locator(".answer-panel").is_visible()
