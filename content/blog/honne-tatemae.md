@@ -1,5 +1,5 @@
 ---
-title: Honne and Tatemae — No, Japanese People Aren't "Two-Faced"
+title: Honne and Tatemae in Japanese — What Daijoubu Means in Context
 date: 2026-07-15
 updated: 2026-12-27
 description: Explore honne and tatemae through Japanese responses such as daijoubu desu. Practice distinguishing an offer, a check on someone’s wellbeing, and an unclear reply.
