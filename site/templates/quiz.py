@@ -124,7 +124,7 @@ def render_category(cfg, problems, slug):
         active_nav="/quiz/")
 
 
-def render_problem(cfg, problems, index):
+def render_problem(cfg, problems, index, *, related_reading_id=None):
     p = problems[index]
     lv = config.QUIZ_LEVELS[p["level"]]
     path = problem_url(p)
@@ -144,6 +144,11 @@ def render_problem(cfg, problems, index):
 <p lang="ja">{esc(p["example_ja"])}</p>
 <p>{esc(p["example_en"])}</p>
 """
+    practice_link = (
+        f'<p class="practice-crosslink"><a href="/reading/{related_reading_id}/">'
+        'Practice translating this sentence without choices →</a></p>'
+        if related_reading_id is not None else ""
+    )
     review_label = "Answer, explanation and another example" if study_notes else "Answer and explanation"
     content_panel = f"""
 <h2>Answer</h2>
@@ -153,6 +158,7 @@ def render_problem(cfg, problems, index):
 <h2>Explanation</h2>
 <p>{esc(p["explanation_en"])}</p>
 {study_notes}
+{practice_link}
 """
 
     prev_link = next_link = ""
