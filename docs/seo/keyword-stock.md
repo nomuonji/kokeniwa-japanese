@@ -351,6 +351,8 @@ Use group IDs as the planning units. Each group maps to an existing or proposed 
 
 ### J-07 | 感情・質感オノマトペの最小対
 
+- 2026-12-27 実施　既存記事にドキドキ/ワクワク、キラキラ/ピカピカ、フワフワ/サラサラの対照例と解答付き演習を追加。競合にも意味比較があるため、独自の場面選択と別解の説明を検証する。
+
 - Priority: A
 - Destination: /blog/japanese-onomatopoeia/ → feeling/texture 比較ページ候補
 - Edge: ドキドキ（緊張も興奮も）・ワクワク（期待）を場面で使い分け、キラキラ/ピカピカ、さらさら/ふわふわを質感・対象で比較。音声や独自イラストは必要に応じる。
@@ -360,12 +362,12 @@ Use group IDs as the planning units. Each group maps to an existing or proposed 
 
 | Keyword | Monthly searches | Ads competition | Coverage status | Existing page |
 |---|---:|---:|---|---|
-| doki doki meaning | 4400 | 0 | review | [/blog/japanese-onomatopoeia/](https://ja.kokeniwa.net/blog/japanese-onomatopoeia/) |
-| waku waku meaning | 590 | 0 | review | [/blog/japanese-onomatopoeia/](https://ja.kokeniwa.net/blog/japanese-onomatopoeia/) |
+| doki doki meaning | 4400 | 0 | covered | [/blog/japanese-onomatopoeia/](https://ja.kokeniwa.net/blog/japanese-onomatopoeia/) |
+| waku waku meaning | 590 | 0 | covered | [/blog/japanese-onomatopoeia/](https://ja.kokeniwa.net/blog/japanese-onomatopoeia/) |
 | kira kira meaning | 210 | 0 | covered | [/blog/japanese-onomatopoeia/](https://ja.kokeniwa.net/blog/japanese-onomatopoeia/) |
-| pika pika meaning | 110 | 0 | review | [/blog/japanese-onomatopoeia/](https://ja.kokeniwa.net/blog/japanese-onomatopoeia/) |
+| pika pika meaning | 110 | 0 | covered | [/blog/japanese-onomatopoeia/](https://ja.kokeniwa.net/blog/japanese-onomatopoeia/) |
 | fuwafuwa meaning | 110 | 0 | covered | [/blog/japanese-onomatopoeia/](https://ja.kokeniwa.net/blog/japanese-onomatopoeia/) |
-| sara sara meaning | 30 | 0 | review | [/blog/japanese-onomatopoeia/](https://ja.kokeniwa.net/blog/japanese-onomatopoeia/) |
+| sara sara meaning | 30 | 0 | covered | [/blog/japanese-onomatopoeia/](https://ja.kokeniwa.net/blog/japanese-onomatopoeia/) |
 | goro goro meaning | 30 | 0 | review | [/blog/japanese-onomatopoeia/](https://ja.kokeniwa.net/blog/japanese-onomatopoeia/) |
 | paku paku meaning | 50 | 0 | review | [/blog/japanese-onomatopoeia/](https://ja.kokeniwa.net/blog/japanese-onomatopoeia/) |
 | niko niko meaning | 40 | 0 | review | [/blog/japanese-onomatopoeia/](https://ja.kokeniwa.net/blog/japanese-onomatopoeia/) |
@@ -375,8 +377,10 @@ Use group IDs as the planning units. Each group maps to an existing or proposed 
 
 ### J-08 | Yes/Noが逆転する返事
 
+- 2026-12-27 実施　既存の /blog/honne-tatemae/ に大丈夫の意味と申し出・安否確認・依頼の比較、曖昧な場合の確認演習を追加。ARC の用例を参照し、独立した薄い意味ページは作らない。
+
 - Priority: A
-- Destination: /blog/ → pragmatic refusal hub（候補）
+- Destination: /blog/honne-tatemae/ → 既存記事を優先
 - Edge: 大丈夫です・いいです・結構ですを申し出/依頼/安否確認で差し替える。判断できない会話には聞き返しの選択肢を示す。
 - Organic competition: 高。ARC日本語学校、HiKana、Japan Nowなどは曖昧さ・返答・例文を既に説明し、一部に英訳開示機能もある。
 - Competitor/own-site evidence (2026-12-14): https://arc.ac.jp/Tokyo/en/mimi-bunpou007/ ; https://hikana.chat/learn/daijoubu/ ; https://thejapannow.com/articles/daijoubu-meaning/
@@ -384,8 +388,8 @@ Use group IDs as the planning units. Each group maps to an existing or proposed 
 
 | Keyword | Monthly searches | Ads competition | Coverage status | Existing page |
 |---|---:|---:|---|---|
-| daijoubu meaning | 6600 | 0 | review | [/blog/honne-tatemae/](https://ja.kokeniwa.net/blog/honne-tatemae/) |
-| daijoubu desu meaning | 880 | 0 | review | [/blog/honne-tatemae/](https://ja.kokeniwa.net/blog/honne-tatemae/) |
+| daijoubu meaning | 6600 | 0 | covered | [/blog/honne-tatemae/](https://ja.kokeniwa.net/blog/honne-tatemae/) |
+| daijoubu desu meaning | 880 | 0 | covered | [/blog/honne-tatemae/](https://ja.kokeniwa.net/blog/honne-tatemae/) |
 | ii desu meaning | 30 | 0 | review | [/blog/honne-tatemae/](https://ja.kokeniwa.net/blog/honne-tatemae/) |
 | kekkou desu meaning | 50 | 0 | review | [/blog/honne-tatemae/](https://ja.kokeniwa.net/blog/honne-tatemae/) |
 | hai meaning japanese | 1000 | 0 | review | [/blog/honne-tatemae/](https://ja.kokeniwa.net/blog/honne-tatemae/) |
@@ -397,6 +401,8 @@ Use group IDs as the planning units. Each group maps to an existing or proposed 
 
 ### J-09 | 温度差のある反応・断り・本音
 
+- 2026-12-27 実施　既存の /blog/japanese-slang-for-learners/ にすごい/さすが/ちょっと待っての意味、場面別例、解答付き演習を追加。Human Academy と会話研究を参照。検索流入の増加は未測定。
+
 - Priority: A
 - Destination: /blog/japanese-slang-for-learners/ + /reading/category/discourse-and-implication/
 - Edge: すごい/さすが/嘘/なんで/別に/めんどくさい/難しい等の反応が褒め・驚き・不満・保留などどれに近いか会話で判断。人の本心は決めつけず別解を示す。
@@ -406,8 +412,8 @@ Use group IDs as the planning units. Each group maps to an existing or proposed 
 
 | Keyword | Monthly searches | Ads competition | Coverage status | Existing page |
 |---|---:|---:|---|---|
-| sugoi meaning | 14800 | 0 | review | [/blog/japanese-slang-for-learners/](https://ja.kokeniwa.net/blog/japanese-slang-for-learners/) |
-| sasuga meaning | 590 | 0 | review | [/blog/japanese-slang-for-learners/](https://ja.kokeniwa.net/blog/japanese-slang-for-learners/) |
+| sugoi meaning | 14800 | 0 | covered | [/blog/japanese-slang-for-learners/](https://ja.kokeniwa.net/blog/japanese-slang-for-learners/) |
+| sasuga meaning | 590 | 0 | covered | [/blog/japanese-slang-for-learners/](https://ja.kokeniwa.net/blog/japanese-slang-for-learners/) |
 | hontou ni meaning | 90 | 0 | review | [/blog/japanese-slang-for-learners/](https://ja.kokeniwa.net/blog/japanese-slang-for-learners/) |
 | uso meaning japanese | 170 | 0 | review | [/blog/japanese-slang-for-learners/](https://ja.kokeniwa.net/blog/japanese-slang-for-learners/) |
 | nande meaning | 880 | 0 | review | [/blog/japanese-slang-for-learners/](https://ja.kokeniwa.net/blog/japanese-slang-for-learners/) |
@@ -419,7 +425,7 @@ Use group IDs as the planning units. Each group maps to an existing or proposed 
 | wakaranai meaning | 480 | 0 | review | [/blog/japanese-slang-for-learners/](https://ja.kokeniwa.net/blog/japanese-slang-for-learners/) |
 | shouganai meaning | 210 | 0 | covered | [/blog/shoganai/](https://ja.kokeniwa.net/blog/shoganai/) |
 | shikata ga nai meaning | 320 | 0 | covered | [/blog/shoganai/](https://ja.kokeniwa.net/blog/shoganai/) |
-| chotto matte meaning | 2400 | 0 | review | [/blog/japanese-slang-for-learners/](https://ja.kokeniwa.net/blog/japanese-slang-for-learners/) |
+| chotto matte meaning | 2400 | 0 | covered | [/blog/japanese-slang-for-learners/](https://ja.kokeniwa.net/blog/japanese-slang-for-learners/) |
 | yabai japanese meaning | 480 | 0 | covered | [/blog/japanese-slang-for-learners/](https://ja.kokeniwa.net/blog/japanese-slang-for-learners/) |
 | yabai slang | 10 | 0 | covered | [/blog/japanese-slang-for-learners/](https://ja.kokeniwa.net/blog/japanese-slang-for-learners/) |
 | yabai meaning anime | 10 | 0 | review | [/blog/japanese-slang-for-learners/](https://ja.kokeniwa.net/blog/japanese-slang-for-learners/) |
