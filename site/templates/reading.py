@@ -6,6 +6,7 @@ grammar/nuance explanations stay in the Kindle edition, avoiding duplication.
 import re
 
 from lib import config
+from lib.reading_topics import TOPICS
 from lib.render import esc
 from templates import layout
 
@@ -64,8 +65,29 @@ def render_index(cfg, problems):
 def render_category(cfg, problems, category):
     subset = [p for p in problems if p["category"] == category]
     path = category_url(category)
-    content = f'''<h1>Reading: {esc(category)}</h1><p class="lead">{len(subset)} practice questions.</p>{_category_chips(problems, category)}{_list_items(subset)}'''
-    return layout.page(cfg, title=f"Japanese Reading: {category}", description=f"Japanese reading practice on {category}.", path=path, content=content, og_image="reading", breadcrumbs=[("/reading/", "Reading"), (path, category)], active_nav="/reading/")
+    topic = TOPICS[category]
+    by_id = {p["id"]: p for p in subset}
+    examples = []
+    featured_ids = set()
+    for problem_id, prompt in topic["examples"]:
+        if problem_id not in by_id:
+            raise ValueError(f"Reading topic {category} has no published question {problem_id}")
+        problem = by_id[problem_id]
+        featured_ids.add(problem_id)
+        examples.append(
+            f'<li class="note-box"><p lang="ja">{esc(problem["sentence_ja"])}</p>'
+            f'<p>{esc(prompt)}</p>'
+            f'<p><a href="{problem_url(problem)}">Try question {problem_id} and check the answer →</a></p></li>'
+        )
+    remaining = [p for p in subset if p["id"] not in featured_ids]
+    content = f'''<h1>{esc(topic["title"])}</h1>
+<p class="lead">{esc(topic["intro"])}</p>
+{_category_chips(problems, category)}
+<section aria-label="Featured practice questions"><h2>Start with these sentences</h2>
+<p>Read each sentence before opening its answer.</p><ul>{''.join(examples)}</ul></section>
+<h2>More {esc(category)} questions</h2><p>{len(subset)} questions in this category.</p>
+{_list_items(remaining)}'''
+    return layout.page(cfg, title=topic["title"], description=topic["description"], path=path, content=content, og_image="reading", breadcrumbs=[("/reading/", "Reading"), (path, category)], active_nav="/reading/")
 
 
 def _category_continuation(problems, index):
