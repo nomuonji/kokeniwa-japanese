@@ -1,7 +1,8 @@
 ---
-title: Japanese Business Manners: The First Five Minutes of a Meeting
+title: Japanese Business Manners: Meeting Greetings and Otsukaresama Meaning
 date: 2026-08-20
-description: A practical guide to Japanese business manners for introductions, exchanging business cards, seating, and the polite phrases that keep meetings smooth.
+updated: 2026-12-27
+description: Japanese business greetings explained with otsukaresama meaning and replies, plus introductions, business cards and meeting etiquette.
 category: Culture & Communication
 vocab: 名刺|めいし|meishi · business card; 取引先|とりひきさき|torihikisaki · business partner; 会議|かいぎ|kaigi · meeting; お世話になっております|おせわになっております|osewa ni natte orimasu · thank you for your continued support; 失礼します|しつれいします|shitsurei shimasu · excuse me; 確認|かくにん|kakunin · confirmation
 ---
@@ -13,6 +14,16 @@ You do not need to imitate every bow. You do need to show that you understand th
 ## The opening phrase
 
 After *hajimemashite* and your name, use *yoroshiku onegaishimasu*. If you already work with the company, the standard email or meeting greeting is *osewa ni natte orimasu* — {{お世話になっております|おせわになっております|osewa ni natte orimasu · thank you for your continued support}}. It acknowledges an ongoing relationship rather than making a literal claim about being “in someone’s care.”
+
+## Otsukaresama desu: meaning and replies
+
+{{お疲れさまです|おつかれさまです|otsukaresama desu}} can acknowledge someone’s work or function as a familiar greeting among coworkers. It does not always mean that the person looks tired. The past form *otsukaresama deshita* often fits when a task or meeting has ended.
+
+- A coworker returns from a visit. You might say *otsukaresama desu*. They can reply *otsukaresama desu* or simply thank you.
+- A colleague leaves while you are still working. They might say *osaki ni shitsurei shimasu* (“Excuse me for leaving first”). You can answer *otsukaresama deshita*.
+- A customer or a new external contact arrives. Start with an appropriate greeting such as *hajimemashite* for a first introduction or *osewa ni natte orimasu* for an established business contact. Local workplace customs vary.
+
+The National Institute for Japanese Language and Linguistics notes that *otsukaresama* has become a common workplace greeting, while the acceptability of greetings depends on the situation. It also distinguishes *gokurousama*, which can sound like an acknowledgment from a superior to a subordinate. Avoid treating either expression as a universal rule about rank.
 
 ## Business cards
 
@@ -28,11 +39,13 @@ Formal language can hide uncertainty. If you do not understand a deadline or dec
 
 ## Email phrases that travel into meetings
 
-Japanese business communication relies on set openings and closings. *Osewa ni natte orimasu* begins many messages to an existing contact. *Gohakkinai no hodo onegaishimasu* requests a response by a certain date; *go-kakunin kudasai* asks the recipient to check something. These formulas can sound stiff when translated, but they make the relationship explicit and reduce ambiguity.
+Japanese business communication relies on set openings and closings. *Osewa ni natte orimasu* begins many messages to an existing contact. *Gohenshin no hodo onegaishimasu* requests a reply. Add *kinyoubi made ni* (“by Friday”) to specify a deadline. *Go-kakunin kudasai* asks the recipient to check something. These formulas can sound stiff when translated, but they make the relationship explicit and reduce ambiguity.
 
 When a meeting ends, *honjitsu wa arigatou gozaimashita* means “thank you for today,” and *shitsurei itashimasu* marks your departure in a more formal register. You do not need to produce every phrase perfectly. Recognizing them helps you hear where the conversation is moving: greeting, request, confirmation, and closing. That structure is the real etiquette underneath the vocabulary.
 
 ## Sources & further reading
+
+- [National Institute for Japanese Language and Linguistics: お疲れさまです](https://kotoba.ninjal.ac.jp/mado/27/27-05/) discusses workplace usage and the distinction from ご苦労さま. Its survey example is from 1998 and does not establish present-day rates.
 
 For learners, the best business-manner exercise is to write one short message and identify its function: greeting, request, deadline, or closing. Do not translate every formula literally. Ask what the phrase is doing to the relationship. Once that purpose is clear, the polite wording becomes easier to remember and less likely to sound like a copied template.
 
