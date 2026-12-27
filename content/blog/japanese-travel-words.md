@@ -1,6 +1,7 @@
 ---
 title: 30 Japanese Travel Words That Save You Time
 date: 2026-08-20
+updated: 2026-12-27
 description: A compact Japanese travel vocabulary guide for stations, hotels, restaurants, and emergencies, with phrases you can use immediately.
 category: Real Tokyo
 vocab: 駅|えき|eki · station; 切符|きっぷ|kippu · ticket; 乗り換え|のりかえ|norikae · transfer; 入口|いりぐち|iriguchi · entrance; 出口|でぐち|deguchi · exit; 荷物|にもつ|nimotsu · luggage
@@ -27,6 +28,8 @@ When you need assistance, say *sumimasen* first. Then use a short question and p
 ## Small words on signs
 
 *Kita* and *minami* mean north and south; *higashi* and *nishi* mean east and west. *Chika* is underground, *chijō* (地上) is above ground, and *kaidan* means stairs. At a station, *ban-sen* is platform number, *houmen* (方面) indicates the direction of travel, and *jiyuu-seki* means a non-reserved seat. These are not words you need to produce fluently. Recognizing them while walking is enough.
+
+At a shrine, おみくじ (*omikuji*) means a fortune slip. See [shrine etiquette and omikuji translation](/blog/japanese-shrine-etiquette/) for a worked example and phrases for asking what to do with it.
 
 For emergencies, *tasukete* means “help,” *byouin* is hospital, and *keisatsu* is police. Japan is safe, but knowing these words lowers the cost of asking. Keep your accommodation name written in Japanese, especially when taking a taxi. Showing a screen with the address and saying *koko made onegaishimasu* (“to here, please”) is a perfectly competent travel interaction.
 
