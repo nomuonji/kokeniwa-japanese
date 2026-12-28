@@ -5,7 +5,7 @@ learners of Japanese: the sentence is Japanese, the question / translation /
 explanation are English. Problem pages are indexable (unique JA sentence +
 EN explanation is the SEO payload).
 """
-from lib import config, verb_practice
+from lib import config, verb_practice, targeted_quiz_practice
 from lib.render import esc
 from templates import layout
 
@@ -208,6 +208,7 @@ def render_problem(cfg, problems, index, *, related_reading_id=None):
     <div class="answer-panel open" id="{panel_id}">{content_panel}</div>
   </details>
 </article>
+{targeted_quiz_practice.render(p)}
 <nav class="pager">{prev_link}{next_link}</nav><p><a href="/quiz/">Back to all questions →</a></p>
 """
     jsonld = {
