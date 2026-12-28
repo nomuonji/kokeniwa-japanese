@@ -1,6 +1,7 @@
 ---
 title: Yoroshiku Onegaishimasu — What It Means in Different Situations
 date: 2026-07-29
+updated: 2026-12-28
 description: Yoroshiku onegaishimasu changes with context. Learn how it works in introductions, requests, shared projects, and ongoing relationships, with natural Japanese examples and close English equivalents.
 category: Culture & Communication
 vocab: よろしく|yoroshiku|"favourably, well"; お願いします|おねがいします|onegaishimasu · please, I request; 挨拶|あいさつ|aisatsu · greeting; 関係|かんけい|kankei · relationship; 頼む|たのむ|tanomu · to ask a favour, to rely on; 世話になる|せわになる|sewa ni naru · to be in someone's care
@@ -13,6 +14,20 @@ The useful question is not “What is the single English equivalent?” It is:
 > **What is happening between these people, and what are they asking from the relationship next?**
 
 That changes from scene to scene.
+
+## How to reply to よろしくお願いいたします in an email
+
+**Yoroshiku onegai itashimasu** is a formal closing. Read the sentence just before it to see whether the sender wants an action or is simply closing the message.
+
+> 修正した資料を添付しました。金曜日までにご確認ください。よろしくお願いいたします。  
+> “I’ve attached the revised document. Could you review it by Friday? Thank you.”
+
+If you can review it, name the next step in your reply.
+
+> 承知しました。金曜日までに確認し、ご連絡します。  
+> “Understood. I’ll review it and get back to you by Friday.”
+
+If you cannot meet the deadline, say when you can respond. A reply that merely repeats よろしく may leave the deadline unanswered.
 
 ## What the phrase is doing
 
