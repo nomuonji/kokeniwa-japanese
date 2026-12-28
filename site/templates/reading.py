@@ -7,6 +7,7 @@ import re
 
 from lib import config
 from lib.reading_topics import TOPICS
+from lib import reading_category_practice
 from lib.render import esc
 from templates import layout
 
@@ -86,6 +87,7 @@ def render_category(cfg, problems, category):
 <section aria-label="Featured practice questions"><h2>Start with these sentences</h2>
 <p>Read each sentence before opening its answer.</p><ul>{''.join(examples)}</ul></section>
 <h2>More {esc(category)} questions</h2><p>{len(subset)} questions in this category.</p>
+{reading_category_practice.render(category, category_url)}
 {_list_items(remaining)}'''
     return layout.page(cfg, title=topic["title"], description=topic["description"], path=path, content=content, og_image="reading", breadcrumbs=[("/reading/", "Reading"), (path, category)], active_nav="/reading/")
 
