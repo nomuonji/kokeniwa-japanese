@@ -250,6 +250,7 @@ def build(cfg):
     # --- sitemap (noindex excluded) / robots / _headers ---
     lastmod = {blog_tpl.article_url(a): a.get("updated", a["date"]) for a in articles}
     lastmod.update({reading_articles_tpl.article_url(a): a["date"] for a in long_readings})
+    lastmod["/quiz/category/verb-forms/"] = "2026-12-28"
     urls = "\n".join(
         f"  <url><loc>{cfg['base_url']}{path}</loc>"
         + (f"<lastmod>{lastmod[path]}</lastmod>" if path in lastmod else "")
