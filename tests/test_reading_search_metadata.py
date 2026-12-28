@@ -66,5 +66,27 @@ class ReadingSearchMetadataTest(unittest.TestCase):
         self.assertNotIn(problem["translation_en"], page.descriptions[0])
 
 
+class ReadingCategoryPracticeTest(unittest.TestCase):
+    def test_examples_are_original_and_links_are_valid(self):
+        from lib import reading_category_practice as practice
+        from lib.reading_topics import TOPICS
+        bank = (ROOT / "data/reading_problems.jsonl").read_text()
+        problems = [json.loads(line) for line in bank.splitlines() if line.strip()]
+        cfg = json.loads((ROOT / "site_config.json").read_text())
+        cfg["build_version"] = "test"
+        for category, case in practice.CASES.items():
+            with self.subTest(category=category):
+                self.assertIn(category, TOPICS)
+                self.assertEqual(len(case["examples"]), 2)
+                html = reading.render_category(cfg, problems, category)
+                for sentence, prompt, answer in case["examples"]:
+                    self.assertNotIn(sentence, bank)
+                    self.assertTrue(prompt and answer)
+                    self.assertIn(sentence, html)
+                for related in case["related"]:
+                    self.assertIn(related, TOPICS)
+                    self.assertIn(reading.category_url(related), html)
+
+
 if __name__ == "__main__":
     unittest.main()
