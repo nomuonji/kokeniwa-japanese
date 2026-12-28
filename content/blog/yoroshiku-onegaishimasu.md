@@ -37,7 +37,7 @@ That omission is normal Japanese, not a hidden promise to “do everything forev
 
 The Agency for Cultural Affairs discusses Japanese request expressions as forms whose politeness and interpretation depend heavily on the relationship and situation, rather than on one fixed English equivalent:
 
-- 文化庁「敬語の指針・依頼に関する解説」: https://www.bunka.go.jp/seisaku/kokugo_nihongo/kokugo_shisaku/keigo/chapter3/detail.html
+- 文化庁「第三話『敬語のTPO～依頼の仕方～』解説」: https://www.bunka.go.jp/seisaku/kokugo_nihongo/kokugo_shisaku/keigo/chapter3/detail.html
 
 Research on *yoroshiku onegaishimasu* likewise treats it as a pragmatic expression whose function shifts by context:
 
@@ -195,7 +195,7 @@ That is my interpretation, not a dictionary definition. In some workplaces, the 
 
 ## Sources & further reading
 
-- 文化庁「敬語の指針・依頼に関する解説」: https://www.bunka.go.jp/seisaku/kokugo_nihongo/kokugo_shisaku/keigo/chapter3/detail.html
+- 文化庁「第三話『敬語のTPO～依頼の仕方～』解説」: https://www.bunka.go.jp/seisaku/kokugo_nihongo/kokugo_shisaku/keigo/chapter3/detail.html
 - 静岡大学学術リポジトリ（「よろしくお願いします」の機能を扱う研究）: https://shizuoka.repo.nii.ac.jp/record/3083/files/090714001.pdf
 - Weblio辞書「よろしくお願いします」: https://www.weblio.jp/content/%E3%82%88%E3%82%8D%E3%81%97%E3%81%8F%E3%81%8A%E9%A1%98%E3%81%84%E3%81%97%E3%81%BE%E3%81%99
 
