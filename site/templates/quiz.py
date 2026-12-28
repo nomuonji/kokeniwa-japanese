@@ -5,7 +5,7 @@ learners of Japanese: the sentence is Japanese, the question / translation /
 explanation are English. Problem pages are indexable (unique JA sentence +
 EN explanation is the SEO payload).
 """
-from lib import config
+from lib import config, verb_practice
 from lib.render import esc
 from templates import layout
 
@@ -128,14 +128,16 @@ def render_category(cfg, problems, slug):
 <h1>Japanese Grammar Quiz — {esc(name)}</h1>
 <p class="lead">{len(subset)} questions on {esc(name.lower())}.</p>
 {_category_chips(problems, active=slug)}
+{verb_practice.render() if slug == 'verb-forms' else ''}
 {_list_items(subset)}
 """
     return layout.page(
         cfg, title=f"Japanese Grammar Quiz — {name}",
-        description=f"{len(subset)} Japanese grammar quiz questions about {name.lower()}, each with an English explanation.",
+        description=(f"Japanese verb conjugation chart and {len(subset)} quiz questions with English explanations. Compare polite, negative and past forms."
+                     if slug == "verb-forms" else f"{len(subset)} Japanese grammar quiz questions about {name.lower()}, each with an English explanation."),
         path=path, content=content, og_image="quiz",
         breadcrumbs=[("/quiz/", "Quiz"), (path, name)],
-        active_nav="/quiz/")
+        active_nav="/quiz/", extra_scripts=QUIZ_SCRIPT if slug == "verb-forms" else "")
 
 
 def render_problem(cfg, problems, index, *, related_reading_id=None):

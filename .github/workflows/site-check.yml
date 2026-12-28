@@ -37,6 +37,8 @@ jobs:
         run: python -m unittest discover -s tests -p 'test_quiz_study_notes.py'
       - name: Quiz search metadata regression
         run: python -m unittest discover -s tests -p 'test_quiz_search_metadata.py'
+      - name: Verb conjugation practice regression
+        run: python -m unittest discover -s tests -p 'test_verb_practice.py'
       - name: Practice cross-link regression tests
         run: python -m unittest discover -s tests -p 'test_practice_links.py'
       - name: Reading search metadata regression
