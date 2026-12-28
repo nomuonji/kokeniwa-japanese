@@ -1,6 +1,7 @@
 ---
 title: Yoroshiku Onegaishimasu — What It Means in Different Situations
 date: 2026-07-29
+updated: 2026-12-28
 description: Yoroshiku onegaishimasu changes with context. Learn how it works in introductions, requests, shared projects, and ongoing relationships, with natural Japanese examples and close English equivalents.
 category: Culture & Communication
 vocab: よろしく|yoroshiku|"favourably, well"; お願いします|おねがいします|onegaishimasu · please, I request; 挨拶|あいさつ|aisatsu · greeting; 関係|かんけい|kankei · relationship; 頼む|たのむ|tanomu · to ask a favour, to rely on; 世話になる|せわになる|sewa ni naru · to be in someone's care
@@ -14,6 +15,20 @@ The useful question is not “What is the single English equivalent?” It is:
 
 That changes from scene to scene.
 
+## How to reply to よろしくお願いいたします in an email
+
+**Yoroshiku onegai itashimasu** is a formal closing. Read the sentence just before it to see whether the sender wants an action or is simply closing the message.
+
+> 修正した資料を添付しました。金曜日までにご確認ください。よろしくお願いいたします。  
+> “I’ve attached the revised document. Could you review it by Friday? Thank you.”
+
+If you can review it, name the next step in your reply.
+
+> 承知しました。金曜日までに確認し、ご連絡します。  
+> “Understood. I’ll review it and get back to you by Friday.”
+
+If you cannot meet the deadline, say when you can respond. A reply that merely repeats よろしく may leave the deadline unanswered.
+
 ## What the phrase is doing
 
 *Yoroshiku* is related to the idea of something going well or favourably. *Onegaishimasu* is a polite request. Together, the phrase leaves much of the object unstated, so the listener fills it in from context.
@@ -22,7 +37,7 @@ That omission is normal Japanese, not a hidden promise to “do everything forev
 
 The Agency for Cultural Affairs discusses Japanese request expressions as forms whose politeness and interpretation depend heavily on the relationship and situation, rather than on one fixed English equivalent:
 
-- 文化庁「敬語の指針・依頼に関する解説」: https://www.bunka.go.jp/seisaku/kokugo_nihongo/kokugo_shisaku/keigo/chapter3/detail.html
+- 文化庁「第三話『敬語のTPO～依頼の仕方～』解説」: https://www.bunka.go.jp/seisaku/kokugo_nihongo/kokugo_shisaku/keigo/chapter3/detail.html
 
 Research on *yoroshiku onegaishimasu* likewise treats it as a pragmatic expression whose function shifts by context:
 
@@ -180,7 +195,7 @@ That is my interpretation, not a dictionary definition. In some workplaces, the 
 
 ## Sources & further reading
 
-- 文化庁「敬語の指針・依頼に関する解説」: https://www.bunka.go.jp/seisaku/kokugo_nihongo/kokugo_shisaku/keigo/chapter3/detail.html
+- 文化庁「第三話『敬語のTPO～依頼の仕方～』解説」: https://www.bunka.go.jp/seisaku/kokugo_nihongo/kokugo_shisaku/keigo/chapter3/detail.html
 - 静岡大学学術リポジトリ（「よろしくお願いします」の機能を扱う研究）: https://shizuoka.repo.nii.ac.jp/record/3083/files/090714001.pdf
 - Weblio辞書「よろしくお願いします」: https://www.weblio.jp/content/%E3%82%88%E3%82%8D%E3%81%97%E3%81%8F%E3%81%8A%E9%A1%98%E3%81%84%E3%81%97%E3%81%BE%E3%81%99
 
