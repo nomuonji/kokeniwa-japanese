@@ -72,7 +72,7 @@ CASES = {
         "examples": [
             [
                 "会場に着いたら、受付で名前を伝えてください。",
-                "When should the listener call?",
+                "What should the listener do after arriving?",
                 "着いたら sets the time for the request. The listener should give their name at reception after arriving at the venue."
             ],
             [
