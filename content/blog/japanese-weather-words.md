@@ -1,50 +1,32 @@
 ---
-title: Japanese Weather Words for Everyday Conversation
+title: Japanese Weather Words — Reading a Forecast and Talking About It
 date: 2026-08-20
-description: Learn the Japanese weather vocabulary people actually use, from humid 梅雨 days to typhoons, clear skies, and seasonal small talk.
+updated: 2026-12-30
+description: Read Japanese forecast phrases such as nochi, ichiji and tokidoki, then use simple weather words in conversation.
 category: Japanese Words
-vocab: 天気|てんき|tenki · weather; 湿気|しっけ|shikke · humidity; 蒸し暑い|むしあつい|mushiatsui · hot and humid; 台風|たいふう|taifuu · typhoon; 晴れ|はれ|hare · sunny weather; 風|かぜ|kaze · wind
+vocab: 晴れ|はれ|hare · clear weather; 曇り|くもり|kumori · cloudy; 雨|あめ|ame · rain; のち|のち|nochi · later; 一時|いちじ|ichiji · for a short period; 時々|ときどき|tokidoki · sometimes
 ---
 
-*Weather talk is the safest small talk in Japan because it is specific and shared.*
+A Japanese forecast may put several weather words together. Start with {{晴れ|はれ|hare · clear weather}}, {{曇り|くもり|kumori · cloudy weather}} and {{雨|あめ|ame · rain}}. Then look for the words that tell you when or where conditions may change.
 
-{{天気|てんき|tenki · weather}} comes up constantly: before a trip, at work, in an elevator, and after a long silence. You do not need a forecast vocabulary list. A few words let you make a natural observation and understand the response.
+## Read the connections
 
-## Heat, rain, and humidity
+**晴れのち曇り** means clear weather followed by cloud. {{のち|のち|nochi}} describes a change during the forecast period. It does not by itself mean the change happens at noon.
 
-*Atsui* means hot, but {{蒸し暑い|むしあつい|mushiatsui · hot and humid}} is closer to the feeling of a Japanese summer. *Shikke* is humidity. During {{梅雨|つゆ|tsuyu · rainy season}}, people talk about laundry that will not dry and shoes that stay damp. *Mushiatsui desu ne* is an easy shared complaint.
+**曇り一時雨** means cloudy with a period of rain. In Japan Meteorological Agency forecast terminology, {{一時|いちじ|ichiji}} indicates a continuous occurrence lasting less than one quarter of the forecast period.
 
-## Sky and wind
+**曇り時々雨** means cloudy with intermittent rain. The agency uses {{時々|ときどき|tokidoki}} for an intermittent occurrence whose total duration is less than half the forecast period. These terms describe the forecast pattern. Check the period and any time-specific details alongside the words.
 
-{{晴れ|はれ|hare · sunny weather}} is clear or sunny weather; *kumori* is cloudy; *ame* is rain; *yuki* is snow. *Kaze* means wind, while *tsuyoi kaze* is strong wind. A weather report may say *hare nochi kumori* — sunny, later cloudy — using *nochi* for what comes afterward.
+**ところにより雨** means rain in some parts of the forecast area. Look at the area named in the forecast before deciding whether the description applies to your route.
 
-## Severe weather
+## Read the percentage separately
 
-{{台風|たいふう|taifuu · typhoon}} is a serious seasonal word. Trains may stop, shops may close, and official notices use formal vocabulary such as *keihou* (warning) and *hinan* (evacuation). If you hear *safety first* translated into a short announcement, check the original notice rather than relying on a casual translation.
+{{降水確率|こうすいかくりつ|kōsuikakuritsu · probability of precipitation}} describes the chance of measurable precipitation during a stated period. It does not tell you how heavy the rain will be. Check the time window and the forecast area as well as the percentage.
 
-## The conversational pattern
+## Say it to someone
 
-Start with an observation: *Kyou wa atsui desu ne* (“It is hot today, isn’t it?”). The listener can agree, disagree, or add a detail. This is not empty language. It is a low-risk way to establish a shared moment before talking about work, plans, or travel.
+To comment on a hot, humid day, try 蒸し暑いですね, “It’s hot and humid, isn’t it?” To ask a colleague about tomorrow, say 明日は雨ですか, “Will it rain tomorrow?” In everyday conversation, 時々 can simply mean “sometimes,” without the forecast’s specific definition.
 
-## Useful forecast phrases
+Practice with 晴れのち雨. First identify the two conditions, then notice のち. The forecast describes clear weather followed by rain. Check the forecast details for the expected timing.
 
-*Ashita wa ame ga furisou desu* means “It looks like it will rain tomorrow.” *Ame ga futteimasu* describes rain that is falling now, while *ame ga yamu* means the rain stops. For a forecast, *yohou* is weather forecast and *kakudo* is the chance or likelihood in a practical context. These phrases help you move from naming the weather to making a plan.
-
-## Seasonal vocabulary
-
-Japanese weather talk changes with the calendar. *Haru* is spring, *natsu* summer, *aki* autumn, and *fuyu* winter. *Kogarashi* describes a cold late-autumn wind, while *natsuバテ* means summer fatigue. You do not need to memorize every seasonal word at once. Add one term when you encounter it in a forecast, conversation, or train announcement.
-
-## A short practice routine
-
-Write one sentence about today, one about tomorrow, and one about a recent change. Read them aloud, then replace the adjective with a noun phrase such as *shikke* or *tsuyoi kaze*. This small substitution exercise builds flexible weather vocabulary instead of a list that only works in flashcards.
-
-## Sources & further reading
-
-*Japanese-language sources — what Japanese readers read about this, not what's written for visitors.*
-
-- [天気 — Japanese Wikipedia](https://ja.wikipedia.org/wiki/%E5%A4%A9%E6%B0%97)
-- [台風 — Japanese Wikipedia](https://ja.wikipedia.org/wiki/%E5%8F%B0%E9%A2%A8)
-
----
-
-*I write **Honne Japan** — honest notes on Japanese living, the real thing behind the polite face. One small, un-aesthetic idea each week: [Honne Japan on Substack →](https://honnejapan.substack.com).*
+The [Japan Meteorological Agency’s terminology list](https://www.jma.go.jp/jma/kishou/know/yougo_hp/toki.html) and [Yokohama Local Meteorological Office FAQ](https://www.data.jma.go.jp/yokohama/shosai/03-about/02-annai/01-qa.html) explain the forecast terms and precipitation probability.
