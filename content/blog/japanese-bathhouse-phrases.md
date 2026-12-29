@@ -1,44 +1,32 @@
 ---
 title: Japanese Bathhouse Phrases for Your First Sento
 date: 2026-08-20
+updated: 2026-12-30
 description: What to say and what to do at a Japanese sento or onsen, from the changing room to the bath, with essential vocabulary and practical etiquette.
 category: Real Tokyo
 vocab: 銭湯|せんとう|sentou · public bath; 温泉|おんせん|onsen · hot spring; 脱衣所|だついじょ|datsuijo · changing room; 浴場|よくじょう|yokujou · bathing area; 露天風呂|ろてんぶろ|rotenburo · outdoor bath; タオル|タオル|taoru · towel
 ---
 
-*The hardest part of a sento is the first five minutes. After that, the water does the teaching.*
+A 銭湯 (sentō) is a public bathhouse. 温泉 (onsen) refers to hot-spring water under Japan’s Hot Springs Act. A sentō can use onsen water, so the words can overlap. The Ministry of the Environment explains that the legal definition uses the temperature at the source or specified substances and amounts. Water below 25°C at the source can qualify if it meets one of the listed substance thresholds.
 
-A {{銭湯|せんとう|sentou · public bath}} is a neighborhood bathhouse. An {{温泉|おんせん|onsen · hot spring}} is defined by naturally sourced mineral water, though the two experiences can feel similar to a visitor. At either one, the sequence matters more than perfect Japanese.
+## At the entrance
 
-## The route through the building
+Look for shoe lockers and follow the entrance signs. In the Tokyo Sento Association’s example, visitors remove their shoes before paying at the front desk or bandai, the attendant’s station. Some bathhouses use a ticket machine. If the payment point is unclear, ask どこで払いますか (doko de haraimasu ka), “Where do I pay?”
 
-Pay first, remove your shoes if the entrance has lockers, and enter the correct changing room. {{脱衣所|だついじょ|datsuijo · changing room}} leads to the {{浴場|よくじょう|yokujou · bathing area}}. Wash your body before entering a tub. The little stool and bucket are for washing; keep splashing low and your towel out of the water.
+If you forgot a towel, ask タオルはありますか (taoru wa arimasu ka), “Do you have towels?” To distinguish rental from purchase, ask タオルは借りられますか (taoru wa kariraremasu ka), “Can I borrow a towel?” Check the price and what is included before paying.
 
-If you need help, ask *koko wa doko desu ka?* (“Where is this?”) or *タオルはありますか?* (“Are towels available?”). *Shampoo arimasu ka?* asks whether shampoo is provided. Facilities vary, so asking is better than assuming.
+## From the changing room to the bath
 
-## The quiet social contract
+脱衣所 (datsuijo) means changing room. Look for the posted entrance signs and put your clothes in a locker or basket as directed. If you cannot find the bathing area, ask 浴場はどちらですか (yokujō wa dochira desu ka), “Which way is the bathing area?”
 
-The bath is shared, not a swimming pool. Keep voices low, do not swim, and return buckets neatly. Long hair should be tied up. Tattoos may be accepted, covered, or restricted depending on the facility; check the current policy before you go rather than arguing at the front desk.
+Leave your phone and camera with your belongings. The Osaka bathhouse association says not to use phones or cameras in the changing or bathing areas. Wash at the washing station before entering the shared tub. A small towel can stay beside the tub, away from the water, and long hair should be kept out of the bathwater.
 
-## Leaving well
+露天風呂 (rotenburo) means an outdoor bath. If you see that sign, check the facility’s directions before going outside. Ask staff before using a sauna or another extra service, since it may have a separate fee.
 
-Dry yourself lightly before returning to the changing room. Drink water afterward. *Arigatou gozaimashita* to the staff is enough. The point is not to prove you know every custom; it is to leave the next person the same clean, calm space you found.
+## Leaving and asking for help
 
-## Words you may hear inside
+Dry your body before returning to the changing room so the floor stays dry. If the water feels uncomfortable, get out. To ask staff for help, say すみません (sumimasen), “Excuse me,” followed by a specific question such as 休む場所はありますか (yasumu basho wa arimasu ka), “Is there somewhere to rest?”
 
-*Kakeyu* is the rinse you pour over yourself before entering the tub. *Uchiyu* is the indoor bath and *rotenburo* the outdoor bath. A *mizuburo* is a cold plunge, while a *denki-buro* uses a mild electric current and is not suitable for everyone. You may see signs for *sauna*, *mizu-furo*, or *tattoo OK*; policies and facilities differ, so read the posted Japanese even if the room feels familiar.
+Tattoo rules vary by facility. Ask before visiting if this affects you, and check the [guide to onsen tattoo policies](/blog/onsen-with-tattoos/) for questions to ask.
 
-If you need to leave the bath because the water is too hot, say *atsui desu ne* with a smile; nobody expects a visitor to endure discomfort. For a private question, ask the front desk *eigo no annai wa arimasu ka?* (“Is information available in English?”). A sento visit is a small lesson in Japanese public space: personal comfort matters, but it sits inside a shared rhythm.
-
-## Sources & further reading
-
-If this is your first visit, choose a smaller neighborhood bath at an uncrowded time. You can watch the sequence without feeling rushed, and the staff have more time to answer a question. Bring a small plastic bag for wet items and check whether the facility sells towels. Preparation removes the awkwardness that beginners often mistake for a language problem.
-
-*Japanese-language sources — what Japanese readers read about this, not what's written for visitors.*
-
-- [知っておきたい、日本のお風呂・温泉・銭湯の文化とマナー — MATCHA](https://matcha-jp.com/jp/2534)
-- [銭湯 — Japanese Wikipedia](https://ja.wikipedia.org/wiki/%E9%8A%AD%E6%B9%AF)
-
----
-
-*I write **Honne Japan** — honest notes on Japanese living, the real thing behind the polite face. One small, un-aesthetic idea each week: [Honne Japan on Substack →](https://honnejapan.substack.com).*
+The [Tokyo Sento Association’s guide](https://www.1010.or.jp/guide/howto/) shows the entry and bathing sequence. The [Osaka bathhouse association’s guide](https://osaka268.com/guide/guide02/) also covers changing-room privacy. See the [Ministry of the Environment’s definition of onsen](https://www.env.go.jp/nature/onsen/point/index.html) for the temperature and substance criteria.
