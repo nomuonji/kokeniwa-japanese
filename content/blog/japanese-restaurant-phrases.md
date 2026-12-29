@@ -1,46 +1,40 @@
 ---
 title: Japanese Restaurant Phrases for Ordering Without Panic
 date: 2026-08-20
+updated: 2026-12-30
 description: The Japanese restaurant phrases you need from the entrance to the bill, including asking for a table, ordering, allergies, and paying.
 category: Real Tokyo
 vocab: 予約|よやく|yoyaku · reservation; おすすめ|おすすめ|osusume · recommendation; 注文|ちゅうもん|chuumon · order; お会計|おかいけい|okaikei · bill; 別々|べつべつ|betsu-betsu · separately; 持ち帰り|もちかえり|mochi-kaeri · takeaway
 ---
 
-*A restaurant is easier when you know the few sentences that move the evening along.*
+At a Japanese restaurant, start by listening for the staff’s question. If you hear 何名様ですか (nanmei-sama desu ka), they are asking how many people are in your party. If you hear ご注文は (gochūmon wa), they are asking for your order. The examples below give you a reply for each stage.
 
-Japanese menus can be beautifully specific and completely unreadable. You do not need to decode every kanji before sitting down. These phrases let you get a table, ask for help, order confidently, and leave politely.
+## Entering with or without a reservation
 
-## At the entrance
+For two people, you can answer 二人です (futari desu). If you have a reservation, say 田中という名前で予約しています (Tanaka to iu namae de yoyaku shiteimasu), meaning “I have a reservation under Tanaka.” Give the name you actually booked under.
 
-If you have a reservation, say *yoyaku shiteimasu* (“I have a {{予約|よやく|yoyaku · reservation}}”). For a walk-in, *futari desu* means “we are two,” using the people counter. The staff may ask *nanmei-sama desu ka?* — how many guests? *Sama* is a respectful suffix for customers, not something you need to copy.
+If you need a table, 二人です can be enough when the staff asks the party size. To ask for a table yourself, try 二人ですが、席はありますか (futari desu ga, seki wa arimasu ka), “Do you have a table for two?”
 
-If you want a recommendation, ask *osusume wa nan desu ka?* (“What do you recommend?”). A useful follow-up is *kore wa nan desu ka?* while pointing at a menu item. Pointing at the menu is normal; pointing at a person is a different story.
+## Choosing and ordering
 
-## Ordering and dietary needs
+When the staff asks ご注文はお決まりですか (gochūmon wa okimari desu ka), they want to know whether you have decided. If you need more time, say まだです。もう少し待っていただけますか (mada desu. mō sukoshi matte itadakemasu ka), “Not yet. Please give me a little more time.”
 
-The simplest order is *kore o hitotsu kudasai* — “one of this, please.” Replace *hitotsu* with *futatsu* for two. When you are ready, say *chuumon onegaishimasu* (“we are ready to order”). To ask whether something contains an ingredient, use *nani ga haitteimasu ka?* (“what is in it?”).
+To ask for a recommendation, say おすすめは何ですか (osusume wa nan desu ka). Once you choose, name the dish and add お願いします (onegai shimasu). For example, 魚定食をお願いします (sakana teishoku o onegai shimasu) requests the fish set meal. If you point to a photo, これをお願いします (kore o onegai shimasu) means “This one, please.”
 
-For an allergy, be direct: *ebi arerugii ga arimasu* (“I have a shrimp allergy”). Vegetarian and vegan options are not universal, so explain what you cannot eat rather than relying on one label. If the answer is unclear, a translation app and a photo of the ingredient list are sensible tools, not a failure.
+If you want to ask about takeaway, 持ち帰りできますか (mochikaeri dekimasu ka) asks whether you can take it away. Wait for the staff’s answer before assuming the dish is available to go.
+
+## Explaining a food allergy
+
+Name the food clearly. えびにアレルギーがあります (ebi ni arerugī ga arimasu) means “I have a shrimp allergy.” You can ask 料理にえびが入っているか、確認していただけますか (ryōri ni ebi ga haitteiru ka, kakunin shite itadakemasu ka), “Could you check whether the dish contains shrimp?”
+
+Ask about ingredients in sauces and stock. Ask whether utensils or oil are shared, since allergens can be transferred during cooking. Removing a visible ingredient does not establish that the dish is safe. Japan’s Consumer Affairs Agency advises against eating a dish when its allergens remain unclear or you still have concerns after asking.
 
 ## Paying
 
-Say *okaikei onegaishimasu* for the bill. If paying separately, ask *betsu-betsu ni dekimasu ka?* (“Can we pay separately?”). Tipping is generally not expected. At some restaurants you pay at the register; at others you pay at the table. Follow the movement of the staff and you will be fine.
+Say お会計をお願いします (okaikei o onegai shimasu) to ask for the bill. If the staff asks ごいっしょでよろしいですか (goissho de yoroshii desu ka), they are asking whether the bill should be together. 別々でお願いします (betsu-betsu de onegai shimasu) requests separate bills. The staff can tell you where to pay.
 
-## Ticket machines and small corrections
+## Practise the reply
 
-Many ramen shops and fast restaurants use a ticket machine at the entrance. Look for *shokken* (meal ticket), insert cash, press the photograph, and hand the ticket to staff. If the machine is confusing, say *sumimasen, oshiete kudasai* (“Excuse me, please show me”). Staff would rather help before you press the wrong button.
+Imagine the staff asks 何名様ですか and then ご注文はお決まりですか. For three people, answer 三人です (san-nin desu). If you have not chosen yet, answer まだです. When you are ready, call the staff’s attention with すみません and name your dish.
 
-If you change your mind, *kore wa iranai desu* (“I do not need this”) is clear but direct; *sumimasen, chuumon o kaetai desu* (“I would like to change my order”) is softer. At the end, *gochisousama deshita* thanks the kitchen and the person serving you. These phrases turn ordering into a sequence of small, manageable exchanges rather than one high-pressure performance.
-
-## Sources & further reading
-
-Save a screenshot of the phrases you need before entering a restaurant. In a noisy room, pronunciation may be harder than pointing to text. Staff may answer in Japanese, English, or by showing a menu; all three are successful communication. The goal is not to perform a perfect dialogue. It is to make your request clear and give the other person an easy way to respond.
-
-*Japanese-language sources — what Japanese readers read about this, not what's written for visitors.*
-
-- [外食 — Japanese Wikipedia](https://ja.wikipedia.org/wiki/%E5%A4%96%E9%A3%9F)
-- [食育 — 政府広報オンライン](https://www.gov-online.go.jp/article/201605/entry-8642.html)
-
----
-
-*I write **Honne Japan** — honest notes on Japanese living, the real thing behind the polite face. One small, un-aesthetic idea each week: [Honne Japan on Substack →](https://honnejapan.substack.com).*
+The Japan Foundation’s [Irodori restaurant lesson](https://www.irodori.jpf.go.jp/assets/data/elementary02/pdf/Z_L03.pdf) includes entrance, ordering and cashier dialogues. The [Consumer Affairs Agency’s eating-out guide](https://www.pf.caa.go.jp/policies/policy/food_labeling/food_sanitation/allergy/assets/food_labeling_cms204_230324_04.pdf) explains allergy precautions. For dish names, see [Japanese menu words](/blog/japanese-menu-words/) and for eating customs see [table manners](/blog/japanese-table-manners/).
