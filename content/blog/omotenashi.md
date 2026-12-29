@@ -1,47 +1,32 @@
 ---
-title: Omotenashi Isn't "Great Customer Service"
+title: Omotenashi in Japan — Hospitality, Service and Tipping
 date: 2026-07-16
-description: Japan is famous for hospitality, but omotenashi isn't "the customer is always right." A Japanese writer explains what it actually is — and why there's no tipping.
+updated: 2026-12-30
+description: Understand omotenashi in Japanese hospitality, from attentive service and tea to asking for help and handling a bill.
 category: Culture & Communication
-vocab: おもてなし|omotenashi|wholehearted hospitality; お客様|おきゃくさま|okyaku-sama · honored guest; 心|こころ|kokoro · heart; 気配り|きくばり|kikubari · quiet attentiveness; 茶道|さどう|sadō · the tea ceremony; ありがとうございます|arigatō gozaimasu|thank you (polite)
+vocab: おもてなし|おもてなし|omotenashi · hospitality; お客様|おきゃくさま|okyaku-sama · guest or customer; 心|こころ|kokoro · heart; 気配り|きくばり|kikubari · attentiveness; 茶道|さどう|sadō · tea ceremony; ありがとうございます|ありがとうございます|arigatō gozaimasu · thank you
 ---
 
-*Japan is famous for its service. But omotenashi is almost the opposite of "the customer is king."*
+おもてなし (omotenashi) describes hospitality and the care shown to a guest. You may encounter the word in a ryokan, restaurant or hotel description. It describes an approach to welcoming people, while the details of service depend on the property and the booking.
 
-Visitors to Japan come home with the same story: the impossibly attentive service, the way staff seem to anticipate what you need before you ask. It usually gets filed under "amazing customer service," with the unspoken conclusion that in Japan, *the customer is king*.
+## What the word covers
 
-I'm Japanese, and I want to gently correct that. The word you're reaching for is **omotenashi** ({{おもてなし|omotenashi|wholehearted hospitality}}) — and it isn't customer service at all. In some ways it's the reverse.
+The noun もてなし (motenashi) refers to how a guest is received or entertained. おもてなし adds a polite beautifying prefix. The Japanese expression is used for hospitality in everyday life and in commercial settings. A study of Japanese service businesses, for example, discusses おもてなし経営, a management approach that includes services shaped around customer needs.
 
-## Where it comes from
+The tea ceremony offers one illustration of care for a guest. A host might choose the room arrangement and seasonal food with the occasion in mind. Restaurants and hotels can also use the word when describing the service they aim to provide.
 
-Omotenashi grew out of the **tea ceremony**, where a host spends hours on details the guest will never consciously notice — the angle of a bowl, the flower cut that morning, the temperature of the room — purely so the guest feels cared for ([this is the philosophy Michelin and others trace it to](https://guide.michelin.com/sg/en/article/features/omotenashi)).
+## When you arrive
 
-One reading of the word breaks it into *omote* (public face) and *nashi* (nothing): service with **nothing hidden behind the face** — sincere, no pretense.
+At a ryokan, ask about the practical details of your stay. For example, 朝食は何時ですか (chōshoku wa nanji desu ka) asks, “What time is breakfast?” If you have dietary needs, explain them before booking and confirm what the kitchen can provide. A friendly welcome alone cannot confirm an ingredient or a special arrangement.
 
-## The part the "great service" reading misses
+If you need assistance, すみません (sumimasen) can get a staff member’s attention. To say thanks, use ありがとうございます (arigatō gozaimasu). Follow the staff’s directions about shoes, bathing areas and other shared spaces.
 
-Here's the crucial difference. Western customer service is, at bottom, transactional: good service anticipates a sale, a tip, a return visit. Omotenashi is care offered **without expectation of reward** ([the Japan National Tourism Organization frames it exactly this way](https://www.japan.travel/en/au/experience/culture/omotenashi/)).
+## Paying and tipping
 
-That's not a small distinction. It's why **Japan has no tipping** — and why trying to tip can even cause discomfort. If the care were for a reward, a tip would complete the transaction. Because it isn't, a tip slightly *insults* it.
+Tipping is not customary for most restaurant, taxi and hotel services in Japan. Pay the amount on the bill and check the booking terms for any service charge. Japan’s tourism organization notes that a gratuity called 心付け (kokorozuke) is sometimes offered in particular settings, such as to a private guide accustomed to the practice. It is generally not expected.
 
-## It's host and guest, not master and servant
+If a charge is unclear, ask サービス料は含まれていますか (sābisuryō wa fukumarete imasu ka), “Is the service charge included?” The answer depends on the establishment.
 
-"The customer is always right" makes the customer a king and the server a subject. Omotenashi doesn't. It's **host and guest** ({{お客様|おきゃくさま|okyaku-sama · honored guest}}) — a relationship of mutual respect, offered with a kind of quiet attentiveness we call {{気配り|きくばり|kikubari · reading and meeting needs unasked}}. The host gives wholehearted care; the guest, in return, behaves with grace and doesn't abuse it. It isn't servility, and it was never a license for the guest to be a tyrant.
+## Further reading
 
-You feel it in small things: the shop assistant who walks your umbrella to the door, the taxi that anticipates which side you'll exit, the ryokan that remembers you don't take pillows too high. Nobody is angling for anything. That's the whole point.
-
-## A caution
-
-Because "omotenashi" now sells hotel rooms and Olympic bids, it's easy to flatten it into a marketing word. The real thing isn't a brand promise or flawless efficiency. It's a quieter instinct: *make the other person comfortable, thoroughly, and expect nothing back.*
-
-Once you see it that way, Japanese hospitality stops looking like exceptional customer service — and starts looking like something customer service was never trying to be.
-
-## Sources & further reading
-
-- Care without expectation of reciprocation: [Japan National Tourism Organization — "Omotenashi"](https://www.japan.travel/en/au/experience/culture/omotenashi/)
-- Tea-ceremony roots and host–guest relationship: [Michelin Guide — "Omotenashi"](https://guide.michelin.com/sg/en/article/features/omotenashi)
-- The philosophy in depth: [TOKI — "Omotenashi: The Philosophy of Japanese Hospitality"](https://www.toki.tokyo/blogt/2015/6/24/omotenashi-japanese-serving-philosophy)
-
----
-
-*I write **Honne Japan** — honest notes on Japanese living, the real thing behind the polite face. One small, un-aesthetic idea each week: [Honne Japan on Substack →](https://honnejapan.substack.com).*
+The [Yokkaichi University study](https://www.jstage.jst.go.jp/article/jyu/35/2/35_175/_pdf/-char/en) describes the word and its use in business. The [Ministry of Agriculture’s washoku training text](https://ouchidewashoku.maff.go.jp/pdf/training/washoku_training_text.pdf) illustrates hospitality in Japanese dining. See [JNTO’s tipping guide](https://www.japan.travel/en/plan/tipping-in-japan/) for the situations in which a gratuity may be offered.
