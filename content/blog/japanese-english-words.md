@@ -1,46 +1,34 @@
 ---
 title: Japanese Words That Sound English but Mean Something Else
 date: 2026-08-20
+updated: 2026-12-30
 description: Wasei-eigo can rescue or confuse you. Learn the Japanese-English words travelers and learners hear most often, with the meanings locals actually use.
 category: Japanese Words
 vocab: 和製英語|わせいえいご|wasei-eigo · Japanese-made English; マンション|マンション|manshon · apartment building; サラリーマン|サラリーマン|sarariman · salaried worker; コンセント|コンセント|konsento · electrical outlet; レンジ|レンジ|renji · microwave; クレーム|クレーム|kureemu · complaint
 ---
 
-*A familiar-looking word can be the most dangerous word in the room.*
+A familiar sound can suggest the wrong meaning. 和製英語 (wasei-eigo) is a term for English-like expressions formed or used in distinctive ways in Japanese. Other katakana words are borrowings that have changed meaning or pronunciation. Learn the word in its Japanese context before choosing an English equivalent.
 
-{{和製英語|わせいえいご|wasei-eigo · Japanese-made English}} describes expressions built from English but shaped by Japanese usage. They are not “bad English.” They are Japanese vocabulary wearing an English jacket. The trouble starts when you assume the jacket guarantees the meaning.
+## A place to live
 
-## The apartment that is not a mansion
+マンション (manshon) usually refers to an apartment or condominium building in Japan. The English singular mansion usually means a very large, expensive house. If someone says マンションに住んでいます, they are telling you they live in an apartment building. In English, say “I live in an apartment” if you mean the unit.
 
-*Manshon* usually means a relatively sturdy apartment or condominium building. It does not mean a huge private house. A smaller rental apartment may be called *apaato*. If a Japanese friend says they live in a *manshon*, picture a multi-unit building, not a marble estate.
+## Where to plug something in
 
-## People and places
+コンセント (konsento) is the place where you plug in electrical equipment. Ask コンセントはありますか (konsento wa arimasu ka) to ask whether there is an outlet. In English, “consent” means permission. The National Institute for Japanese Language and Linguistics describes an older term コンセントプラグ, linked to a concentric plug, in its account of the Japanese word’s history.
 
-*Sarariman* means a salaried white-collar worker, often with an image of commuting to a company. *OL* (office lady) is an older gendered term; you may still hear it, but it is not the neutral word for every woman in an office. *Konbini* is short for convenience store, and *super* means supermarket.
+## At work or in a shop
 
-## Objects that trick you
+サラリーマン (sarariman) traditionally evokes a male salaried office worker. OL (ōeru, from “office lady”) is also gendered and can sound dated. The Japan Foundation notes that some speakers avoid it. For a neutral description, 会社員 (kaishain) means a company employee.
 
-The wall outlet is a {{コンセント|コンセント|konsento · electrical outlet}}, not a consent form. A *renji* is usually a microwave, while an oven is an *oon* or *obun*. *Naifu* is a knife, but *fooku* and *supu-n* are fork and spoon. These words are perfectly ordinary in Japan; the surprise is ours.
+クレーム (kureemu) can mean a customer complaint. A complaint need not be harassment. If you hear クレームがありました, ask what the customer was unhappy about before assuming how they behaved. In English, “complaint” is often the useful word for dissatisfaction, while “claim” can refer to a request for compensation.
 
-## “Claim” and “service”
+## Read the situation
 
-If a customer makes a {{クレーム|クレーム|kureemu · complaint}}, it is not necessarily an aggressive legal claim. It can simply be a complaint to staff. *Service* may mean a free extra, as in “the restaurant gave us a service,” not customer support. Context and facial expression do the rest.
+サービス (sābisu) can mean customer service, and in a shop or restaurant it can also refer to an extra provided free. If staff say コーヒーはサービスです, check whether the coffee is complimentary. サービス料 (sābisuryō) means a service charge, so the presence of サービス alone does not establish that something is free.
 
-## Work, fashion, and weekends
+A microwave is often called 電子レンジ (denshi renji) or simply レンジ. If you need to know whether a machine also works as an oven, look for オーブン or ask about its functions. A job advertised as パート or アルバイト may have different hours and conditions from another job with the same label. Ask 週に何時間働きますか (shū ni nan-jikan hatarakimasu ka), “How many hours a week would I work?” The labor bureau explains that the legal classification depends on working hours and contract terms.
 
-*Salaryman* is familiar, but *salary* is not usually used as the everyday noun for pay; *kyuuryou* or *kyuuryoubi* are more natural. *My-home* means a privately owned house, not “my home” in a general emotional sense. *Working* can mean a part-time job in entertainment, while *part* is short for part-time work. A “paper driver” (*peーパードライバー*, paper driver) has a license but rarely drives.
+## Check a source
 
-The safest approach is curiosity rather than correction. If a colleague says “Let’s have a meeting in the morning,” they may mean a *morning service* or special promotion depending on context. Ask what they mean, then remember the Japanese usage as its own vocabulary. English loanwords are not failed translations; they are evidence of how Japanese reshapes borrowed material for local life.
-
-## Sources & further reading
-
-Loanwords also reveal pronunciation. Japanese usually inserts vowels to fit its syllable pattern, so “consent” becomes *konsento* and “salaryman” becomes *sarariman*. When you hear an unfamiliar katakana word, try the English source only as a hypothesis. It may be a Japanese abbreviation, a changed meaning, or a word borrowed through another language. The surprise is part of the vocabulary lesson.
-
-*Japanese-language sources — what Japanese readers read about this, not what's written for visitors.*
-
-- [和製英語 — Japanese Wikipedia](https://ja.wikipedia.org/wiki/%E5%92%8C%E8%A3%BD%E8%8B%B1%E8%AA%9E)
-- [外来語 — Japanese Wikipedia](https://ja.wikipedia.org/wiki/%E5%A4%96%E6%9D%A5%E8%AA%9E)
-
----
-
-*I write **Honne Japan** — honest notes on Japanese living, the real thing behind the polite face. One small, un-aesthetic idea each week: [Honne Japan on Substack →](https://honnejapan.substack.com).*
+The [National Institute for Japanese Language and Linguistics](https://kotoba.ninjal.ac.jp/qa/yokuaru/qa-99/) explains why familiar loanwords can mislead learners and gives a separate [history of コンセント](https://kotoba.ninjal.ac.jp/qa/yokuaru/qa-21/). The [Japan Foundation teaching material](https://www.kyozai.jpf.go.jp/kyozai/material/DCH00009/ja/render.do) discusses サラリーマン and OL. [Government guidance](https://www.gov-online.go.jp/article/202510/entry-9370.html) distinguishes ordinary complaints from potentially abusive conduct. See also the [labor bureau’s explanation](https://jsite.mhlw.go.jp/saitama-roudoukyoku/hourei_seido_tetsuzuki/parttime.html) of part-time and fixed-term work and a [dictionary publisher’s discussion](https://media.kenkyusha.co.jp/posts/8415) of サービス.
