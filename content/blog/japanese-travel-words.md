@@ -59,6 +59,8 @@ Say もう一度ゆっくりお願いします (mō ichido yukkuri onegaishimasu
 
 Both トイレ and お手洗い can appear on signs. If stairs are difficult, ask staff where the elevator is before choosing an exit.
 
+At a shrine, おみくじ (omikuji) means a fortune slip. Check local signs before tying one. The [shrine etiquette and omikuji translation guide](/blog/japanese-shrine-etiquette/) walks through an example.
+
 ## In an emergency
 
 - 警察 (keisatsu) means police.
