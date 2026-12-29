@@ -1,50 +1,46 @@
 ---
-title: Japanese Family Words Change with the Listener
+title: Japanese Family Words — Whose Relative Are You Talking About?
 date: 2026-08-20
-description: Japanese family vocabulary is shaped by inside and outside perspective. Learn the everyday words for parents, siblings, children, and relatives.
+updated: 2026-12-30
+description: Compare haha and okaasan, chichi and otōsan, and other family words in short conversations about your family and someone else’s.
 category: Japanese Words
-vocab: 家族|かぞく|kazoku · family; お母さん|おかあさん|okaasan · mother; 母|はは|haha · my mother; お兄さん|おにいさん|oniisan · older brother; 妹|いもうと|imouto · younger sister; 息子|むすこ|musuko · son
+vocab: 家族|かぞく|kazoku · family; 母|はは|haha · my mother; お母さん|おかあさん|okaasan · mother; 父|ちち|chichi · my father; 兄|あに|ani · my older brother; 妹|いもうと|imōto · younger sister
 ---
 
-*Japanese family vocabulary asks one quiet question: whose family are we talking about?*
+When you speak Japanese about a relative, first ask whose relative you mean and who is listening. In a formal conversation about your own mother, you will often say {{母|はは|haha}}. When addressing your mother or referring to someone else’s mother, {{お母さん|おかあさん|okaasan}} is common.
 
-Japanese has a familiar word and a humble or neutral word for many relatives. You call someone else’s mother {{お母さん|おかあさん|okaasan · mother}}, but when speaking about your own mother to an outsider, {{母|はは|haha · my mother}} is often more natural. The distinction is about viewpoint and politeness, not affection.
+## Compare two conversations
 
-## The core pairs
+Speaking to a colleague about your own family
 
-*Otoosan / chichi* are father; *okaasan / haha* are mother. *Oniisan / ani* are older brother; *oneesan / ane* are older sister. Younger siblings usually use *otouto* and {{妹|いもうと|imouto · younger sister}} without an honorific prefix when describing your own family.
+> 母は大阪に住んでいます。
 
-## Speaking to the person directly
+“My mother lives in Osaka.” Here, 母 refers to the speaker’s mother.
 
-Children call their parents *okaasan* and *otoosan*, and adults may continue to use those forms inside the family. A shop worker may call an older male customer *otoosan* in a warm, non-literal way, especially in a family setting. Context decides whether a word is a relationship label or a form of address.
+Asking a colleague about their mother
 
-## Children and relatives
+> お母さんはお元気ですか。
 
-*Musuko* is son, *musume* daughter, *kodomo* child, and *ojiisan / obaasan* grandfather / grandmother or an older man / woman depending on context. Japanese speakers often clarify the relationship with *watashi no* (“my”) or a name when ambiguity matters.
+“Is your mother well?” Here, お母さん refers to the listener’s mother. If it is unclear whose mother you mean, add the person’s name, such as 田中さんのお母さん, “Tanaka’s mother.”
 
-## Learn the viewpoint, not a table
+## Fathers and siblings
 
-Write two sentences for each relative: one about your own family and one about another person’s. For example, *haha wa Osaka ni sundeimasu* (“My mother lives in Osaka”) versus *Tanaka-san no okaasan* (“Tanaka’s mother”). This practice makes the social angle visible and prevents the common mistake of using the familiar form everywhere.
+The Japan Foundation’s beginner wordbook pairs terms for one’s own family with terms often used for another person’s family. Try these pairs in the same kind of conversation
 
-## Names change by situation
+- 父 (chichi) and お父さん (otōsan) for father.
+- 兄 (ani) and お兄さん (onīsan) for an older brother.
+- 姉 (ane) and お姉さん (onēsan) for an older sister.
+- 弟 (otōto) and 弟さん (otōto-san) for a younger brother.
+- 妹 (imōto) and 妹さん (imōto-san) for a younger sister.
 
-The same person can be *haha* when you describe your own mother to someone outside the family, *okaasan* when you speak to her, and *Tanaka-san no okaasan* when you mention another person’s mother. This is not a rigid rule for every family. Some adults use familiar forms in casual conversation, so listen to the relationship and setting before copying a form.
+The first form in each pair commonly describes your own relative when speaking formally to someone outside the family. The second can refer to another person’s relative. Family members may also use forms such as お母さん when speaking directly to one another.
 
-## Grandparents, uncles, and cousins
+## Listen for the setting
 
-*Sofu* and *sobo* are formal words for one’s own grandfather and grandmother; *ojiisan* and *obaasan* are common when addressing someone or describing another person’s relatives. *Oji* means uncle and *oba* aunt in a neutral or humble description. Cousins are *itoko*. When the relationship is complicated, Japanese speakers often add a name or age order rather than relying on one word alone.
+The Japan Foundation notes that friends and younger speakers may use familiar forms such as お父さん or お母さん when talking about their own parents. A casual conversation can therefore sound different from a formal introduction. Listen for who is speaking and whom they are addressing.
 
-## Practice with two viewpoints
+## Try the change
 
-Choose a family photograph and describe it twice: first as your own family, then as a friend’s family. Add *watashi no*, *Tanaka-san no*, or an honorific prefix where appropriate. This makes the viewpoint shift automatic and prevents a vocabulary list from becoming a collection of context-free translations.
+Imagine telling a new colleague that your older sister works in Tokyo. Try 姉は東京で働いています, “My older sister works in Tokyo.” Now ask a colleague whether their older sister works in Tokyo. お姉さんも東京で働いていますか means “Does your older sister also work in Tokyo?” The word も adds “also,” so use it when you have already mentioned a person or place to compare.
 
-## Sources & further reading
-
-*Japanese-language sources — what Japanese readers read about this, not what's written for visitors.*
-
-- [親族 — Japanese Wikipedia](https://ja.wikipedia.org/wiki/%E8%A6%AA%E6%97%8F)
-- [敬語 — Japanese Wikipedia](https://ja.wikipedia.org/wiki/%E6%95%AC%E8%AA%9E)
-
----
-
-*I write **Honne Japan** — honest notes on Japanese living, the real thing behind the polite face. One small, un-aesthetic idea each week: [Honne Japan on Substack →](https://honnejapan.substack.com).*
+For the family-word pairs and context, see the Japan Foundation’s [Marugoto starter wordbook](https://marugoto.jpf.go.jp/assets/docs/download/starter_a/MarugotoStarterWordbook_EN.pdf#page=16) and [Irodori reading material](https://pp.jpf.go.jp/irodori/wp-content/uploads/wpfd/141/694b4b1e1429c.pdf#page=34).
