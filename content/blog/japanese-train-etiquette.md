@@ -1,48 +1,44 @@
 ---
-title: Japanese Train Etiquette: The Quiet Rules Locals Follow
+title: Japanese Train Etiquette — At the Door and on Board
 date: 2026-08-20
-description: Learn Japanese train etiquette without stereotypes: where to stand, how to use your phone, priority seats, luggage, and the language of consideration.
+updated: 2026-12-30
+description: Use this guide to boarding, phones, priority seats and luggage, with Japanese phrases for getting off a crowded train or offering a seat.
 category: Real Tokyo
-vocab: 電車|でんしゃ|densha · train; 車内|しゃない|shanai · inside a train; 優先席|ゆうせんせき|yuusenseki · priority seat; 改札|かいさつ|kaisatsu · ticket gate; 乗客|じょうきゃく|joukyaku · passenger; 譲る|ゆずる|yuzuru · to give up a seat
+vocab: 電車|でんしゃ|densha · train; 車内|しゃない|shanai · inside a train; 優先席|ゆうせんせき|yūsenseki · priority seat; 改札|かいさつ|kaisatsu · ticket gates; 降りる|おりる|oriru · to get off; 譲る|ゆずる|yuzuru · to give up a seat
 ---
 
-*The famous silence is really a way of not making your needs someone else’s problem.*
+On a crowded train, the most useful thing you can do at the door is leave room for people to get off. In the carriage, or {{車内|しゃない|shanai}}, keep your phone quiet and your belongings close. The signs and announcements for your line tell you what to do when local arrangements differ.
 
-Japanese train etiquette is often described as “be quiet.” That is true, but incomplete. The deeper rule is to keep shared space predictable. {{車内|しゃない|shanai · inside a train}} is a small room full of tired strangers; your job is to make it easier to share.
+## Boarding and getting off
 
-## On the platform and at the doors
+Wait to the sides of the doorway until passengers have stepped out. Then board and move farther into the carriage when there is room. If you are standing by the door and others need to pass, step onto the platform briefly, stand aside, and let them through. [Tokyo Metro’s manners guide](https://www.tokyometro.jp/en/tips/mannervideo/index.html) illustrates these situations.
 
-Stand behind the line and let people off before boarding. In busy stations, markings show where queues form. During rush hour, leave space beside the doors so passengers can exit. If you are carrying a large suitcase, move it in front of your legs or use a luggage area when available.
+When your stop comes and the doorway is crowded, say
 
-## Phones, conversations, and sound
+> すみません、降ります。
 
-Phones are normally set to silent. Texting is fine; loud calls are not. On some trains, announcements ask passengers to avoid phone use near {{優先席|ゆうせんせき|yuusenseki · priority seats}}, especially during crowded periods. This is about avoiding disturbance and keeping medical devices safe, not about a magical danger zone.
+“Excuse me, I’m getting off.” {{降ります|おります|orimasu}} is the polite form of 降りる, “to get off.” Say it early enough for the people in front of you to hear.
 
-Talking with friends is allowed. The volume is the issue. Headphones should not leak music, and videos should not become the carriage soundtrack.
+## Phones and bags
 
-## Seats and consideration
+Set your phone to silent and avoid phone conversations on board. Tokyo Metro asks passengers to switch phones off near {{優先席|ゆうせんせき|priority seats}} during rush hours or other crowded periods. Check the operator’s signs for the instructions on your train.
 
-Give up a seat when someone clearly needs it, including older passengers, pregnant people, injured travelers, or a parent holding a child. You do not have to guess everyone’s health. If you are unsure, offer with a small gesture and accept the answer. The verb {{譲る|ゆずる|yuzuru · to give up a seat}} also means to yield — a useful idea for the whole train.
+Keep a backpack from bumping into other passengers. Tokyo Metro suggests holding luggage yourself or placing it on the overhead rack where appropriate. Keep aisles and doors clear, especially when carrying a suitcase.
 
-## A more honest view
+## Offering a seat
 
-Trains are not silent temples. School groups laugh, commuters nap, and someone occasionally eats a sandwich. Etiquette is a shared compromise, not a moral ranking. Follow the flow, keep your belongings contained, and you will already be doing the important part.
+Priority seats are intended to help people who may need to sit, including older passengers, people with disabilities, people with infants and pregnant passengers. A need may be invisible. If someone seems to need the seat, you can offer
 
-## Transfers without blocking the city
+> よろしければ、どうぞ。
 
-At a large station, stop beside a pillar or wall before checking your map. Looking at your phone in the middle of a moving crowd creates the exact problem etiquette is meant to prevent. If you need to ask, *sumimasen, kono densha wa Shinjuku ni ikimasu ka?* is enough. Station staff may point, draw a route, or walk you to a sign.
+“Please, if you’d like.” Gesture toward the seat and accept a polite refusal. You can also use this phrase when offering an ordinary seat.
 
-On escalators, stand on the locally customary side and leave the other side open where people are moving. The side differs by region, and some stations now ask everyone to stand still for safety. Do not treat a regional habit as a moral test. Notice the signs and copy the flow. A train journey works when thousands of people make these tiny adjustments without needing to discuss them.
+## Signs and station routes
 
-## Sources & further reading
+Tokyo Metro marks the boarding areas for its women-only cars on the platform. Hours and services vary, and the operator lists exceptions for elementary school students and younger children, and for some passengers with disabilities and their caregivers. Read the sign for the train you are taking. The [Tokyo Metro passenger guide](https://www.tokyometro.jp/en/tips/considerations/index.html) explains its arrangements.
 
-The most useful train phrase is often not a sentence but a station name pronounced clearly. If you miss a stop, get off safely and ask at the gate rather than trying to run between platforms. *Tsugi no eki* means “the next station”; *oriru* means “to get off.” A calm correction is part of good etiquette too. Nobody expects a visitor to know a complex network on the first ride.
+At an escalator, follow the safety signs and hold the handrail. Tokyo Metro’s [escalator safety notice](https://www.tokyometro.jp/news/2026/224841.html) asks riders to stand still. If you need to check a map near the {{改札|かいさつ|ticket gates}}, first move out of the walking flow.
 
-*Japanese-language sources — what Japanese readers read about this, not what's written for visitors.*
+## Quick practice
 
-- [日本の鉄道 — Japanese Wikipedia](https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E3%81%AE%E9%89%84%E9%81%93)
-- [目の不自由なかたやお年寄りのかたに、声かけを。— 政府広報オンライン](https://www.gov-online.go.jp/article/201211/entry-10791.html)
-
----
-
-*I write **Honne Japan** — honest notes on Japanese living, the real thing behind the polite face. One small, un-aesthetic idea each week: [Honne Japan on Substack →](https://honnejapan.substack.com).*
+Your stop is next and you are near the door. Try saying すみません、降ります。 before the doors open. If you are unsure where to change trains, move to a clear spot and ask a station employee 乗り換えはどこですか, “Where do I transfer?” Showing the line name on your map can help.
