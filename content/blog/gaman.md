@@ -1,71 +1,36 @@
 ---
-title: Gaman (我慢) in Japanese: Meaning, Examples and Cultural Context
-date: 2026-07-16
-updated: 2026-12-27
-description: Learn what gaman (我慢) means in Japanese, with everyday sentences, a comparison with ganbaru, and the cultural context of endurance.
-category: Culture & Communication
-vocab: 我慢|がまん|gaman · endurance; 我慢する|がまんする|gaman suru · to endure, put up with; 頑張る|がんばる|ganbaru · to persevere; 辛い|つらい|tsurai · hard, painful; 大丈夫|だいじょうぶ|daijōbu · "I'm fine"; 迷惑|めいわく|meiwaku · being a burden on others
+title: Gaman in Japanese — Enduring, Holding Back and Saying It Kindly
+date: 2026-07-20
+updated: 2026-12-30
+description: Learn how gaman works for discomfort and impulses, how it differs from ganbaru, and what to say when someone is struggling.
+category: Japanese Words
+vocab: 我慢|がまん|gaman · enduring / holding back; 頑張る|がんばる|ganbaru · to make an effort; 辛い|つらい|tsurai · hard / painful; 無理しないで|むりしないで|muri shinaide · don't push yourself
 ---
 
-*You've seen it praised as quiet resilience. From the inside it's more complicated — and sometimes dangerous.*
+{{我慢|がまん|gaman · enduring / holding back}} can describe putting up with an uncomfortable situation or stopping yourself from doing something. The sentence tells you what is being endured or held back. Compare “I put up with the cold” with “I held back a laugh.”
 
-Every so often a viral post celebrates Japanese stoicism: the orderly queues after a disaster, the uncomplaining endurance, the grit. One word often used in these discussions is **gaman** ({{我慢|がまん|gaman · endurance}}) — and it gets served up as pure inspiration.
+## What is being held back?
 
-I'm Japanese, and gaman is real, and it is genuinely a strength. But the inspirational-quote version leaves out the half that people who grow up here know in their bodies: gaman has a cost, and sometimes it's a serious one.
+「電車が来るまで、寒さを我慢した。」 (*Densha ga kuru made, samusa o gaman shita.*) “I put up with the cold until the train came.” Here the discomfort is the cold. If someone says 「笑うのを我慢した。」 (*Warau no o gaman shita.*), they held back a laugh. The thing being restrained is an action.
 
-## What gaman means
-
-In everyday Japanese, *gaman* (我慢) can mean patience, endurance, or holding back an impulse. The verb {{我慢する|がまんする|gaman suru · to put up with or hold back}} can describe tolerating discomfort or giving up something you want for the moment.
-
-The word has a Buddhist history. In its older doctrinal sense it refers to conceit arising from attachment to the self. The [Nichiren Buddhism glossary](https://www.nichiren.or.jp/glossary/id39/) explains how the later sense of restraining oneself or enduring developed through meanings associated with stubbornness.
-
-Some children learn early that bearing discomfort without complaint can be seen as a sign of maturity and strength. At its best, that can mean accepting a difficult situation and carrying on deliberately.
-
-## Gaman in everyday Japanese
-
-These original examples show how the English translation changes with the situation.
-
-- **バスが来るまで、寒いけど少し我慢しよう。** — *Basu ga kuru made, samui kedo sukoshi gaman shiyō.* “It’s cold, but let’s put up with it a little until the bus comes.” Here the speaker suggests enduring a temporary discomfort.
-- **夕飯まではお菓子を我慢する。** — *Yūhan made wa okashi o gaman suru.* “I’ll hold off on sweets until dinner.” The speaker is resisting a desire.
-- **この音はもう我慢できない。** — *Kono oto wa mō gaman dekinai.* “I can’t stand this noise anymore.” Here *gaman dekinai* expresses a limit on what the speaker can tolerate.
-- **笑うのを我慢できなかった。** — *Warau no o gaman dekinakatta.* “I couldn’t stop myself from laughing.” The same negative form can describe an impulse that broke through.
+A dictionary entry in [Nihon Kokugo Daijiten, available through Kotobank](https://kotobank.jp/word/%E6%88%91%E6%85%A2-46595) records both enduring and restraining uses. The wording around *gaman* helps you decide which English verb fits.
 
 ## Gaman and ganbaru
 
-{{頑張る|がんばる|ganbaru · to make an effort or persevere}} often emphasizes trying hard to do something. *Gaman suru* often highlights what you are putting up with or holding back. Both can be used in a difficult situation, with the focus changing between them.
+{{頑張る|がんばる|ganbaru · to make an effort}} often points to the effort someone makes. *Gaman suru* often points to the discomfort or desire they are resisting.
 
-- **試験まで、もう少し頑張る。** “I’ll keep working a little longer until the exam.” The focus is on effort.
-- **試験が終わるまで、ゲームは我慢する。** “I’ll hold off on gaming until the exam is over.” The focus is on resisting a want.
+- 「試験まで、もう少し頑張る。」 (*Shiken made, mō sukoshi ganbaru.*) “I'll keep working a little longer until the exam.” The speaker focuses on effort.
+- 「試験が終わるまで、ゲームは我慢する。」 (*Shiken ga owaru made, gēmu wa gaman suru.*) “I'll hold off on gaming until the exam is over.” The speaker names the activity they are resisting.
 
-For the difference between enduring a situation and calling it unavoidable, see [shōganai](/blog/shoganai/).
+The two can describe the same difficult period from different angles.
 
-## When someone says gaman
+## When someone tells you to gaman
 
-{{我慢して|がまんして|gaman shite · put up with it}} can sound like a direct instruction. With a friend complaining about pain or exhaustion, a gentler response might be {{無理しないで|むりしないで|muri shinaide · don’t push yourself}}. You can also ask {{つらかったら言ってね|つらかったらいってね|tsurakattara itte ne · tell me if it’s hard for you}}. Tone and your relationship with the person matter.
+「我慢して。」 (*Gaman shite.*) asks someone to put up with something. Among friends, it might fit a brief inconvenience when both know it will end soon. Said to someone describing pain or exhaustion, it may sound as if you are dismissing what they feel.
 
-## The genuine strength
+If you want to offer support, try {{無理しないで|むりしないで|muri shinaide · don't push yourself}}. For example, after a colleague says 「今日はちょっとつらいです。」 (*Kyō wa chotto tsurai desu.*), “I'm having a hard time today,” you could ask whether they want a break. Their answer tells you more than an assumption about what they should tolerate.
 
-In a difficult situation, gaman can help people stay steady and cooperate. It's the parent working an exhausting week without self-pity, the person holding steady through an illness with dignity. There's real nobility in it, and I won't pretend otherwise.
+## Try the translation
 
-## The honne: the cost
+In 「笑うのを我慢できなかった。」 (*Warau no o gaman dekinakatta.*), the speaker could not hold back a laugh. In 「もう待てない。」 (*Mō matenai.*), the speaker simply says they cannot wait any longer. Look for the action or discomfort in the sentence before choosing “endure” or “hold back” in English.
 
-But here's the part the feel-good version skips. Pushed too far, gaman becomes **emotional suppression** — carrying heavy burdens in silence and *delaying help* ([mental-health writers in Japan are increasingly blunt about this](https://www.toriihealth.org/education/the-quiet-power-and-price-of-gaman)).
-
-From childhood many of us absorb that showing distress is impolite, that harmony matters more than your own pain — even when it's genuinely {{辛い|つらい|tsurai · hard, painful}} — and that you should endure rather than be a {{迷惑|めいわく|meiwaku · burden on others}}. The reflex answer is always {{大丈夫|だいじょうぶ|daijōbu · "I'm fine"}}, whether or not it's true. Stack that up over a life and it can make it very hard to admit you're struggling — with stress, with anxiety, with depression — until it's gone very far. In a country that already prizes not making a fuss, gaman can quietly become a reason people don't ask for help that they need.
-
-## It's starting to shift
-
-Some people push back and question whether gaman should mean sacrificing your mental health, your creativity, or your boundaries — especially at work. A healthier way to approach gaman leaves room for resilience *and* knowing when to speak up.
-
-That feels right to me. Maturity can include knowing which hardships to bear for a time and which ones to talk about.
-
-## Sources & further reading
-
-- Buddhist origins and later meanings: [Nichiren Buddhism glossary — 我慢](https://www.nichiren.or.jp/glossary/id39/)
-- Japanese definitions and usage: [Kotobank — 我慢](https://kotobank.jp/word/%E6%88%91%E6%85%A2-46595)
-- The mental-health cost: [Torii Health — "The Quiet Power and Price of Gaman"](https://www.toriihealth.org/education/the-quiet-power-and-price-of-gaman)
-- Gaman as a national characteristic: [More Than Tokyo — "Gaman"](https://www.morethantokyo.com/gaman-gritty-japanese-word/)
-
----
-
-*I write **Honne Japan** — honest notes on Japanese living, the real thing behind the polite face. One small, un-aesthetic idea each week: [Honne Japan on Substack →](https://honnejapan.substack.com).*
