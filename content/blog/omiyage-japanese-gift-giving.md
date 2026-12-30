@@ -1,46 +1,35 @@
 ---
-title: Omiyage and Japanese Gift Giving: What the Box Is Saying
+title: Omiyage and Japanese Gift Giving — What to Say and How to Wrap It
 date: 2026-08-20
-description: Understand omiyage, seasonal gifts, wrapping, and the small Japanese phrases that make giving and receiving gifts feel natural.
+updated: 2026-12-30
+description: Choose between a trip souvenir and a host gift, with Japanese phrases for handing it over and examples of when to ask for noshi wrapping.
 category: Culture & Communication
-vocab: お土産|おみやげ|omiyage · souvenir / gift; 贈り物|おくりもの|okurimono · present; 包装|ほうそう|housou · wrapping; お返し|おかえし|okaeshi · return gift; ほんの気持ち|ほんのきもち|honno kimochi · a small token; どうぞ|どうぞ|douzo · here you are
+vocab: お土産|おみやげ|omiyage · souvenir or gift from a trip; 手土産|てみやげ|temiyage · gift brought on a visit; のし紙|のしがみ|noshigami · decorative gift paper; 皆さんでどうぞ|みなさんでどうぞ|minasan de dōzo · please share it
 ---
 
-*In Japan, a gift often says “I remembered the group while I was away.”*
+A box brought back from a trip can be left for a group. A box carried to someone's home is usually handed to the host. Both can be called a gift, but the words you use tell the recipient whether you are sharing a souvenir or thanking them for a visit.
 
-{{お土産|おみやげ|omiyage · souvenir / gift}} is not simply a souvenir for yourself. It is a small offering brought back for coworkers, family, or friends after a trip. A box of individually wrapped sweets is popular because it can be shared without creating a complicated obligation.
+## Back at the office
 
-## The office box
+If you brought sweets for the team, check how many people will be there and whether each piece is wrapped. For twelve coworkers, a box of twelve pieces leaves none for an unexpected visitor. A larger box only helps if the extras will keep.
 
-When someone returns from a trip, they may place an *omiyage* box in the break room and say *douzo*. It is an easy way to thank the people who covered their work. The gift need not be expensive. Local cookies, tea, or regional snacks work because the location matters more than luxury.
+You might say {{皆さんでどうぞ|みなさんでどうぞ|minasan de dōzo · please share it}} when setting the box in a shared space. To tell a colleague where it came from, try 「京都のお土産です。皆さんでどうぞ。」 (*Kyōto no omiyage desu. Minasan de dōzo.*) “These are souvenirs from Kyoto. Please share them.” If the office has a place for shared food, ask before leaving anything there.
 
-## Giving language
+## Visiting someone's home
 
-Hand something over with *kore, douzo* (“here, please”) or the softer *honno kimochi desu* — {{ほんの気持ち|ほんのきもち|honno kimochi · a small token}}. The recipient often replies *sumimasen* before *arigatou*: receiving a gift creates a tiny sense of indebtedness, and *sumimasen* acknowledges the trouble taken.
+{{手土産|てみやげ|temiyage · gift brought on a visit}} describes a gift you bring when you visit. It need not come from a trip. For example, if a friend invites you for tea, you could hand them a small box and say 「よかったら、召し上がってください。」 (*Yokattara, meshiagatte kudasai.*) “Please enjoy these, if you like.”
 
-## Wrapping and return gifts
+If the host is about to serve a meal, do not assume they want to open your gift immediately. Keep any storage instructions with the box. If it needs refrigeration, mention that when you hand it over. The host can then decide whether to serve it or put it away.
 
-{{包装|ほうそう|housou · wrapping}} is part of the message. Clean paper and a label can matter more than the object inside. For weddings, births, and formal occasions, gifts may be followed by an {{お返し|おかえし|okaeshi · return gift}}. Everyday *omiyage* is lighter; you do not need to return every cookie with a cookie.
+## When the wrapping matters
 
-## The honest boundary
+For an ordinary visit, simple wrapping may be enough. If the gift marks a formal occasion, ask the shop which paper and wording fit that occasion. The [Mitsukoshi Isetan guide](https://www.mistore.jp/gifts/knowledge/noshigami/) distinguishes decorative {{のし紙|のしがみ|noshigami · decorative gift paper}} from the broader term *kakegami* for paper placed over a gift. It explains that a bow that can be retied is used for repeatable celebrations, while a knot that stays tied is used for occasions such as marriage.
 
-Gift giving can be warm and exhausting. Buying for an entire department turns travel into homework, and the pressure to reciprocate can weigh on people. A thoughtful small gift is enough. The best *omiyage* carries a memory, not a price tag.
+The same guide describes wrapping the paper inside the outer packaging for deliveries, where a shipping label could damage it. For a hand-delivered formal gift, it describes placing the paper outside. Local and family customs can differ, so tell the shop the occasion and how the gift will be delivered.
 
-## When to give and how to receive
+## Receiving a gift
 
-A gift is usually handed over with both hands in a formal setting, but everyday snacks are more relaxed. Avoid making the recipient unwrap it immediately unless the host invites that. A modest protest — *tsumaranai mono desu ga* (“it is nothing special”) — is conventional self-deprecation, not an admission that the gift is worthless.
+「ありがとうございます。」 (*Arigatō gozaimasu.*) is a straightforward thank-you. If someone has gone out of their way to bring you something, 「わざわざありがとうございます。」 (*Wazawaza arigatō gozaimasu.*) also acknowledges the effort. Use it when the effort is clear, such as when a visitor carried a chilled box on the train.
 
-If someone gives you food, receive it with both hands and say *arigatou gozaimasu* or *sumimasen*. The second phrase recognizes the trouble they took. For a house visit, sweets, fruit, or a drink are easy choices. For a business partner, packaging and timing matter more than novelty. The gift should fit the relationship: too cheap can feel careless, but too expensive can create a debt the other person cannot comfortably return.
+For a gift left in the office, thank the person who brought it when you next see them. You can mention one detail you noticed, such as the place on the wrapper. There is no need to promise a return gift simply because you accepted a shared snack.
 
-## Sources & further reading
-
-Regional identity is part of the pleasure. A sweet from Hokkaido, tea from Shizuoka, or a small cake from a local station tells the recipient where you were and gives them an easy conversation topic. That is why an individually wrapped, ordinary-looking box can be more welcome than an expensive generic souvenir. The social information is inside the packaging.
-
-*Japanese-language sources — what Japanese readers read about this, not what's written for visitors.*
-
-- [土産 — Japanese Wikipedia](https://ja.wikipedia.org/wiki/%E5%9C%9F%E7%94%A3)
-- [贈答 — Japanese Wikipedia](https://ja.wikipedia.org/wiki/%E8%B4%88%E7%AD%94)
-
----
-
-*I write **Honne Japan** — honest notes on Japanese living, the real thing behind the polite face. One small, un-aesthetic idea each week: [Honne Japan on Substack →](https://honnejapan.substack.com).*
