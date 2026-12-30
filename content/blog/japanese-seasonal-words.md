@@ -1,46 +1,128 @@
 ---
 title: Japanese Seasonal Words: A Year in 12 Everyday Expressions
 date: 2026-08-20
-description: Learn Japanese seasonal vocabulary through everyday expressions for spring, summer, autumn, and winter, plus the cultural feeling behind each word.
+updated: 2026-12-30
+description: Learn 12 Japanese seasonal expressions with readings, example sentences and notes on when people use them, from hanami and tsuyu to hatsumode.
 category: Japanese Words
-vocab: 季節|きせつ|kisetsu · season; 花見|はなみ|hanami · flower viewing; 梅雨|つゆ|tsuyu · rainy season; 紅葉|こうよう|kouyou · autumn leaves; 旬|しゅん|shun · seasonality; 冬至|とうじ|touji · winter solstice
+vocab: 花見|はなみ|hanami · cherry-blossom viewing; 梅雨|つゆ|tsuyu · rainy season; 夕立|ゆうだち|yūdachi · sudden summer shower; 紅葉|こうよう|kōyō · autumn foliage; 旬|しゅん|shun · season for a food; 初詣|はつもうで|hatsumōde · first shrine or temple visit of the year
 ---
 
-*Japanese time is often measured by what is blooming, raining, or worth eating.*
+Japanese seasonal words often describe something people can notice or do right now. The season a word evokes can vary by region, so follow the weather and the conversation rather than a fixed calendar.
 
-{{季節|きせつ|kisetsu · season}} is not background decoration in Japanese conversation. People ask about the weather, notice the first flowers, and change menus with the calendar. You can learn the culture through a handful of seasonal words.
+## Spring and the transition to summer
 
-## Spring and early summer
+### 1. 花見 — hanami
 
-{{花見|はなみ|hanami · flower viewing}} usually means enjoying cherry blossoms with food and friends, not simply looking at a tree. In May, *shinryoku* (“fresh green”) describes the bright new leaves. Then comes {{梅雨|つゆ|tsuyu · rainy season}}, a humid stretch that has its own umbrellas, laundry complaints, and hydrangeas.
+{{花見|はなみ|hanami · flower viewing}} usually refers to going out to enjoy cherry blossoms. It can mean a picnic under the trees or a walk to see the flowers.
+
+> 週末、花見に行きませんか。  
+> Shūmatsu, hanami ni ikimasen ka?  
+> Would you like to go see the cherry blossoms this weekend?
+
+Blossom dates vary by location and year. Check local conditions before making plans.
+
+### 2. 新緑 — shinryoku
+
+{{新緑|しんりょく|shinryoku · fresh green leaves}} describes the bright new foliage seen in spring and early summer. It is useful when talking about a park or a walk after the blossoms have fallen.
+
+> 新緑がきれいですね。  
+> Shinryoku ga kirei desu ne.  
+> The fresh green leaves are beautiful, aren't they?
+
+### 3. 梅雨 — tsuyu
+
+{{梅雨|つゆ|tsuyu · rainy season}} is the period of frequent rain and cloud as spring turns toward summer in much of Japan. Its timing differs by region and year. In weather reports, you may hear 梅雨入り for its beginning and 梅雨明け for its end.
+
+> もう梅雨入りしましたか。  
+> Mō tsuyuiri shimashita ka?  
+> Has the rainy season started already?
 
 ## Summer
 
-Summer vocabulary is sensory: *atsui* (“hot”), *mushiatsui* (“hot and humid”), and *yukata* (“light cotton robe”). Fireworks are *hanabi*, literally “flower fire.” A Japanese person may ask *natsu suki?* — do you like summer? The honest answer depends on whether air conditioning is nearby.
+### 4. 蒸し暑い — mushiatsui
 
-## Autumn and winter
+{{蒸し暑い|むしあつい|mushiatsui · hot and humid}} describes heat that feels muggy. Use 暑い for hot weather generally and 蒸し暑い when the humidity is part of the complaint.
 
-{{紅葉|こうよう|kouyou · autumn leaves}} is the formal word for fall colors; *momiji* often points specifically to maple leaves. Food also has a season: {{旬|しゅん|shun · seasonality}} means the time when an ingredient is at its best. In winter, *kotatsu* and hot *nabe* turn staying home into a seasonal activity. Around the winter solstice, {{冬至|とうじ|touji · winter solstice}}, people may bathe with yuzu citrus.
+> 今日は蒸し暑いですね。  
+> Kyō wa mushiatsui desu ne.  
+> It's hot and humid today, isn't it?
 
-## A useful way to practice
+### 5. 夕立 — yūdachi
 
-Keep a one-line seasonal diary: *Kyou wa atsui* (“Today is hot”), *sakura ga saita* (“the cherry blossoms opened”), or *matsutake no shun da* (“it is matsutake season”). These sentences are small, but they train you to notice what Japanese speakers notice.
+{{夕立|ゆうだち|yūdachi · sudden summer shower}} often describes a brief, intense shower in the afternoon or evening. The word evokes summer weather, but a shower is not automatically a 夕立 just because it happens after work.
 
-## The calendar in ordinary speech
+> 帰り道で夕立にあいました。  
+> Kaerimichi de yūdachi ni aimashita.  
+> I got caught in a sudden shower on the way home.
 
-Japanese calendars also carry social vocabulary. *Shinnenkai* is a new-year gathering, *bon* is the summer period when many people return to family graves, and *setsubun* marks the traditional boundary before spring. You do not need to participate in every event to recognize the words. A shop sign saying *hatsumode* points to a first shrine visit of the year; a menu saying *aki no味覚* promises autumn flavors.
+### 6. 花火 — hanabi
 
-Seasonal language can be practical too. *Kisetsu no kawari-me* means the change of seasons, often a moment when people talk about catching a cold. *Samui hi ga tsuzukimasu ne* (“the cold days continue, don’t they?”) is a natural conversation opener. It is not empty small talk: it gives two people a shared observation before they move to a more personal subject.
+{{花火|はなび|hanabi · fireworks}} can refer to fireworks themselves or a display. For an organized fireworks event, 花火大会 (hanabi taikai) is a useful term to look for on a poster.
+
+> 今夜、花火大会があります。  
+> Kon'ya, hanabi taikai ga arimasu.  
+> There's a fireworks display tonight.
+
+## Autumn
+
+### 7. 紅葉 — kōyō
+
+{{紅葉|こうよう|kōyō · autumn foliage}} refers to leaves changing color in autumn. The same written characters can be read *momiji* when referring to maple leaves or maples. A 紅葉情報 page usually tells you where the autumn colors are developing.
+
+> この山は紅葉がきれいです。  
+> Kono yama wa kōyō ga kirei desu.  
+> The autumn foliage on this mountain is beautiful.
+
+### 8. 旬 — shun
+
+{{旬|しゅん|shun · peak season}} is used for foods at a season when they are especially good or plentiful. It is not an autumn-only word. The season of a fish or vegetable can vary by region and growing method.
+
+> さんまは今が旬です。  
+> Sanma wa ima ga shun desu.  
+> Pacific saury is in season now.
+
+### 9. 秋晴れ — akibare
+
+{{秋晴れ|あきばれ|akibare · clear autumn weather}} describes a clear autumn sky or a spell of fine autumn weather. It fits a conversation about the day's weather or outdoor plans.
+
+> 今日は秋晴れですね。  
+> Kyō wa akibare desu ne.  
+> It's a clear autumn day, isn't it?
+
+## Winter and New Year
+
+### 10. 初詣 — hatsumōde
+
+{{初詣|はつもうで|hatsumōde · first shrine or temple visit of the year}} refers to a visit made around New Year. Both shrines and Buddhist temples can be destinations.
+
+> 今年は家族と初詣に行きます。  
+> Kotoshi wa kazoku to hatsumōde ni ikimasu.  
+> This year I'm going on my first New Year visit with my family.
+
+### 11. 初日の出 — hatsuhinode
+
+{{初日の出|はつひので|hatsuhinode · first sunrise of the year}} is the first sunrise of the new year. It differs from 初詣, which is the visit to a shrine or temple.
+
+> 初日の出を見に行きました。  
+> Hatsuhinode o mi ni ikimashita.  
+> I went to see the first sunrise of the year.
+
+### 12. おせち — osechi
+
+{{おせち|おせち|osechi · New Year dishes}} refers to foods prepared or served for the New Year. Dishes and preparation vary by household and region. You may also hear おせち料理 (osechi ryōri).
+
+> お正月におせちを食べました。  
+> Oshōgatsu ni osechi o tabemashita.  
+> I ate New Year dishes during the holidays.
+
+## Try the words in conversation
+
+If someone says 梅雨入りした, they mean the rainy season has begun. If a restaurant calls something 旬, ask what ingredient is in season rather than assuming it is an autumn dish. A poster for 初詣 concerns a visit, while a notice about 初日の出 concerns sunrise.
 
 ## Sources & further reading
 
-Seasonal words are especially useful for small talk because they are specific without being intrusive. You can comment on *tsuyu*, ask whether someone likes *momiji*, or mention that a food is in season without asking about private life. Notice the response: a short agreement may be all the person wants, or it may open a longer story about family, travel, or a favorite restaurant.
-
-*Japanese-language sources — what Japanese readers read about this, not what's written for visitors.*
-
-- [季節 — Japanese Wikipedia](https://ja.wikipedia.org/wiki/%E5%AD%A3%E7%AF%80)
-- [二十四節気 — Japanese Wikipedia](https://ja.wikipedia.org/wiki/%E4%BA%8C%E5%8D%81%E5%9B%9B%E7%AF%80%E6%B0%97)
-
----
-
-*I write **Honne Japan** — honest notes on Japanese living, the real thing behind the polite face. One small, un-aesthetic idea each week: [Honne Japan on Substack →](https://honnejapan.substack.com).*
+- Japan National Tourism Organization, seasonal weather and regional differences: https://www.japan.travel/en/plan/weather/
+- Japan Meteorological Agency, rainy-season timing and variation: https://www.jma.go.jp/jma/kishou/know/faq/faq33.html
+- Japan Meteorological Agency, summer showers: https://www.jma.go.jp/jma/kids/kids/faq/a1_04.html
+- Ministry of Agriculture, Forestry and Fisheries, seasonal foods: https://www.maff.go.jp/j/syokuiku/kodomo_navi/learn/seasons1.html
+- Japan National Tourism Organization, New Year customs: https://www.japan.travel/en/uk/inspiration/japanese-new-year/
