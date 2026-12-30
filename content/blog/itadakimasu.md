@@ -1,132 +1,70 @@
 ---
 title: Itadakimasu Meaning — What the Japanese Phrase Says Before a Meal
 date: 2026-07-22
-description: Itadakimasu is built from the humble verb itadaku, "to receive." Learn what the phrase means, how people use it before meals, what varies by household, and how it differs from gochisōsama.
+updated: 2026-12-30
+description: Learn when to say itadakimasu and gochisōsama, how itadaku also means receive, and what to say when someone offers you food.
 category: Japanese Words
-vocab: いただきます|itadakimasu|"I humbly receive"; ごちそうさま|gochisōsama|"thank you for the meal"; 頂く|いただく|itadaku · to receive (humble); 感謝|かんしゃ|kansha · gratitude; 手を合わせる|てをあわせる|te o awaseru · to press palms together; 食事|しょくじ|shokuji · meal
+vocab: いただきます|itadakimasu|I will receive / eat; ごちそうさま|gochisōsama|thank you for the meal; 頂く|いただく|itadaku · to receive or eat politely; 感謝|かんしゃ|kansha · gratitude
 ---
 
-{{いただきます|itadakimasu|"I humbly receive"}} is the familiar Japanese phrase said before eating.
+{{いただきます|itadakimasu · I will receive / eat}} is said before eating. It can sound like “Let's eat” at a table, though it does not literally mean “let us.” You can say it as you begin your own meal without asking everyone else to start.
 
-English subtitles often render it as “Let’s eat” or “Bon appétit.” Those translations match the timing, but the grammar is different.
+## What the verb tells you
 
-The phrase comes from {{頂く|いただく|itadaku · to receive (humble)}}, a humble verb used when receiving something.
-
-So a close literal gloss is:
-
-> **“I humbly receive.”**
-
-That does not mean every speaker is consciously thinking the same thought each time they say it.
-
-## The grammar is clearer than the cultural origin story
-
-The humble verb *itadaku* is well established Japanese.
-
-What is harder to state cleanly is a single historical origin for the modern mealtime formula.
-
-Popular English explanations often say that *itadakimasu* “comes from Buddhism” and that it specifically thanks the life of animals and plants. Those ideas may overlap with religious or ethical interpretations, but they should not be presented as the only proven origin of the everyday expression without stronger Japanese historical evidence.
-
-The National Diet Library’s collaborative reference database points researchers toward Japanese etymological dictionaries and the *Nihon Kokugo Daijiten* when investigating the term:
-
-- 国立国会図書館レファレンス協同データベース: https://crd.ndl.go.jp/reference/entry/reference/show?asc=desc&fi=6_0+2_8+3_%E6%96%87%E7%8C%AE%E7%B4%B9%E4%BB%8B+8_21+4_%E8%A8%80%E8%91%89&id=1000076293&kg1=99&kg2=6&kg3=6&kg4=13&kg5=1&kw2=%E5%AD%A6%E7%A0%94%E3%83%91%E3%83%96%E3%83%AA%E3%83%83%E3%82%B7%E3%83%A7%E3%83%B3&kw_b=2&kw_lk1=1&kw_lk2=2&ldtl=1&mcmd=25&page=ref_view&pg=6&schup_btn=1&st=score
-
-The safe takeaway for learners is the grammatical one: the phrase uses a humble form of “receive.”
-
-## Who is it addressed to?
-
-In modern life, *itadakimasu* often functions as a meal-opening expression rather than a sentence explicitly addressed to one named person.
-
-Some people understand it as gratitude toward the cook, ingredients, producers, or the fact of receiving food. Others simply say it because it is the familiar thing to say before eating.
-
-Those interpretations can coexist. They should not be collapsed into one national belief.
-
-## Do Japanese people say it when eating alone?
-
-Some do; some do not.
-
-I sometimes hear or say it even when eating alone, and some people make the {{手を合わせる|てをあわせる|te o awaseru · to press palms together}} gesture too.
-
-That is an observation from everyday life, not a rule that “Japanese people always say it alone.”
-
-Household habits differ. People also skip the phrase, say it quietly, or use it mainly in group settings.
-
-## Is it religious?
-
-The safest answer is: **the everyday expression itself does not tell you a speaker’s religion.**
-
-A person may connect it to gratitude, religious ideas, childhood manners, school lunch routines, family habits, or nothing more than convention.
-
-So statements like “most Japanese people are not religious, but this is secretly Buddhist” turn a varied practice into a single national story.
-
-For learners, you do not need that story in order to use the phrase correctly.
-
-## How to use it
-
-Before eating:
-
-> いただきます。  
-> *Itadakimasu.*  
-> “I humbly receive / Let’s eat.”
-
-It is natural to say it shortly before you begin.
-
-A palms-together gesture is common in some settings but is not compulsory everywhere.
-
-If you are eating with others, follow the rhythm of the group rather than worrying about performing a perfect ritual.
-
-## Gochisōsama after the meal
-
-{{ごちそうさま|gochisōsama|"thank you for the meal"}} is commonly said after eating.
-
-A polite form is:
-
-> ごちそうさまでした。  
-> *Gochisōsama deshita.*  
-> “Thank you for the meal.”
-
-Popular explanations often give a colorful etymology in which *chisō* refers to “running around” to gather ingredients. Because that specific historical story is easy to repeat without checking a Japanese dictionary source, this article does not rely on it as a factual origin claim.
-
-For learners, the practical distinction is enough:
-
-- *itadakimasu* — before eating
-- *gochisōsama / gochisōsama deshita* — after eating
-
-## A useful contrast with ordinary humble Japanese
-
-*Itadaku* is not limited to meals.
-
-> お土産をいただきました。  
-> *Omiyage o itadakimashita.*  
-> “I received a gift/souvenir.”
+The verb {{頂く|いただく|itadaku · to receive or eat politely}} can mean “receive” in a humble form and can also be used for eating or drinking politely. The context tells you which sense is in play.
 
 > 先生から本をいただきました。  
-> *Sensei kara hon o itadakimashita.*  
-> “I received a book from my teacher.”
+> Sensei kara hon o itadakimashita.  
+> I received a book from my teacher.
 
-That makes the meal expression easier to understand: it uses an ordinary humble verb in a conventional mealtime formula.
+> お茶をいただきます。  
+> Ocha o itadakimasu.  
+> I'll have some tea, thank you.
 
-## What I personally like about the phrase
+At a meal, the familiar opening formula is often understood as gratitude for the food or for those who made it possible. People may say it out of habit too. The phrase alone does not tell you what a speaker believes about its historical or religious origin.
 
-For me, saying *itadakimasu* creates a small boundary between “food is in front of me” and “I start eating.”
+## At the table
 
-Sometimes I consciously feel {{感謝|かんしゃ|kansha · gratitude}}. Sometimes it is automatic.
+If someone has prepared a meal for you, wait until the group is ready if you are eating together. Then say いただきます before you start.
 
-That is my experience, not evidence that every Japanese speaker attaches the same meaning to it.
+> A: どうぞ、食べてください。  
+> Dōzo, tabete kudasai.  
+> Please, go ahead and eat.  
+> B: いただきます。  
+> Itadakimasu.  
+> Thank you, I'll start.
 
-## Vocabulary
+If you are eating alone, you may say it quietly or skip it. There is no need to find a person to address. Some people put their palms together before eating, while others do not.
 
-- {{いただきます|itadakimasu|"I humbly receive"}}
-- {{ごちそうさま|gochisōsama|"thank you for the meal"}}
-- {{頂く|いただく|itadaku · to receive (humble)}}
-- {{感謝|かんしゃ|kansha · gratitude}}
-- {{手を合わせる|てをあわせる|te o awaseru · to press palms together}}
-- {{食事|しょくじ|shokuji · meal}}
+## When someone offers a drink
 
-## Sources & further reading
+If a host asks whether you would like tea, お茶をいただきます can mean that you will have some. To decline, answer the offer directly.
 
-- 国立国会図書館レファレンス協同データベース（語源調査で参照すべき日本語辞典を案内）: https://crd.ndl.go.jp/reference/entry/reference/show?asc=desc&fi=6_0+2_8+3_%E6%96%87%E7%8C%AE%E7%B4%B9%E4%BB%8B+8_21+4_%E8%A8%80%E8%91%89&id=1000076293&kg1=99&kg2=6&kg3=6&kg4=13&kg5=1&kw2=%E5%AD%A6%E7%A0%94%E3%83%91%E3%83%96%E3%83%AA%E3%83%83%E3%82%B7%E3%83%A7%E3%83%B3&kw_b=2&kw_lk1=1&kw_lk2=2&ldtl=1&mcmd=25&page=ref_view&pg=6&schup_btn=1&st=score
-- Related hospitality vocabulary: [omotenashi](/blog/omotenashi/)
+> A: お茶、飲みますか。  
+> Ocha, nomimasu ka?  
+> Would you like some tea?  
+> B: ありがとうございます。今は大丈夫です。  
+> Arigatō gozaimasu. Ima wa daijōbu desu.  
+> Thank you. I'm fine for now.
 
----
+Here 大丈夫です can politely decline an offer. If you want the tea, お願いします is a clear answer.
 
-*I write **Honne Japan** — honest notes on Japanese living, the real thing behind the polite face. One small, un-aesthetic idea each week: [Honne Japan on Substack →](https://honnejapan.substack.com).*
+## After eating
+
+{{ごちそうさま|gochisōsama · thank you for the meal}} is commonly said after the meal. ごちそうさまでした is a polite form you can use when thanking a host or speaking to restaurant staff.
+
+> ごちそうさまでした。おいしかったです。  
+> Gochisōsama deshita. Oishikatta desu.  
+> Thank you for the meal. It was delicious.
+
+## Try the timing
+
+- Your host sets dinner down and the group is ready. Start with いただきます.
+- You have finished the meal and want to thank the person who cooked. ごちそうさまでした fits here.
+- A colleague gives you a book. 本をいただきました describes receiving it. The mealtime formula is not a substitute for a direct thank-you to your colleague.
+
+## Sources
+
+- Agency for Cultural Affairs, Japanese conversation lesson on いただく in a meal context: https://www.bunka.go.jp/seisaku/kokugo_nihongo/kyoiku/china_kikokusha/pdf/seikatsu_02/seikatsu_02_all.pdf#page=160
+- Agency for Cultural Affairs, explanation of the humble form of もらう: https://www.bunka.go.jp/seisaku/kokugo_nihongo/kokugo_shisaku/keigo/chapter2/detail.html
+- Japan Foundation, table Japanese phrasebook: https://lo.jpf.go.jp/wp-content/uploads/2026/05/homestay-phrasebook.pdf#page=49
