@@ -2,154 +2,53 @@
 title: How an Izakaya Works — Otōshi, Ordering, and What to Check Before You Sit
 date: 2026-07-29
 description: Learn what an izakaya is, how otōshi and table charges can work, useful Japanese phrases for checking fees and allergies, and what varies from one establishment to another.
+updated: 2026-12-30
 category: Real Tokyo
 vocab: 居酒屋|いざかや|izakaya · drinking place with food; お通し|おとおし|otōshi · small dish sometimes served after seating; とりあえず生|とりあえずなま|toriaezu nama · "a draft to start"; お会計|おかいけい|okaikei · the bill; 割り勘|わりかん|warikan · splitting the bill evenly; 飲み放題|のみほうだい|nomihōdai · all-you-can-drink
 ---
 
-An {{居酒屋|いざかや|izakaya · drinking place with food}} is a Japanese drinking-and-dining establishment. “Japanese pub” is a useful shortcut, but the actual format varies widely: some are large chains with tablet ordering, some are small counter shops, and some operate more like restaurants with alcohol.
+An {{居酒屋|いざかや|izakaya · a place serving drinks and food}} may take orders at the counter, on a tablet, or through a member of staff. Before you order, check whether the venue serves an {{お通し|おとおし|otōshi · a small dish served on seating}} and whether it charges a separate seating fee. The answers vary by venue.
 
-The written word is **居酒屋**:
+## At the door: ask what the charge covers
 
-- 居 — to be / stay
-- 酒 — alcohol / sake
-- 屋 — shop / establishment
+The National Consumer Affairs Center of Japan explains that an otōshi may arrive before you order and appear on the bill. It is often best to think of it as a table charge. Ask the staff when the dish arrives if you are unsure what it is.
 
-Those characters help explain the modern word, but **a character-by-character breakdown is not the same thing as a verified historical etymology**. Historical explanations differ in detail, so it is safer to separate the written meaning from claims about exactly how the business type originated.
+- お通しはいくらですか。 *Otōshi wa ikura desu ka?* “How much is the otōshi?”
+- 席料は一人いくらですか。 *Sekiryō wa hitori ikura desu ka?* “How much is the seating charge per person?”
+- お通しと席料は別ですか。 *Otōshi to sekiryō wa betsu desu ka?* “Are the otōshi and seating charge separate?”
 
-For visitors, the most important practical point is simpler: **fees, ordering systems, time limits, and otōshi rules differ by establishment.**
+The second question checks the unit. If the staff quote a price, ask whether it applies to each person or the whole table. If you would prefer to decline the dish, ask whether the charge still applies. Do not assume that declining it removes the fee.
 
-## Otōshi: the small dish you may not have ordered
+## Read a sample bill
 
-At many izakaya, a small dish called {{お通し|おとおし|otōshi · small dish sometimes served after seating}} may arrive soon after you sit down.
+Here is a fictional example for two people. The amounts illustrate the arithmetic and are not typical prices.
 
-It may be connected to a table or seating charge. The amount, whether it is served, whether it can be declined, and whether another seating fee also applies can vary by establishment.
+- お通し 2名 × 400円 = 800円 — two otōshi at ¥400 each.
+- 席料 2名 × 200円 = 400円 — a separate seating fee of ¥200 each.
+- 料理・飲み物 = 3,200円 — food and drinks.
+- 合計 = 4,400円 — total.
 
-The National Consumer Affairs Center of Japan specifically advises visitors to check charges because an otōshi may be billed even if it was not separately ordered, and there can be questions about whether another table charge applies.
+If you expected one charge, point to both lines and ask お通し代と席料は別にかかりますか。 *Otōshidai to sekiryō wa betsu ni kakarimasu ka?* “Are the otōshi and seating fee charged separately?” The example shows why asking only about the dish may leave another charge unclear.
 
-- 国民生活センター: https://www.cht.kokusen.go.jp/ja/food/post-4.html
+## Food allergies: name the ingredient before eating
 
-So avoid treating “¥300–700” or any other fixed range as a national rule. If price matters, ask before ordering.
+Tell staff the specific allergen and ask about preparation as well as ingredients. For example, えびアレルギーがあります。 *Ebi arerugī ga arimasu* means “I have a shrimp allergy.” Ask えびを調理した油や器具を使いますか。 *Ebi o chōri shita abura ya kigu o tsukaimasu ka?* “Do you use oil or utensils that have been used to prepare shrimp?”
 
-### Useful phrase: check the charge
+The Japan National Tourism Organization recommends a written Japanese card listing the ingredients to avoid and concerns about shared equipment. Show it when booking and again before ordering. If staff cannot confirm that a dish meets your needs, avoid eating it. A small dish or sauce can contain ingredients you cannot see.
 
-> お通しはいくらですか。  
-> *Otōshi wa ikura desu ka?*  
-> “How much is the otōshi?”
+## Ordering and time limits
 
-> 席料はありますか。  
-> *Sekiryō wa arimasu ka?*  
-> “Is there a table/seating charge?”
+Some venues use a tablet or QR menu. Others take orders from staff or at the counter. とりあえず生 (*Toriaezu nama*) means roughly “A draft beer to start.” You can order a nonalcoholic drink or food instead.
 
-> お通しと席料は別ですか。  
-> *Otōshi to sekiryō wa betsu desu ka?*  
-> “Are the otōshi and seating charge separate?”
+For {{飲み放題|のみほうだい|nomihōdai · all-you-can-drink}}, check the price, eligible drinks, time limit and last order before choosing the plan. Ask 飲み放題は何分ですか (*Nomihōdai wa nan-pun desu ka?*) for the duration and ラストオーダーは何時ですか (*Rasuto ōdā wa nanji desu ka?*) for the last-order time. If there is a food-course or group requirement, confirm that too.
 
-## Allergies: do not assume the dish can simply be swapped
+## Paying or questioning a charge
 
-If you have an allergy, tell the staff before eating anything you did not order.
+To ask for the bill, say お会計お願いします (*Okaikei onegaishimasu*). Staff may direct you to the register or a self-checkout. For separate payments, ask 別々に払えますか (*Betsubetsu ni haraemasu ka?*). The venue can tell you what it allows. {{割り勘|わりかん|warikan · splitting the bill}} describes sharing a bill, often equally, within the group. It does not guarantee the restaurant can take separate payments.
 
-> アレルギーがあります。これは何が入っていますか。  
-> *Arerugī ga arimasu. Kore wa nani ga haitte imasu ka?*  
-> “I have an allergy. What is in this?”
+If a dish appears that you did not order, ask staff what it is when it arrives. If a charge is unclear at checkout, request an explanation of the relevant line and keep the receipt. The [Consumer Hotline for Tourists](https://www.cht.kokusen.go.jp/en/etc/about.html) offers advice on consumer problems during a visit to Japan. It cannot compel a business to take action.
 
-> 食べられないものがあります。お通しを確認してもいいですか。  
-> *Taberarenai mono ga arimasu. Otōshi o kakunin shite mo ii desu ka?*  
-> “There are things I can’t eat. May I check what the otōshi is?”
+## Sources
 
-Do not rely on the assumption that every restaurant can replace it. Ask the specific establishment.
-
-## Ordering patterns vary
-
-Some groups order drinks first, some order food and drinks together, and many modern chains use tablets or QR menus.
-
-You may hear:
-
-> {{とりあえず生|とりあえずなま|toriaezu nama}}  
-> “A draft beer to start.”
-
-It is a familiar phrase, not a rule that everyone must order beer.
-
-Similarly, shared plates are common in many izakaya, but not every dish must be shared and not every group orders in the same rhythm.
-
-## Getting staff attention
-
-Depending on the venue, you may:
-
-- call “すみません” (*sumimasen*)
-- press a table call button
-- use a tablet
-- order at the counter
-
-A clear *sumimasen* is normal in many restaurants, but use the system the venue provides.
-
-## Nomihōdai and time limits
-
-{{飲み放題|のみほうだい|nomihōdai · all-you-can-drink}} plans often have a time limit, but the duration, last-order rule, eligible drinks, minimum group size, and food-course requirement differ.
-
-Before buying one, check:
-
-> 飲み放題は何分ですか。  
-> *Nomihōdai wa nan-pun desu ka?*  
-> “How many minutes is the all-you-can-drink plan?”
-
-> ラストオーダーは何時ですか。  
-> *Rasuto ōdā wa nanji desu ka?*  
-> “When is last order?”
-
-Do not assume a universal 90- or 120-minute rule.
-
-## Paying the bill
-
-{{お会計|おかいけい|okaikei · the bill}} is the standard word to ask for the check.
-
-> お会計お願いします。  
-> *Okaikei onegaishimasu.*  
-> “The bill, please.”
-
-Some places ask you to pay at the register; others bring the bill to the table; some use self-checkout. Follow the venue’s instructions.
-
-{{割り勘|わりかん|warikan · splitting the bill evenly}} means dividing a bill, often evenly, but groups do not always split the same way.
-
-## A practical first-visit checklist
-
-Before you settle in, check the things that can actually change your bill or experience:
-
-1. Is there an otōshi or table charge?
-2. Are they separate charges?
-3. Are there allergens in the otōshi?
-4. Is there a time limit?
-5. If using nomihōdai, when is last order?
-6. How does this venue take orders and payment?
-
-That is more reliable than assuming every izakaya follows one national script.
-
-## Where the word and visitor guidance come from
-
-JNTO and GO TOKYO both provide current visitor-oriented explanations of izakaya dining:
-
-- JNTO: https://www.japan.travel/en/guide/dinner-at-a-japanese-tavern/
-- GO TOKYO: https://www.gotokyo.org/en/story/guide/pub-grub-decoded-a-guide-to-japanese-izakaya/index.html
-
-For fee disputes and otōshi/table-charge questions, the National Consumer Affairs Center is the more useful public source:
-
-- 国民生活センター: https://www.cht.kokusen.go.jp/ja/food/post-4.html
-
-## Vocabulary
-
-- {{居酒屋|いざかや|izakaya · drinking place with food}}
-- {{お通し|おとおし|otōshi · small dish sometimes served after seating}}
-- {{とりあえず生|とりあえずなま|toriaezu nama · "a draft to start"}}
-- {{お会計|おかいけい|okaikei · the bill}}
-- {{割り勘|わりかん|warikan · splitting the bill evenly}}
-- {{飲み放題|のみほうだい|nomihōdai · all-you-can-drink}}
-
-## Sources & further reading
-
-- JNTO, izakaya dining guide: https://www.japan.travel/en/guide/dinner-at-a-japanese-tavern/
-- 国民生活センター, restaurant/otōshi charge guidance: https://www.cht.kokusen.go.jp/ja/food/post-4.html
-- GO TOKYO, izakaya guide: https://www.gotokyo.org/en/story/guide/pub-grub-decoded-a-guide-to-japanese-izakaya/index.html
-- 語源由来辞典「居酒屋」: https://gogen-yurai.jp/izakaya/
-
----
-
-*I write **Honne Japan** — honest notes on Japanese living, the real thing behind the polite face. One small, un-aesthetic idea each week: [Honne Japan on Substack →](https://honnejapan.substack.com).*
+- [National Consumer Affairs Center of Japan, unexpected otōshi charge](https://www.cht.kokusen.go.jp/en/faq/000029.html) explains why the dish may appear on the bill.
+- [Japan National Tourism Organization, gastronomy FAQ](https://www.japan.travel/en/gastronomy-tourism/faq/) covers ordering and communicating dietary needs.
