@@ -4,8 +4,8 @@
   "description": "Understand acrysta and ac-key listings: bases, connector holes, hardware, included parts and measurements to check before buying Japanese character goods.",
   "category": "Choosing goods",
   "date": "2026-10-21",
-  "updated": "2026-10-21",
-  "answer": "An acrylic stand is intended to stand on a base; an acrylic keychain is intended to hang from hardware. Some products support both uses, but do not assume a stand includes a chain or that a keychain comes with a matching base.",
+  "updated": "2026-12-31",
+  "answer": "An acrylic stand (アクスタ) is sold for display with a base; an acrylic keychain (アクキー) is for hanging. Before buying, check whether the base or hanging connector is included, then measure the assembled depth for a shelf or the full hanging length for a bag. A convertible product is an exception, not a guarantee.",
   "sections": [
     {
       "id": "names",
@@ -46,7 +46,8 @@
       "id": "example",
       "title": "A convertible product is a specific design",
       "paragraphs": [
-        "ACCEA’s acrylic-stand service offers a base and an optional ball chain, allowing that product design to work as a hanging item too. Its keychain service separately lists attachment options. These are examples of why you should inspect the item configuration rather than infer everything from “acrylic.” They do not establish interchangeability across makers."
+        "ACCEA’s acrylic-stand service offers a base and an optional ball chain, allowing that product design to work as a hanging item too. Its keychain service separately lists attachment options. These are examples of why you should inspect the item configuration rather than infer everything from “acrylic.” They do not establish interchangeability across makers.",
+        "ACCEA’s full-colour acrylic keychain service uses 3 mm acrylic and provides hardware options with different dimensions: a silver clasp about 50 mm long (inner head diameter about 14 mm) or a gold clasp about 55 mm long (inner head diameter about 18 mm); a looped ball chain about 70 mm long is another option. The manufacturer’s stand service lists the ball chain separately as an optional add-on. A connector’s overall length, inner diameter and actual gate opening are different dimensions; the diameter alone does not prove the clasp will pass through your bag loop."
       ],
       "sources": [
         "stand",
@@ -58,13 +59,19 @@
       "title": "Read the included-parts line",
       "paragraphs": [
         "Look for a complete photograph or parts list. Check whether the listing sells one character piece, the base alone, a replacement part or a full set. If several characters appear in an example display, find the quantity stated in the actual offer.",
-        "For a stand, the tab on the character piece must match the base slot. A spare base that looks similar in a photograph may have a different slot width or thickness. For a keychain, check that the attachment is included and that there is a usable connection point. Neither use can be established by the front illustration alone."
+        "For a stand, the tab on the character piece must match the base slot. A spare base that looks similar in a photograph may have a different slot width or thickness. For a keychain, check that the attachment is included and that there is a usable connection point. Neither use can be established by the front illustration alone.",
+        "Recheck the maker’s latest specification when a preorder uses an older product photo. Good Smile’s June 18, 2026 notice for Hatsune Miku 漢宮秋月 Ver. changed the listed height from 23 cm to 20 cm while retaining width 12.5 cm. This was a specific past product alteration, not a current cancellation offer. A display case selected from the old height may not match the shipped version."
+      ],
+      "sources": [
+        "miku-update"
       ]
     },
     {
       "id": "measure",
       "title": "Compare the dimensions that matter",
-      "paragraphs": [],
+      "paragraphs": [
+        "Here are two actual manufacturer listings showing why the word “size” is not enough. Good Smile’s Hiroyuki Imaishi designer acrylic stands list a body of about 183 × 133 mm and a separate base of about 182 × 40 mm. The Cardcaptor Sakura clear-card assembly stand instead lists approximately 12.5 × 10 × 15.5 cm after assembly and includes a small separate base for Sakura. In a 90 mm-deep display shelf, a 100 mm assembled dimension is a warning: confirm which dimension is depth before buying, rather than assuming the size of the flat artwork is the footprint."
+      ],
       "table": [
         [
           "Your intended use",
@@ -85,7 +92,15 @@
         [
           "Carrying several stands",
           "Each piece and base separately; how they will be kept from rubbing"
+        ],
+        [
+          "A 70 mm character piece plus a 50 mm clasp",
+          "Rough upper envelope of 120 mm when aligned end to end; actual overlap and hole location change the total"
         ]
+      ],
+      "sources": [
+        "imaishi",
+        "sakura"
       ]
     },
     {
@@ -100,7 +115,8 @@
       "id": "question",
       "title": "A useful question to send a seller",
       "paragraphs": [
-        "Instead of asking only “Is this an acrysta?”, ask for the exact included parts and assembled dimensions: “Does this item include the base and hanging hardware, and what are the body and base measurements?” That turns an abbreviation into information you can use to make a purchase decision."
+        "Instead of asking only “Is this an acrysta?”, ask for the exact included parts and assembled dimensions: “Does this item include the base and hanging hardware, and what are the body and base measurements?” That turns an abbreviation into information you can use to make a purchase decision.",
+        "For a Japanese listing, ask 「台座と金具は付属しますか？ 組み立て後の高さ・幅・奥行きは何cmですか？」 (Are the base and metal fittings included? What are the assembled height, width and depth?). If it is a secondhand stand with only the flat character piece pictured, ask for a photograph of the actual base and slot instead of relying on a generic product image."
       ]
     }
   ],
@@ -114,6 +130,21 @@
       "id": "keychain",
       "title": "ACCEA: acrylic keychains",
       "url": "https://www.accea.co.jp/novelty/keychain/"
+    },
+    {
+      "id": "imaishi",
+      "title": "Good Smile: Hiroyuki Imaishi designer acrylic stands, separate body and base dimensions",
+      "url": "https://www.goodsmile.com/ja/product/8767"
+    },
+    {
+      "id": "sakura",
+      "title": "Good Smile: Cardcaptor Sakura Clear Card assembly stand, assembled dimensions",
+      "url": "https://www.goodsmile.com/ja/product/11384"
+    },
+    {
+      "id": "miku-update",
+      "title": "Good Smile notice, June 18 2026: Hatsune Miku acrylic stand dimensional change",
+      "url": "https://www.goodsmile.com/ja/news/6909"
     }
   ],
   "related": [
