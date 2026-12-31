@@ -1,15 +1,13 @@
 ---
 title: Japanese Business Manners: Meeting Greetings and Otsukaresama Meaning
 date: 2026-08-20
-updated: 2026-12-27
+updated: 2026-12-31
 description: Japanese business greetings explained with otsukaresama meaning and replies, plus introductions, business cards and meeting etiquette.
 category: Culture & Communication
 vocab: 名刺|めいし|meishi · business card; 取引先|とりひきさき|torihikisaki · business partner; 会議|かいぎ|kaigi · meeting; お世話になっております|おせわになっております|osewa ni natte orimasu · thank you for your continued support; 失礼します|しつれいします|shitsurei shimasu · excuse me; 確認|かくにん|kakunin · confirmation
 ---
 
-*Japanese business manners are choreography for reducing uncertainty.*
-
-You do not need to imitate every bow. You do need to show that you understand the relationship and the other person’s time. In a first meeting, a calm greeting and a carefully handled {{名刺|めいし|meishi · business card}} do more work than elaborate gestures.
+Choose the greeting by the relationship, not by the English word “hello.” For a first external meeting use はじめまして and introduce yourself; for an established business contact use お世話になっております; for a familiar coworker use お疲れさまです where that is the local custom. When a meeting changes from social greeting to a request, state the action and deadline plainly. Below is a short meeting and email you can adapt.
 
 ## The opening phrase
 
@@ -25,6 +23,18 @@ After *hajimemashite* and your name, use *yoroshiku onegaishimasu*. If you alrea
 
 The National Institute for Japanese Language and Linguistics notes that *otsukaresama* has become a common workplace greeting, while the acceptability of greetings depends on the situation. It also distinguishes *gokurousama*, which can sound like an acknowledgment from a superior to a subordinate. Avoid treating either expression as a universal rule about rank.
 
+## A visit from start to finish
+
+This is an original practice dialogue, not a rule that every Japanese company follows. You have an appointment at another company and need a reply about a draft by Friday.
+
+- At reception: 「お世話になっております。10時に打ち合わせの予定です。」 — Hello; I have a meeting scheduled at ten. Use this with a company you already deal with.
+- At your first introduction: 「はじめまして。よろしくお願いいたします。」 — Pleased to meet you. I look forward to working with you. Say your own company and name before the second sentence.
+- During the meeting: 「金曜日までにご確認いただけますか。」 — Could you check this by Friday?
+- If the other person says 「金曜日までに確認します」, they have offered to check it, not necessarily to send you a reply. Before leaving, clarify 「金曜日までにご返信もいただけますか。」 — Could I also have your reply by Friday?
+- Closing: 「本日はありがとうございました。失礼いたします。」 — Thank you for today. Excuse me.
+
+If you are meeting someone internally instead, use お疲れさまです as appropriate to your own team. Keep the action and deadline unchanged.
+
 ## Business cards
 
 Offer your card with both hands, Japanese side facing the recipient if appropriate. Receive theirs with both hands, look at the name, and place it neatly on the table. Do not write on it during the meeting or stuff it into a pocket immediately. In a casual international meeting, these rules soften; attention and respect remain the point.
@@ -37,14 +47,22 @@ The guest is often offered the more comfortable or farther seat, but follow the 
 
 Formal language can hide uncertainty. If you do not understand a deadline or decision, ask for {{確認|かくにん|kakunin · confirmation}}: *mou ichido kakunin shite mo ii desu ka?* Clear questions prevent more trouble than smiling through a meeting.
 
-## Email phrases that travel into meetings
+## Send the follow-up with the right request
 
-Japanese business communication relies on set openings and closings. *Osewa ni natte orimasu* begins many messages to an existing contact. *Gohenshin no hodo onegaishimasu* requests a reply. Add *kinyoubi made ni* (“by Friday”) to specify a deadline. *Go-kakunin kudasai* asks the recipient to check something. These formulas can sound stiff when translated, but they make the relationship explicit and reduce ambiguity.
+An original example for the established outside contact after the meeting:
 
-When a meeting ends, *honjitsu wa arigatou gozaimashita* means “thank you for today,” and *shitsurei itashimasu* marks your departure in a more formal register. You do not need to produce every phrase perfectly. Recognizing them helps you hear where the conversation is moving: greeting, request, confirmation, and closing. That structure is the real etiquette underneath the vocabulary.
+- Subject: 資料のご確認のお願い (Request to review the materials)
+- お世話になっております。本日はありがとうございました。 (Thank you for your continued support, and for today.)
+- 資料をご確認いただけますか。金曜日までにご返信いただけると助かります。 (Could you check the materials? A reply by Friday would be helpful.)
+- どうぞよろしくお願いいたします。 (Thank you in advance.)
+
+Change the request to match what you need. ご確認ください alone asks the recipient to check, while ご返信ください asks them to reply. If Friday is a firm production deadline, use an exact date and time instead of leaving it implied. This makes a bigger practical difference than adding another honorific.
+
+For phone calls, the Japan Foundation’s Irodori workplace lesson also teaches a polite closing with 失礼します. Listen to the other person finish before closing; use the phone procedures your workplace specifies.
 
 ## Sources & further reading
 
+- [Japan Foundation Irodori, Lesson 17: workplace explanations](https://www.irodori.jpf.go.jp/assets/data/pre-intermediate/pdf/ZZ_L17.pdf) includes workplace phone etiquette and a closing expression.
 - [National Institute for Japanese Language and Linguistics: お疲れさまです](https://kotoba.ninjal.ac.jp/mado/27/27-05/) discusses workplace usage and the distinction from ご苦労さま. Its survey example is from 1998 and does not establish present-day rates.
 
 For learners, the best business-manner exercise is to write one short message and identify its function: greeting, request, deadline, or closing. Do not translate every formula literally. Ask what the phrase is doing to the relationship. Once that purpose is clear, the polite wording becomes easier to remember and less likely to sound like a copied template.
