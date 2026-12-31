@@ -4,7 +4,7 @@
   "description": "Read Japanese fan-goods order labels: yoyaku, juchū seisan, toriyose, stock and bonuses. Use a checklist for dates, selection and seller-specific terms.",
   "category": "Buying goods",
   "date": "2026-10-21",
-  "updated": "2026-10-21",
+  "updated": "2026-12-31",
   "answer": "A preorder, a made-to-order item and an item being sourced from a supplier describe different order situations. Separate the order deadline from the expected release and shipment dates, then check the rules of the shop taking your payment.",
   "sections": [
     {
@@ -97,9 +97,19 @@
     },
     {
       "id": "mixed",
-      "title": "Check what happens to a mixed order",
+      "title": "Read a mixed preorder before you pay",
       "paragraphs": [
-        "If you combine an in-stock item with a preorder, inspect the shop’s shipment grouping and payment rules before assuming the available item leaves immediately. The labels describe products; your order’s dispatch arrangement is a separate question. Save the confirmation and return to the seller’s current support information if a schedule changes."
+        "Imagine that a keychain is in stock, one preorder closes on January 20 and is listed for March release, and another preorder is listed for May. January 20 is not the shipment date. March and May are release windows, not guaranteed arrival dates. If you need the keychain for a February event, do not infer that the order containing the March product will arrive in February.",
+        "The Good Smile official shop’s shipping guide says preorders with different release periods placed together are sent in sequence rather than all being held for one delivery. Its support page directs buyers to the product’s expected dispatch month and dispatch calendar once a date is confirmed. For Japanese-language pages, look for 出荷予定月 or 発送予定 rather than relying on the reservation deadline. This is a policy of the official shop, not every seller.",
+        "Animate’s delivery guidance describes its own conditions for combined and split shipments, including timing and product restrictions. Look at 別梱包 (separate packages) and whether shipping is calculated per parcel. Do not assume that meeting a cart total means every parcel gets free shipping.",
+        "When the deadline has passed, Good Smile’s support page says the official shop cannot take that reservation once the window has ended. A partner seller may have stock, or some offers may later reopen for a second ordering period (二次受注). Neither is guaranteed; check that seller’s actual listing instead of paying on the assumption that the order can be reopened."
+      ],
+      "sources": [
+        "order",
+        "shipping",
+        "dispatch",
+        "animate-combine",
+        "window"
       ]
     }
   ],
@@ -113,6 +123,26 @@
       "id": "box",
       "title": "Good Smile: K-ON! trading plush strap BOX listing",
       "url": "https://www.goodsmile.com/ja/product/1145608/けいおん+ふわ雨シリーズ+トレーディングぬいぐるみストラップ+BOX（全5種）"
+    },
+    {
+      "id": "shipping",
+      "title": "Good Smile official shop: delivery and shipping",
+      "url": "https://www.goodsmile.com/ja/usersguide04"
+    },
+    {
+      "id": "dispatch",
+      "title": "Good Smile support: reservation dispatch timing",
+      "url": "https://support.goodsmile.com/hc/ja/articles/4415021203225"
+    },
+    {
+      "id": "animate-combine",
+      "title": "Animate: combined delivery and shipping conditions",
+      "url": "https://animate-onlineshop.jp/corner/corner.php?corner_id=887"
+    },
+    {
+      "id": "window",
+      "title": "Good Smile support: buying after reservation period",
+      "url": "https://support.goodsmile.com/hc/ja/articles/15677563680665"
     }
   ],
   "related": [

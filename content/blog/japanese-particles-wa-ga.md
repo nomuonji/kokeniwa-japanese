@@ -1,7 +1,7 @@
 ---
 title: Wa vs Ga: Japanese は and が with Examples and Practice
 date: 2026-08-20
-updated: 2026-10-21
+updated: 2026-12-31
 description: Learn wa vs ga through short Japanese dialogues, English translations and five practice questions. See topic, focus, contrast and the pattern with suki.
 category: Japanese Words
 vocab: 助詞|じょし|joshi · particle; 話題|わだい|wadai · topic; 主語|しゅご|shugo · grammatical subject; 好き|すき|suki · liked / like; 分かる|わかる|wakaru · to understand; 違い|ちがい|chigai · difference
@@ -27,11 +27,27 @@ You can also say 寿司は好きです (*sushi wa suki desu*), “Sushi, I do li
 
 が often introduces a new answer: *dare ga kimashita ka?* (“Who came?”) — *Tanaka-san ga kimashita* (“Tanaka came”). は can create contrast: *watashi wa ikimasu ga, kare wa ikimasen* (“I will go, but he will not”). The “spotlight” metaphor keeps these uses connected.
 
-## A listening shortcut
+## Is something there, or where is it? A two-question test
 
-When you hear は, imagine a camera opening on a scene: “speaking of this…” When you hear が, notice what the speaker is selecting inside that scene. In *ame ga futteimasu*, rain is the new fact. In *ame wa futteimasu ga, yuki wa futteimasen*, rain is now the established topic and snow is contrasted with it. This is why translating every は as “as for” sounds unnatural; the particle is managing attention, not adding a fixed English word.
+When looking for something at a station or in a shop, the same object and the same location can appear in two different sentence patterns. The question changes which part you are filling in. The Japan Foundation's [Irodori Starter Lesson 8 grammar notes](https://www.irodori.jpf.go.jp/assets/data/starter/pdf/X_L08.pdf#page=22) distinguish describing what is in a place from locating something already identified. These are new examples for this guide, not quotations from the lesson.
 
-Questions also make the pattern clearer. *Nani ga suki desu ka?* asks which thing is liked, so the answer is *sushi ga suki desu*. Once sushi is the topic, *sushi wa oishii desu* says “as for sushi, it is delicious,” perhaps contrasting it with another dish. Neither particle is a universal replacement for English “is.” Follow the flow of information and the choice starts to feel less mysterious.
+**1. Asking what is there**
+
+- 受付に何がありますか。(*Uketsuke ni nani ga arimasu ka?*) — What's at reception?
+- 受付に地図があります。(*Uketsuke ni chizu ga arimasu.*) — There's a map at reception.
+
+Here が introduces the thing present.
+
+**2. Asking where a known thing is**
+
+- 地図はどこにありますか。(*Chizu wa doko ni arimasu ka?*) — Where's the map?
+- 地図は受付にあります。(*Chizu wa uketsuke ni arimasu.*) — The map is at reception.
+
+Here は sets the map as the topic; the answer supplies its location.
+
+You can leave out 地図は and answer 受付にあります, if everyone knows which map you mean. The same choice works with people using います rather than あります: a friend asks who is at the entrance, or asks where the staff member is.
+
+Here is a short transfer exercise: you have not mentioned a cat before, and then you tell your listener about it again. Say 公園に猫がいました (*Kōen ni neko ga imashita*, “There was a cat in the park”), followed by その猫は寝ていました (*Sono neko wa nete imashita*, “The cat was sleeping”). The first introduces the cat; the second makes it the topic. That is a common pattern, not a rule that が can never refer back to an already mentioned object.
 
 ## Compare the question before choosing the particle
 
