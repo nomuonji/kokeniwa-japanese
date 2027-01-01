@@ -376,7 +376,7 @@ def render_anime_book(cfg):
     <ul>
       <li>250 entries in 25 themed chapters</li>
       <li>Four practical sections: dialogue, production, story, and fandom</li>
-      <li>Clear Casual, Rude, Fandom, and Recognition-only usage labels</li>
+      <li>Five usage labels: Safe, Casual, Rude, Fandom, and Recognition-only</li>
       <li>An expanded, Anki-ready purchaser CSV</li>
     </ul>
     <p class="book-actions">{_draft_purchase(ANIME_BOOK)}
@@ -384,10 +384,15 @@ def render_anime_book(cfg):
     </p>
   </div>
 </div>
-<h2>Free sample</h2>
-<p>The existing flashcard set provides all 250 headwords with short examples. The book adds
-chapter order, context, register, usage guidance, and review checks.</p>
-<p><a class="follow-btn" href="/vocab/anime/">Open the anime and manga flashcards</a></p>
+<h2>Choose a useful next step</h2>
+<p>If you need a quick meaning or short example, the free flashcards already cover all 250
+headwords. For a more structured study file, check the current listing for the exact edition
+and included fields before deciding.</p>
+<h2>Try a register check</h2>
+<p><strong>待て！</strong> is a blunt command that can sound urgent or authoritative in a fictional
+scene. <strong>少し待ってください。</strong> is a polite request for an ordinary interaction.
+The wording changes the relationship, not just the level of formality.</p>
+<p><a class="follow-btn" href="/vocab/anime/">Open the free anime and manga flashcards</a></p>
 """
     return layout.page(
         cfg, title=f"{ANIME_BOOK['title']} — Kokeniwa Japanese",
@@ -413,19 +418,26 @@ def render_collocations_book(cfg):
     <p>Knowing individual words is not enough: natural Japanese depends on the words and particles
 that normally occur together. This workbook turns those pairings into a chapter-by-chapter practice set.</p>
     <ul>
-      <li>500 candidates in 10 chapters of 50</li>
+      <li>500 source entries across 10 chapters of 50</li>
       <li>Pairings organized by level, topic, and particle</li>
-      <li>Examples drawn from the site's existing learning corpus</li>
-      <li>A public 50-item sample and expanded purchaser CSV</li>
+      <li>A public sample with five entries from each chapter</li>
+      <li>An expanded, Anki-ready purchaser CSV</li>
     </ul>
     <p class="book-actions">{_draft_purchase(COLLOCATIONS_BOOK)}
       <a class="book-sitelink" href="{COLLOCATIONS_SAMPLE_PATH}">Read the 50-item sample →</a>
     </p>
   </div>
 </div>
-<h2>Free sample</h2>
-<p>Preview five draft pairings from each of the ten chapters before the editorial pass.</p>
-<p><a class="follow-btn" href="{COLLOCATIONS_SAMPLE_PATH}">Open the collocation sample</a></p>
+<h2>What is in the sample?</h2>
+<p>The site has 500 source entries in ten chapters of 50, and the free sample shows five
+from each chapter. The source records are marked approved; that does not independently verify
+a retail edition or establish that its contents match this site.</p>
+<h2>Try a pairing check</h2>
+<p><strong>先生にメールで連絡した。</strong> means “I contacted my teacher by email.”
+<strong>先生からメールで連絡が来た。</strong> means “I received an email from my teacher.”
+<strong>に</strong> marks the recipient; <strong>から</strong> marks the source. The particle
+helps you tell who initiated the contact.</p>
+<p><a class="follow-btn" href="{COLLOCATIONS_SAMPLE_PATH}">Open the free collocation sample</a></p>
 """
     return layout.page(
         cfg, title=f"{COLLOCATIONS_BOOK['title']} — Kokeniwa Japanese",
@@ -481,9 +493,12 @@ def render_collocations_sample(cfg):
                         f'<div class="collocation-grid">{items}</div></section>')
     content = f"""
 <h1>50 Japanese Collocations: Free Sample</h1>
-<p class="lead">Five draft pairings from each chapter of <em>{esc(COLLOCATIONS_BOOK['title'])}</em>.</p>
-<div class="note-box"><strong>Preview status:</strong> these entries are structurally complete but await
-the same final language and evidence review as the full manuscript.</div>
+<p class="lead">Five entries from each chapter of <em>{esc(COLLOCATIONS_BOOK['title'])}</em>.</p>
+<div class="note-box"><strong>Source review status</strong>
+<p>This sample selects five entries from each of the ten chapters in the site's 500-entry source
+set. The source records are marked approved. This status does not independently verify a retail
+edition or confirm that its contents match this site.</p>
+</div>
 {''.join(sections)}
 <p><a class="follow-btn" href="{COLLOCATIONS_BOOK_PATH}">Back to the book page</a></p>
 """
