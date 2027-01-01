@@ -1,104 +1,89 @@
 ---
 title: Japanese Slang in Context: Sugoi, Yabai, Maji and Urusai
 date: 2026-08-20
-updated: 2026-12-27
+updated: 2027-01-01
 description: Learn how Japanese reactions such as sugoi, sasuga, yabai and urusai change with context. Practice choosing a response and saying chotto matte politely.
 category: Japanese Words
 vocab: やばい|やばい|yabai · dangerous / amazing; マジ|まじ|maji · seriously; めっちゃ|めっちゃ|meccha · very; ウケる|うける|ukeru · hilarious; だるい|だるい|darui · tiring; 微妙|びみょう|bimyou · questionable / so-so
 ---
 
-*Slang is not bad Japanese. It is Japanese with a social address attached.*
+A friend texts you a photo and writes 「やばい！」. Are they delighted or worried? You may not know yet. But a second message, 「これ絶対買う」 (I'm definitely buying this), points in a different direction from 「買ったら今月お金ない」 (If I buy this, I'll have no money left this month).
 
-Textbooks teach the polite layer first, which is sensible. Real conversations quickly add casual words that tell you who is speaking to whom. {{やばい|やばい|yabai · dangerous / amazing}} can describe a dangerous situation, an incredible dessert, or a deadline that is collapsing. The dictionary meaning is only the starting point.
+This guide uses original mini-conversations to help you decide what a reaction means, what remains uncertain, and what you could say next.
 
-## The flexible four
+## Yabai: the same reaction, three readings
 
-*Maji* means “seriously” or “for real.” *Maji de?* is “Really?” and *maji yabai* intensifies the reaction. {{めっちゃ|めっちゃ|meccha · very}} means “very” in casual speech: *meccha oishii* is “really delicious.” {{ウケる|うける|ukeru · hilarious}} literally relates to receiving a reaction, but in conversation it means something is funny or ridiculous.
+{{やばい|やばい|yabai · risky / amazing}} can signal trouble, delight or an unusually large degree of something. [Sanseido's dictionary commentary](https://dictionary.sanseido-publ.co.jp/column/sankok83) distinguishes these uses. Do not choose a translation from the word alone.
 
-## Words with a mood
+- A friend opens a cake box: 「やばい、こんなにおいしそうなの初めて見た！」 (Wow, I've never seen anything that looks this delicious!) The extra praise points toward delight.
+- On the station platform: 「やばい、終電行っちゃった」 (Oh no, the last train has gone.) The missed train points toward trouble.
+- A friend sees your shopping receipt: 「値段、やばくない？」 (Isn't that price crazy?) The price is the clue, but not enough to decide whether it is a surprising bargain or shockingly expensive. Ask 「高すぎるってこと？」 (You mean it's too expensive?) or 「安いってこと？」 (You mean it's cheap?).
 
-*Darui* means tired, sluggish, or annoying depending on tone. *Bimyou* — {{微妙|びみょう|bimyou · questionable / so-so}} — is a useful soft negative. If someone says *bimyou da ne* about a plan, they may be declining without saying a sharp “no.” *Mendoi* is an even more casual “what a hassle.”
+If someone sends only 「やばい！」, you can ask 「いい意味で？」 (In a good way?). That is more useful than guessing the emotion. In a more formal setting, 「大丈夫ですか？」 (Is everything okay?) fits a suspected problem; 「すばらしいですね」 (That's wonderful) fits confirmed praise.
 
-## Urusai meaning: noisy, annoying or picky?
+## Maji de, meccha and ukeru
 
-{{うるさい|うるさい|urusai · noisy / annoying}} is an everyday adjective. Its meaning shifts with what is bothering the speaker.
+*Maji* (マジ) expresses seriousness or reality in casual speech. Its grammatical position changes what it does:
 
-- *Terebi ga urusai* (テレビがうるさい) means “The TV is too loud.” The sound is the problem. A softer request is *terebi no oto o chiisaku shite moraemasu ka?* (“Could you turn down the TV?”).
-- *Ryoushin ga benkyou shiro tte urusai* (両親が勉強しろってうるさい) can mean “My parents keep nagging me to study.” Here the irritation comes from repeated demands.
-- *Aji ni urusai* (味にうるさい) describes someone who is particular about taste. It need not refer to sound at all.
+- 「明日休みだって」「マジで？」 — "Apparently we have tomorrow off." "Really?" Here *maji de?* checks a claim. A polite alternative is 「本当ですか？」.
+- 「マジで忘れてた」 — "I genuinely forgot." Here it emphasizes the statement; it is not a question.
+- 「マジで？」 after bad news may be disbelief rather than excitement. You can respond 「そうなんだ、大変だったね」 (I see, that must have been hard) rather than celebrating.
 
-Said alone as *Urusai!* to another person, it can sound like “Shut up!” or “Be quiet!” The tone and relationship matter. With a stranger or supervisor, a concrete request such as *mou sukoshi shizuka ni shite itadakemasu ka?* (“Could you be a little quieter?”) is safer.
+{{めっちゃ|めっちゃ|meccha · very}} intensifies a description: 「めっちゃ眠い」 (I'm really sleepy). {{ウケる|うける|ukeru · that's funny}} expresses amusement; 「その言い方ウケる」 means "The way you said that is funny." Saying this when someone is upset can sound dismissive. Use a sympathetic response instead.
 
-Try this context check. If a person says *ano hito wa ryouri ni urusai*, are they necessarily complaining about a loud voice? No. The particle *ni* and the topic *ryouri* point toward being particular about cooking. The speaker’s tone may still make the comment critical.
+## Bimyou and darui: how much is being rejected?
 
-## Sugoi and sasuga meaning in conversation
+{{微妙|びみょう|bimyou · subtle / not quite right}} has an ordinary sense of subtlety and a casual, less-than-positive evaluation. [The National Institute for Japanese Language and Linguistics](https://kotoba.ninjal.ac.jp/qa/yokuaru/qa-125/) describes how the latter can avoid an outright negative judgment.
 
-*Sugoi* (すごい) can mean “amazing” or “incredible.” As a reaction it may express surprise, and with a noun it can describe something intense. The surrounding sentence tells you whether the reaction is praise or concern.
+Compare:
+- 「二つの色は微妙に違う」 (The two colours are subtly different). This describes a small difference, not dislike.
+- 「この店どう？」「うーん、微妙かな。ちょっと遠いし」 (How about this shop? Hmm, not sure. It's a little far away.) The explanation tells you the obstacle. 「じゃあ、駅の近くにする？」 (Then shall we pick somewhere near the station?) answers the practical concern.
 
-- 「すごい！もう終わったの？」 (*Sugoi! Mō owatta no?*) “Wow! You’ve finished already?” The speaker is surprised by the speed.
-- 「すごい雨だね。」 (*Sugoi ame da ne.*) “That’s heavy rain.” The rain may be inconvenient. The word describes its intensity.
-- 「すごく楽しかったです。」 (*Sugoku tanoshikatta desu.*) “I had a really good time.” Here *sugoku* modifies the description.
+*Darui* (だるい) can describe feeling sluggish or a task that feels like a bother. 「朝から体がだるい」 describes physical sluggishness; 「今から出かけるの、だるいな」 expresses reluctance. If someone says the first, asking how they feel is more appropriate than treating them as lazy.
 
-*Sasuga* (さすが) often praises someone for living up to an expectation or reputation. It works best when the shared expectation is clear.
+## Urusai: a sound, repeated demands, or high standards
 
-- 「毎日練習しているんだね。さすがだね。」 (*Mainichi renshū shite irun da ne. Sasuga da ne.*) “You practice every day. That’s impressive, as expected.” The speaker knows the person has been practicing.
-- If you know nothing about the person’s skill, 「すごいですね。」 (“That’s impressive”) can express surprise without implying a prior expectation. When speaking to a supervisor, naming what you appreciated can be helpful, such as 「説明が分かりやすかったです。」 (“Your explanation was easy to follow.”)
+{{うるさい|うるさい|urusai · noisy / annoying}} is not always about sound.
 
-## Chotto matte meaning and polite alternatives
+- 「テレビがうるさい」 (The TV is too loud). The TV is the source of noise. Ask 「テレビの音、少し小さくしてもらえる？」 (Could you turn the TV down a bit?).
+- 「両親が勉強しろってうるさい」 (My parents keep nagging me to study). The repeated demand is the source of irritation.
+- 「あの人は味にうるさい」 (That person is particular about taste). The pattern X にうるさい can mean being demanding about X, not speaking loudly.
 
-*Chotto matte* (ちょっと待って) means “wait a moment” in casual speech. *Chotto* can soften a request, though tone can make the whole phrase sound urgent. In a more formal service setting, 「少々お待ちください。」 (“Please wait a moment”) is a useful option.
+「うるさい！」 addressed straight at another person can mean "Shut up!" rather than a neutral request. With a stranger when the noise is the problem, 「もう少し静かにしていただけますか？」 (Could you be a little quieter?) names what you want without the direct insult.
 
-- To a friend rushing ahead, 「ちょっと待って！」 can mean “Wait up!”
-- To a customer while you check a booking, 「少々お待ちください。確認します。」 means “Please wait a moment. I’ll check.”
+## Sugoi and sasuga: surprise or expected skill?
 
-A trailing 「ちょっと…」 after an invitation can instead suggest hesitation or a soft refusal. Ask about another time if appropriate and allow the person to decline. For replies such as *daijōbu desu*, see [Honne and Tatemae](/blog/honne-tatemae/).
+*Sugoi* (すごい) expresses intensity or an impressive reaction. Compare 「すごい雨だね」 (That's heavy rain) and 「すごい、もう終わったの？」 (Wow, you've already finished?). One need not be praise.
 
-### Practice interpreting a reaction
+*Sasuga* (さすが) often acknowledges an outcome that meets a shared expectation.
 
-Choose the most useful interpretation or response. Look for the clue in the exchange before checking the answers.
+A colleague who knows spreadsheets very well fixes a broken formula. You can say 「さすがですね」 (That's just what I'd expect from you). A colleague you have just met does the same: 「すごいですね」 (That's impressive) doesn't assume you already know their abilities. In either case, specific appreciation such as 「助かりました」 (That helped a lot) makes the reason for your praise clear.
 
-1. A friend says 「昨日からずっと作って、やっと完成した！」 (“I’ve been working on it since yesterday, and I finally finished!”) You know they are good at model making. What does 「さすがだね」 add to 「すごいね」?
-2. You hear 「すごい風だね。傘が壊れそう。」 (“What strong wind. The umbrella might break.”) Is the speaker necessarily praising the wind?
-3. A customer asks for their order status. Would 「ちょっと待って！」 or 「少々お待ちください。確認します。」 be a clearer fit for a service interaction?
+## Chotto matte and unfinished chotto
 
-### Check your answers
+「ちょっと待って」 (Wait a moment) is casual. To a friend walking ahead, it may mean "Wait up!" A service worker checking a booking can say 「少々お待ちください。確認します。」 (Please wait a moment. I'll check.)
 
-1. *Sasuga* suggests the result fits what you expected of the skilled friend. *Sugoi ne* can simply express admiration.
-2. The umbrella is at risk. Here *sugoi* emphasizes the strength of the wind, and the speaker sounds concerned.
-3. *Shōshō omachi kudasai. Kakunin shimasu* politely asks the customer to wait and explains the next step. The casual form can sound abrupt in this setting.
+An unfinished 「ちょっと…」 can do something different. If you ask 「今日、飲みに行かない？」 (Want to go for a drink today?) and hear 「今日はちょっと…」 (Today is a little difficult...), you need not demand the missing explanation. 「そっか、また今度ね」 (Okay, another time) leaves the other person room to decline. Compare 「ちょっと待って、予定確認する」 (Wait a second, I'll check my schedule) where the speaker explicitly says they are checking, not refusing. The [Japan Foundation](https://www.jpf.go.jp/j/project/japanese/teach/tsushin/language/202107.html) discusses chotto as a way to soften an utterance, not simply a quantity word. See also [Honne and Tatemae](/blog/honne-tatemae/) for other responses whose meaning depends on the interaction.
 
-## Who should use them?
+## Test the interpretation before you reply
 
-Use slang with friends of a similar age, in casual online spaces, and when quoting what you heard. Avoid it with customers, teachers, older strangers, and job interviews. Listening comprehension matters more than production: you can understand *yabai* without making it part of your own speech.
+These exchanges are invented for practice. Try to name the clue before reading the explanation.
 
-## A safer learning habit
+1. 「やばい、宿題、明日までだった！」 — Is the speaker praising the homework? **No:** the deadline points to trouble. 「まだ間に合う？」 (Can you still finish in time?) responds to the likely worry.
+2. 「この写真やばい」 — Is it good or bad? **Not enough information:** 「いい意味で？」 checks instead of assuming.
+3. 「この色は微妙に違う」 — Does the speaker dislike it? **Not necessarily:** 微妙に describes the degree of difference.
+4. 「今日はちょっと…」 after an invitation — Are they asking you to wait? **Not necessarily:** a soft refusal is possible. Let the person decline; contrast ちょっと待って with an explicit request to wait.
+5. 「料理にうるさい人」 — Is this a noisy cook? **Not necessarily:** the particle に identifies the topic of the person's high standards.
 
-Record the whole sentence, not the slang word alone. Note the speaker’s age, relationship, and emotional tone. A word that sounds friendly in a drama may be too intimate in a shop. Japanese speakers constantly adjust register; learners do not need to sound “native” by using the strongest slang available.
-
-## Positive and negative readings
-
-Context changes the direction of many slang words. *Yabai* can praise a concert or warn that a train is late; the speaker’s intonation and the surrounding noun carry the clue. *Maji* can show excitement, disbelief, or irritation. When watching a clip, write the whole line and the reaction that follows it instead of translating the word in isolation.
-
-## Texting and spoken slang
-
-Online writing often shortens words or adds repeated vowels, emoji, and punctuation. A message such as *w* or *草* signals laughter in a particular internet register, but it is not a neutral expression for every situation. Treat online forms as reading vocabulary first. In conversation, use a safer standard phrase until you have heard the slang from people in a similar relationship.
-
-## A register check before speaking
-
-Ask three questions: Am I speaking to a close friend? Is the setting private and casual? Have I heard this exact expression used by someone like me? If any answer is no, choose a neutral phrase such as *hontou desu ka* or *sugoi desu ne*. Understanding slang is useful even when producing it would be inappropriate.
+The most useful learning habit is to save the line before and after a reaction. Write down who was speaking to whom and the actual clue. For your own speech, choose casual forms only when the relationship and situation support them; online laughter such as w or 草 is likewise not a universal substitute for a friendly response.
 
 ## Sources & further reading
 
-- [Human Academy Japanese Language School](https://hajl.athuman.com/en/column/000110.html) discusses praise expressions including *sugoi* and *sasuga*.
-- [Adachi, “Sugoi! – Indexicality and stancetaking in Japanese compliments”](https://doi.org/10.1017/S0047404515000974) examines several conversational functions of *sugoi*.
-
-- [National Institute for Japanese Language and Linguistics: うるさい](https://www2.ninjal.ac.jp/dictionaries/IPALBA/pdf_dir/%E3%81%86%E3%82%8B%E3%81%95%E3%81%84.pdf) gives lexical information on the sound-related sense.
-- [Cambridge Japanese–English Dictionary: うるさい](https://dictionary.cambridge.org/ja/dictionary/japanese-english/%E3%81%86%E3%82%8B%E3%81%95%E3%81%84) also lists senses involving repeated complaints and being particular.
-
-*Japanese-language sources — what Japanese readers read about this, not what's written for visitors.*
-
-- [若者言葉 — Japanese Wikipedia](https://ja.wikipedia.org/wiki/%E8%8B%A5%E8%80%85%E8%A8%80%E8%91%89)
-- [日本語の俗語 — Japanese Wikipedia](https://ja.wikipedia.org/wiki/%E4%BF%97%E8%AA%9E)
+- [Sanseido dictionary commentary: やばい](https://dictionary.sanseido-publ.co.jp/column/sankok83) and [Shogakukan Digital Daijisen: やばい](https://kotobank.jp/word/%E3%82%84%E3%81%B0%E3%81%84-400880) distinguish lexical senses.
+- [National Institute for Japanese Language and Linguistics: 微妙](https://kotoba.ninjal.ac.jp/qa/yokuaru/qa-125/) considers the indirect negative evaluation.
+- [National Institute for Japanese Language and Linguistics: うるさい](https://www2.ninjal.ac.jp/dictionaries/IPALBA/pdf_dir/%E3%81%86%E3%82%8B%E3%81%95%E3%81%84.pdf) and [Cambridge Japanese–English Dictionary: うるさい](https://dictionary.cambridge.org/ja/dictionary/japanese-english/%E3%81%86%E3%82%8B%E3%81%95%E3%81%84) cover lexical meanings.
+- [Human Academy Japanese Language School](https://hajl.athuman.com/en/column/000110.html) and [Adachi, Sugoi!](https://doi.org/10.1017/S0047404515000974) discuss praise and interaction.
+- [Japan Foundation: requests and considerate phrasing](https://www.jpf.go.jp/j/project/japanese/teach/tsushin/language/202107.html) explores context and hedging.
 
 ---
 
