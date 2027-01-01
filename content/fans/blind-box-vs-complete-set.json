@@ -4,108 +4,200 @@
   "description": "Understand random Japanese merchandise listings. Learn why buying one of each is different from buying the same number of random packs, with an official example.",
   "category": "Buying goods",
   "date": "2026-10-21",
-  "updated": "2026-10-21",
-  "answer": "A quantity equal to the number of designs does not itself guarantee a complete set. “BOX” also needs an explicit contents statement. Read whether the exact product listing promises all designs, allows duplicates, or sells individual random items.",
+  "updated": "2027-01-01",
+  "answer": "When a listing says 全5種 (five designs), determine what one order unit contains before entering a quantity. A five-pack BOX may contain ten cards, while six figures may come with only some of the possible accessories. The seller's completeness promise, not the number in the product name, tells you what you will receive.",
   "sections": [
     {
       "id": "words",
-      "title": "Separate format from the contents promise",
-      "paragraphs": [],
+      "title": "Read three numbers, not one",
+      "paragraphs": [
+        "First find the design range (全○種), then the contents of one package (○個入 or ○枚入り), then the price and order limit for the selected sales unit. A set of cards can contain two cards of the same character, so the number of objects is not the number of characters. Look for the assortment sentence separately."
+      ],
       "table": [
         [
-          "Japanese label",
-          "What it tells you—and what to check"
-        ],
-        [
-          "ランダム",
-          "Random selection; check whether choosing a design is possible"
-        ],
-        [
-          "トレーディング",
-          "A trading product format; read the selection and assortment details"
+          "Label",
+          "What it identifies"
         ],
         [
           "全5種",
-          "Five designs in the range; not automatically five items in your order"
+          "Five kinds in the range, not five in an order"
+        ],
+        [
+          "2枚入り",
+          "Two cards or flat items in the specified pack"
+        ],
+        [
+          "6個入",
+          "Six pieces in the specified sales unit"
+        ],
+        [
+          "ランダム / トレーディング",
+          "Random or collectible assortment; check selection conditions"
         ],
         [
           "単品 / バラ",
-          "An individual unit; check its selection rule"
+          "Individual sale, which may have more than one physical object"
         ],
         [
-          "BOX",
-          "A boxed sales unit; check the number and assortment inside"
+          "BOX / 全種セット",
+          "A specific boxed or complete-set product; check which range is covered"
         ],
         [
-          "コンプリート / 全種セット",
-          "A complete-set claim; check which designs it explicitly includes"
+          "おひとり様3個まで",
+          "A maximum of three sales units per person, not necessarily three physical pieces"
         ]
       ]
     },
     {
       "id": "worked",
-      "title": "Worked example: singles are not the same as the BOX",
+      "title": "Worked checkout: two items can mean four cards",
       "paragraphs": [
-        "Good Smile’s K-ON! Fuwame trading plush strap listing distinguishes a five-design BOX from individual random purchases. It explicitly says one BOX completes the range, while purchasing five individual units is not supplied as the BOX. In this particular listing, the complete-set promise belongs to the specified BOX product.",
-        "Use that example to read other listings, not as a rule for every Good Smile product or every brand. The page was checked on October 21, 2026; its displayed preorder period was earlier in 2026. It is an explanation of wording, not a current stock recommendation."
+        "The K-ON! Fuwame photo-style card pages distinguish the ¥550 random pack from the ¥2,750 BOX. Each pack contains two cards of the same character; one BOX completes five character sets. If the quantity in a cart is 2 on the ¥550 product, the subtotal is ¥1,100 and four cards are expected, but there is no promise of two different characters. The BOX quantity 1 instead represents five packs and ten cards, with one pair for each character.",
+        "The official plush strap pages use the same distinction: an individual strap costs ¥1,650 and is random, while the ¥8,250 BOX includes all five designs. Five singles would cost the same as one BOX on paper, but the official single-item page lists a three-unit purchase limit, so that hypothetical basket also exceeds the stated limit. It would not be a complete-set purchase anyway.",
+        "The amounts below are the displayed product prices, before delivery, proxy charges or other fees. Listings were checked on January 1, 2027 as historical examples of wording and arithmetic, not a stock check."
+      ],
+      "table": [
+        [
+          "Exact selected product + quantity",
+          "Merchandise subtotal",
+          "Contents promise"
+        ],
+        [
+          "Card random pack × 2",
+          "¥550 × 2 = ¥1,100",
+          "4 cards, 2 random character pairs"
+        ],
+        [
+          "Card BOX × 1",
+          "¥2,750",
+          "5 pairs (10 cards); all 5 characters"
+        ],
+        [
+          "Plush random unit × 3",
+          "¥1,650 × 3 = ¥4,950",
+          "3 straps; duplicates possible"
+        ],
+        [
+          "Plush BOX × 1",
+          "¥8,250",
+          "5 straps; all 5 designs"
+        ]
       ],
       "sources": [
-        "box"
+        "card-box",
+        "card-single",
+        "box",
+        "plush-single"
+      ]
+    },
+    {
+      "id": "partial",
+      "title": "Which part of a BOX is complete?",
+      "paragraphs": [
+        "Good Smile's Snow Miku Color Nendoroid Surprise BOX contains six character figures. Its product description promises all six characters but not all eighteen possible surprise parts; the figure and part are paired randomly. A photo showing a particular combination therefore does not guarantee that combination in your BOX. A store-specific bonus is a separate promise.",
+        "Two contrasting listings show why a BOX in itself proves nothing. AmiAmi's Idolmaster Million Live Series C badge BOX has thirteen units from thirteen designs, but carries an incompleteness warning. Bandai's 2017 CONVERGE KAMEN RIDER 6 catalog explicitly promises all ten figure designs, including its secret versions, in one ten-unit box."
+      ],
+      "table": [
+        [
+          "Range you want",
+          "Guarantee to look for"
+        ],
+        [
+          "Six Snow Miku figures",
+          "All six characters in the specified BOX"
+        ],
+        [
+          "All eighteen possible surprise parts",
+          "Not guaranteed in the Snow Miku BOX"
+        ],
+        [
+          "Every badge in a thirteen-design range",
+          "Not guaranteed in the AmiAmi example"
+        ],
+        [
+          "Secret figure designs",
+          "Explicitly included in the Bandai example"
+        ]
+      ],
+      "sources": [
+        "snow-miku",
+        "amiami-no-complete",
+        "bandai-secret"
       ]
     },
     {
       "id": "decision",
-      "title": "Choose the purchase format for your actual goal",
-      "paragraphs": [],
+      "title": "A short Japanese message for a proxy or seller",
+      "paragraphs": [
+        "If you need all five characters, send the original URL of the BOX and write: 「単品ではなく、全5種が揃うBOXを1点希望です。1BOXは何パック入りですか？」 (I mean one BOX that completes all five kinds, not singles. How many packs does the BOX contain?). If you need a random accessory as well, ask separately: 「本体と付属品はそれぞれ全種類揃いますか？」 (Will I get every type of main item and accessory respectively?). These are our own examples, not promises made by the seller.",
+        "Write the unit, contents and guaranteed assortment on your order note. If a seller cannot confirm all three, do not assume that purchasing more random units solves the uncertainty."
+      ],
       "table": [
         [
-          "Your goal",
-          "Evidence you need"
+          "Your actual goal",
+          "What should be clear before checkout"
         ],
         [
-          "One specific character",
-          "A selectable-design listing or a clearly identified individual item"
+          "One particular character",
+          "A selectable or identified item, not a random pack"
         ],
         [
-          "Any surprise from the range",
-          "The random unit’s quantity and possible contents"
+          "All characters",
+          "Exact BOX or set and explicit character guarantee"
         ],
         [
-          "Every regular design",
-          "An explicit complete-assortment promise for the exact set or BOX"
-        ],
-        [
-          "A secret or bonus design too",
-          "A statement that it is included; the regular-set promise may not cover it"
+          "All extras or a secret version",
+          "Separate inclusion statement that mentions those items"
         ]
       ]
     },
     {
-      "id": "odds",
-      "title": "Do not invent odds from the design count",
+      "id": "after-delivery",
+      "title": "Check whether the order actually differs from the listing",
       "paragraphs": [
-        "“Five designs” does not prove equal probabilities, independent draws or a particular carton arrangement. Without those conditions, a probability calculator would create false precision. Even when a seller promises a complete BOX, it does not follow that five loose units have that property.",
-        "If duplicates would leave you disappointed, decide the acceptable purchase format before choosing a quantity. Read resale or second-hand listings separately: an opened assortment, an empty BOX and a manufacturer-sealed BOX are materially different offers."
-      ]
-    },
-    {
-      "id": "check",
-      "title": "Before checkout",
-      "paragraphs": [],
-      "items": [
-        "Confirm whether your selected variant is a single unit or a BOX.",
-        "Check items per order, designs in the range and any explicit assortment promise separately.",
-        "Check whether extras shown in the photo are included in this sales unit.",
-        "Save the product description and order confirmation so you can identify exactly what you purchased.",
-        "If the assortment statement is unclear, ask the seller before ordering rather than interpreting the range count as a guarantee."
+        "If a six-figure BOX arrives with a duplicate character and a character absent, that conflicts with the Snow Miku figure promise. If the six characters are present but one of the possible surprise parts is missing, that alone is not a broken guarantee. Keep the exact listing, seller receipt and a photo of all items together before contacting the seller. For opened resale boxes, verify the individual seller's description instead of assuming the manufacturer's sealed-box promise still applies.",
+        "No probability calculation follows simply from 全5種. Equal odds, independent draws and the particular carton allocation are separate assumptions. A product count and an explicit guarantee are much more useful than a guessed probability when you are comparing two purchase formats."
+      ],
+      "sources": [
+        "snow-miku"
       ]
     }
   ],
   "sources": [
     {
       "id": "box",
-      "title": "Good Smile: K-ON! trading plush strap BOX listing",
+      "title": "Good Smile: K-ON! plush strap BOX",
       "url": "https://www.goodsmile.com/ja/product/1145608/けいおん+ふわ雨シリーズ+トレーディングぬいぐるみストラップ+BOX（全5種）"
+    },
+    {
+      "id": "plush-single",
+      "title": "Good Smile: K-ON! plush strap random single",
+      "url": "https://www.goodsmile.com/ja/product/1145220"
+    },
+    {
+      "id": "card-box",
+      "title": "Good Smile: K-ON! photo-style card BOX (five pairs)",
+      "url": "https://www.goodsmile.com/ja/product/1145606"
+    },
+    {
+      "id": "card-single",
+      "title": "Good Smile: K-ON! photo-style card random pack (two cards)",
+      "url": "https://www.goodsmile.com/ja/product/1145218"
+    },
+    {
+      "id": "snow-miku",
+      "title": "Good Smile: Snow Miku Color BOX",
+      "url": "https://www.goodsmile.com/ja/product/1148080"
+    },
+    {
+      "id": "amiami-no-complete",
+      "title": "AmiAmi: Idolmaster Series C badge BOX",
+      "url": "https://www.amiami.jp/top/detail/detail?gcode=GOODS-04364403"
+    },
+    {
+      "id": "bandai-secret",
+      "title": "Bandai: CONVERGE KAMEN RIDER 6 product catalog",
+      "url": "https://www.bandai.co.jp/catalog/item.php?jan_cd=4549660158653000"
     }
   ],
   "related": [
