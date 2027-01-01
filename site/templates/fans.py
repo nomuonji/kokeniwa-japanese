@@ -58,7 +58,11 @@ def render_index(cfg, guides):
 <a href="/fans/ita-bag-inserts/">Fit an insert into a bag I own →</a>
 <a href="/fans/ita-bag-sizes/">Plan a bag around my badges →</a>
 <a href="/fans/blind-box-vs-complete-set/">Work out what comes in a BOX →</a>
-<a href="/fans/japanese-preorder-labels/">Read a Japanese preorder listing →</a></nav>'''
+<a href="/fans/japanese-preorder-labels/">Read a Japanese preorder listing →</a>
+<a href="/fans/can-badge-sizes/">Choose a can-badge cover that fits →</a>
+<a href="/fans/cheki-photo-sizes/">Choose a sleeve for a Cheki or fan photo →</a>
+<a href="/fans/acrylic-stand-vs-keychain/">Check acrylic stand vs keychain parts →</a>
+<a href="/fans/japanese-concert-seat-types/">Understand a Japanese concert seat label →</a></nav>'''
     content += ''.join(groups)
     content += '''<aside class="fan-method"><h2>How these guides are made</h2><p>We use manufacturer specifications and official shop or event guidance, linked beside the relevant information. Product examples illustrate how to read a listing; they are not hands-on reviews or stock recommendations. Our diagrams and calculations explain their assumptions.</p><p>Each guide includes a source-check date. Check the current seller or organiser page before ordering: specifications, availability and event conditions can change.</p></aside></div>'''
     data = {'@context':'https://schema.org','@type':'CollectionPage','name':'Japanese fandom & fan goods guides','url':cfg['base_url']+'/fans/','inLanguage':'en','hasPart':[{'@type':'Article','headline':g['title'],'url':cfg['base_url']+url(g)} for g in guides]}
