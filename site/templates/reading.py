@@ -8,6 +8,7 @@ import re
 from lib import config
 from lib.reading_topics import TOPICS
 from lib import reading_category_practice
+from lib.reading_workbook import reading_workbook_link
 from lib.render import esc
 from templates import layout
 
@@ -59,6 +60,11 @@ def render_index(cfg, problems):
 <p>Choose a category you already know a little about. Read one sentence before opening the answer. Notice whether you got stuck on a word, a grammar pattern, or how the ideas fit together. Compare your reading with the English answer, then try reading the Japanese sentence again.</p>
 <p>If you can recognise words but cannot follow a longer passage, try the <a href="/reading/articles/">free annotated readings</a> instead. Use the notes to resolve the specific difficulty before adding more study materials.</p>
 <p><a class="follow-btn" href="{problem_url(problems[0])}">Try the first sentence →</a></p>
+<section class="note-box" aria-label="Reading workbook">
+<h2>Continue with the reading workbook</h2>
+<p>For detailed grammar and nuance explanations, explore the Kindle edition.</p>
+<p>{reading_workbook_link()} · <a href="/books/#book-reading">Book details →</a></p>
+</section>
 <h2>Browse by category</h2>{_category_chips(problems)}<h2>All questions</h2>{_list_items(problems)}'''
     return layout.page(cfg, title="Japanese Reading Training", description=f"Japanese reading practice: {len(problems)} sentences with English answers.", path="/reading/", content=content, og_image="reading", breadcrumbs=[("/reading/", "Reading")], active_nav="/reading/")
 
@@ -116,7 +122,7 @@ def _answer_panel_body(p, related_quiz_id=None):
         if related_quiz_id is not None else ""
     )
     return f'''<h2>Natural English</h2><p lang="en">{esc(p["translation_en"])}</p>
-<div class="note-box"><p>📘 The detailed grammar and nuance explanation is included in the Kindle edition <a href="/books/#book-reading">Japanese Reading Training: 200 Questions</a>.</p></div>{practice_link}'''
+<div class="note-box"><p>📘 The Kindle edition includes detailed grammar and nuance explanations.</p><p>{reading_workbook_link()} · <a href="/books/#book-reading">Book details →</a></p></div>{practice_link}'''
 
 
 def render_problem(cfg, problems, index, *, related_quiz_id=None):

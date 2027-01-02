@@ -2,6 +2,7 @@
 import json
 from urllib.parse import parse_qsl, urlsplit, urlunsplit
 from lib import config, book_covers
+from lib.reading_workbook import READING_BOOK
 from lib.render import esc
 from templates import blog as blog_tpl
 from templates import layout
@@ -80,14 +81,6 @@ BILINGUAL_BOOKS = [
     },
 ]
 
-READING_BOOK = {
-    "title": "Japanese Reading Training: 200 Questions",
-    "subtitle": "Read Japanese Through Grammar, Context, and Nuance",
-    "author": "Kokeniwa Japanese",
-    "price": "$4.99",
-    "asin": "B0H8WJ25GS",
-    "cover": "/static/covers/japanese-reading.jpg",
-}
 
 KINDLE_BONUS_PATH = "/kindle/japanese-reading-200/"
 KINDLE_BONUS_FILE = "japanese_reading_200_anki.csv"

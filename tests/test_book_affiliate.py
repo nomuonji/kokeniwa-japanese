@@ -8,7 +8,8 @@ import unittest
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "site"))
-from templates import pages
+from templates import pages, reading
+from lib.reading_workbook import READING_BOOK
 
 
 class Links(HTMLParser):
@@ -32,6 +33,20 @@ class AffiliateTests(unittest.TestCase):
                       "https://www.amazon.co.jp.evil.test/dp/B0HHG4MQ8X",
                       "https://www.amazon.co.jp/dp/B0HHG4MQ8X?tag=other-22"):
             self.assertEqual(pages.with_tag(value), value)
+
+    def test_reading_workbook_links_use_the_existing_us_listing(self):
+        problem = {"id": 1, "category": "particles", "format": "translation",
+                   "point": "Example", "sentence_ja": "例です。", "translation_en": "It is an example."}
+        with patch.object(reading.layout, "page", side_effect=lambda cfg, **kwargs: kwargs["content"]):
+            index = reading.render_index({}, [problem])
+        answer = reading._answer_panel_body(problem)
+        for html in (index, answer):
+            links = [a for a in Links(html).links if urlsplit(a.get("href", "")).hostname == "www.amazon.com"]
+            self.assertEqual(len(links), 1)
+            self.assertEqual(urlsplit(links[0]["href"]).path, "/dp/" + READING_BOOK["asin"])
+            self.assertFalse(urlsplit(links[0]["href"]).query)
+            self.assertIn("noopener", links[0].get("rel", "").split())
+            self.assertIn("/books/#book-reading", [a.get("href") for a in Links(html).links])
 
     def test_hub_and_each_workbook_disclose_and_tag_existing_links(self):
         books = (pages.ANIME_BOOK, pages.COLLOCATIONS_BOOK, pages.ONOMATOPOEIA_BOOK)
