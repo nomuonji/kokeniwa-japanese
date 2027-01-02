@@ -18,3 +18,11 @@ assert.equal(classify("/","https://amazon.com.evil.test/dp/B0H8WJ25GS",origin),n
 assert.equal(classify("/library/","/library/?q=private",origin),null);
 assert.equal(classify("/blog/test/","#section-1",origin),null);
 console.log("Public navigation events: route safety, product identity and query exclusion OK");
+
+const tagged=classify("/books/","https://www.amazon.co.jp/dp/B0HHG4MQ8X?tag=kokeniwa-22&ref=private#secret",origin);
+assert.equal(tagged.params.affiliate_status,"site_tag");
+assert.ok(!JSON.stringify(tagged).includes("kokeniwa-22"));
+assert.ok(!JSON.stringify(tagged).includes("private"));
+assert.equal(classify("/books/","https://www.amazon.com/dp/B0HHG4MQ8X?tag=kokeniwa-22",origin).params.affiliate_status,"other_tag");
+assert.equal(classify("/books/","https://www.amazon.co.jp/dp/B0HHG4MQ8X?tag=a&tag=b",origin).params.affiliate_status,"ambiguous_tag");
+assert.equal(classify("/books/","https://www.amazon.co.jp/dp/B0HHG4MQ8X",origin).params.affiliate_status,"untagged");

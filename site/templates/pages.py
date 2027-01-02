@@ -1,5 +1,6 @@
 """Home, About, Books, and 404 pages."""
 import json
+from urllib.parse import parse_qsl, urlsplit, urlunsplit
 from lib import config, book_covers
 from lib.render import esc
 from templates import blog as blog_tpl
@@ -14,8 +15,17 @@ ASSOCIATE_TAG = "kokeniwa-22"
 
 
 def with_tag(url):
-    sep = "&" if "?" in url else "?"
-    return f"{url}{sep}tag={ASSOCIATE_TAG}"
+    """Tag only Japanese Amazon links, preserving any existing tag and fragment."""
+    try:
+        parts = urlsplit(url)
+    except ValueError:
+        return url
+    if parts.scheme != "https" or parts.netloc.lower() not in ("amazon.co.jp", "www.amazon.co.jp"):
+        return url
+    if any(key.lower() == "tag" for key, _ in parse_qsl(parts.query, keep_blank_values=True)):
+        return url
+    query = f"{parts.query}&tag={ASSOCIATE_TAG}" if parts.query else f"tag={ASSOCIATE_TAG}"
+    return urlunsplit(parts._replace(query=query))
 
 
 def amazon_url(asin):
@@ -133,7 +143,7 @@ def _bilingual_card(b):
     <p>{esc(b["lead"])}</p>
     <p class="book-actions">
       <a class="follow-btn" href="{esc(amazon_url(b["asin"]))}"
-         rel="noopener" target="_blank">See on Amazon ({esc(b["price"])})</a>
+         rel="sponsored noopener" target="_blank">See on Amazon ({esc(b["price"])})</a>
     </p>
   </div>
 </article>"""
@@ -209,7 +219,7 @@ public-domain classics for extensive reading. Choose the kind of practice you ne
     <p>A 250-entry guide to dialogue, character and production vocabulary, story language,
     and fandom terms, organized into 25 themed chapters.</p>
     <p class="book-actions">
-      <a class="follow-btn" href="{esc(ANIME_BOOK['amazon_url'])}" rel="sponsored noopener" target="_blank">See current price on Amazon</a>
+      <a class="follow-btn" href="{esc(with_tag(ANIME_BOOK['amazon_url']))}" rel="sponsored noopener" target="_blank">See current price on Amazon</a>
       <a class="book-sitelink" href="{ANIME_BOOK_PATH}">Book details and free sample →</a>
     </p>
   </div>
@@ -225,7 +235,7 @@ public-domain classics for extensive reading. Choose the kind of practice you ne
     <p>Build more natural Japanese with 500 evidence-linked word pairings in 10 chapters,
     plus a public 50-item sample and an expanded purchaser file.</p>
     <p class="book-actions">
-      <a class="follow-btn" href="{esc(COLLOCATIONS_BOOK['amazon_url'])}" rel="sponsored noopener" target="_blank">See current price on Amazon</a>
+      <a class="follow-btn" href="{esc(with_tag(COLLOCATIONS_BOOK['amazon_url']))}" rel="sponsored noopener" target="_blank">See current price on Amazon</a>
       <a class="book-sitelink" href="{COLLOCATIONS_BOOK_PATH}">Book details and free sample →</a>
     </p>
   </div>
@@ -241,7 +251,7 @@ public-domain classics for extensive reading. Choose the kind of practice you ne
     <p>Learn 250 mimetic expressions by situation, with register notes, original examples,
     common traps, chapter checks, and an expanded purchaser study file.</p>
     <p class="book-actions">
-      <a class="follow-btn" href="{esc(ONOMATOPOEIA_BOOK['amazon_url'])}" rel="sponsored noopener" target="_blank">See current price on Amazon</a>
+      <a class="follow-btn" href="{esc(with_tag(ONOMATOPOEIA_BOOK['amazon_url']))}" rel="sponsored noopener" target="_blank">See current price on Amazon</a>
       <a class="book-sitelink" href="{ONOMATOPOEIA_BOOK_PATH}">Book details and free sample →</a>
     </p>
   </div>
@@ -263,7 +273,7 @@ All three are included with <strong>Kindle Unlimited</strong>.</p>
     everything else in the Unlimited catalog. New subscribers get a 30-day free trial.</p>
     <p class="ku-hero-actions">
       <a class="follow-btn" href="{esc(with_tag(KU_LANDING))}"
-         rel="noopener" target="_blank">See Kindle Unlimited</a>
+         rel="sponsored noopener" target="_blank">See Kindle Unlimited</a>
     </p>
   </div>
 </div>
@@ -296,7 +306,7 @@ textbook.</p>
 
 def render_onomatopoeia_book(cfg):
     amazon = ONOMATOPOEIA_BOOK.get("amazon_url")
-    purchase = (f'<a class="follow-btn" href="{esc(amazon)}" rel="sponsored noopener" '
+    purchase = (f'<a class="follow-btn" href="{esc(with_tag(amazon))}" rel="sponsored noopener" '
                 f'target="_blank">See current price on Amazon</a>') if amazon else (
                 '<span class="book-sitelink">Amazon listing pending final editorial and publication approval.</span>')
     content = f"""
@@ -358,7 +368,7 @@ first row as field names, then choose which columns appear on the front and back
 def _draft_purchase(book):
     amazon = book.get("amazon_url")
     if amazon:
-        return (f'<a class="follow-btn" href="{esc(amazon)}" rel="sponsored noopener" '
+        return (f'<a class="follow-btn" href="{esc(with_tag(amazon))}" rel="sponsored noopener" '
                 f'target="_blank">See current price on Amazon</a>')
     return '<span class="book-sitelink">Amazon listing pending final editorial and publication approval.</span>'
 
@@ -393,6 +403,7 @@ and included fields before deciding.</p>
 scene. <strong>少し待ってください。</strong> is a polite request for an ordinary interaction.
 The wording changes the relationship, not just the level of formality.</p>
 <p><a class="follow-btn" href="/vocab/anime/">Open the free anime and manga flashcards</a></p>
+{_AFFILIATE_NOTICE if ANIME_BOOK.get('amazon_url') else ''}
 """
     return layout.page(
         cfg, title=f"{ANIME_BOOK['title']} — Kokeniwa Japanese",
@@ -438,6 +449,7 @@ a retail edition or establish that its contents match this site.</p>
 <strong>に</strong> marks the recipient; <strong>から</strong> marks the source. The particle
 helps you tell who initiated the contact.</p>
 <p><a class="follow-btn" href="{COLLOCATIONS_SAMPLE_PATH}">Open the free collocation sample</a></p>
+{_AFFILIATE_NOTICE if COLLOCATIONS_BOOK.get('amazon_url') else ''}
 """
     return layout.page(
         cfg, title=f"{COLLOCATIONS_BOOK['title']} — Kokeniwa Japanese",

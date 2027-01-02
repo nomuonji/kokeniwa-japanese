@@ -49,6 +49,8 @@ jobs:
         run: python -m unittest discover -s tests -p 'test_study_guides.py'
       - name: Public navigation analytics regression
         run: node tests/public-navigation.test.cjs
+      - name: Workbook affiliate link regression
+        run: python -m unittest discover -s tests -p 'test_book_affiliate.py'
       - name: Book cover image regression
         run: python -m unittest discover -s tests -p 'test_book_covers.py'
       - name: Public word search regression
