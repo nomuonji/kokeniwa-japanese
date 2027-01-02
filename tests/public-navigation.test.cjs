@@ -26,3 +26,10 @@ assert.ok(!JSON.stringify(tagged).includes("private"));
 assert.equal(classify("/books/","https://www.amazon.com/dp/B0HHG4MQ8X?tag=kokeniwa-22",origin).params.affiliate_status,"other_tag");
 assert.equal(classify("/books/","https://www.amazon.co.jp/dp/B0HHG4MQ8X?tag=a&tag=b",origin).params.affiliate_status,"ambiguous_tag");
 assert.equal(classify("/books/","https://www.amazon.co.jp/dp/B0HHG4MQ8X",origin).params.affiliate_status,"untagged");
+
+// Keep the workbook identity without attributing a US listing to the JP affiliate tag.
+const readingBook=classify("/reading/113/","https://www.amazon.com/dp/B0H8WJ25GS","https://ja.kokeniwa.net");
+assert.equal(readingBook.name,"book_store_click");
+assert.equal(readingBook.params.affiliate_status,"untagged");
+const readingDetail=classify("/reading/113/","/books/#book-reading","https://ja.kokeniwa.net");
+assert.equal(readingDetail.params.destination,"/books/book-reading");
