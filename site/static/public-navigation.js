@@ -28,7 +28,13 @@
     }
     if(url.protocol==="https:"&&/^(?:www\.)?amazon\.(?:co\.jp|com)$/.test(url.hostname)){
       const match=url.pathname.match(/^\/(?:dp|gp\/product)\/([A-Z0-9]{10})(?:\/|$)/i);
-      if(match)return {name:"book_store_click",params:{source_section:category(source),source_path:source,book_id:match[1].toUpperCase(),marketplace:url.hostname}};
+      if(match){
+        const tags=url.searchParams.getAll("tag");
+        const affiliateStatus=tags.length>1?"ambiguous_tag":!tags[0]?"untagged":
+          tags[0]==="kokeniwa-22"&&/^(?:www\.)?amazon\.co\.jp$/.test(url.hostname)?"site_tag":"other_tag";
+        return {name:"book_store_click",params:{source_section:category(source),source_path:source,
+          book_id:match[1].toUpperCase(),marketplace:url.hostname,affiliate_status:affiliateStatus}};
+      }
     }
     return null;
   }
@@ -44,7 +50,11 @@
     const a=event.target&&event.target.closest&&event.target.closest("a[href]");
     if(!a||!main.contains(a)||event.defaultPrevented)return;
     const hit=classify(source,a.href,root.location.origin);
-    if(hit)root.gtag("event",hit.name,{...hit.params,page_location:root.location.origin+source,transport_type:"beacon"});
+    if(!hit)return;
+    const params={...hit.params,page_location:root.location.origin+source,transport_type:"beacon"};
+    root.gtag("event",hit.name,params);
+    if(hit.name==="book_store_click"&&hit.params.affiliate_status==="site_tag")
+      root.gtag("event","book_affiliate_click",params);
   }
   main.addEventListener("click",track);
   main.addEventListener("auxclick",e=>{if(e.button===1)track(e);});
