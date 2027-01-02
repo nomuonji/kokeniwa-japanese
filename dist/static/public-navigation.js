@@ -14,6 +14,8 @@
     let url;
     try {url=new URL(href,new URL(source,origin));} catch (_) {return null;}
     if(url.origin===origin){
+      if(url.pathname==="/books/" && url.hash==="#book-reading" && source!=="/books/")
+        return {name:"book_detail_open",params:{source_section:category(source),source_path:source,destination:"/books/book-reading"}};
       if(!publicPath(url.pathname)||url.pathname===source) {
         if(url.pathname===source && source==="/books/" && /^#book-(reading|uscpa|legal)$/.test(url.hash))
           return {name:"book_detail_open",params:{source_section:"books",destination:"/books/"+url.hash.slice(1)}};
